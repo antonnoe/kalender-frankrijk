@@ -1,7 +1,7 @@
 {
-  "aan": false,
-  "aanTot": null,
-  "datum": null,
+  "aan": true,
+  "aanTot": "2026-11-26",
+  "datum": "2026-11-26",
   "volgende": "2026-11-26",
   "wekelijks": {
     "weekdag": 4,

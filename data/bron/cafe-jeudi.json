@@ -1,8 +1,8 @@
 {
-  "aan": true,
-  "aanTot": "2026-11-26",
-  "datum": "2026-11-26",
-  "volgende": "2026-11-26",
+  "aan": false,
+  "aanTot": null,
+  "datum": null,
+  "volgende": "2026-12-03",
   "wekelijks": {
     "weekdag": 4,
     "begin": "18:00",

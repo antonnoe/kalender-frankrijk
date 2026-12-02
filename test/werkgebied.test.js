@@ -32,12 +32,12 @@ test('werkgebied: gesorteerd op afstand, hooguit 12, onbruikbare invoer geeft nu
   assert.equal(werkgebied({ lat: 43, lon: 1, radius_km: 10 }, null), null);
 });
 
-test('NVLR (Narbonne tot Pau, 140 km om 43.24, 1.31) heeft 11 en 31, niet 59', () => {
+test('NVLR heeft 11, 31 en 34 (34 via een eigen event met postcode), niet 59', () => {
   const metWerkgebied = van('nvlr').filter((i) => i.werkgebied);
   assert.ok(metWerkgebied.length > 0);
   for (const i of metWerkgebied) {
     assert.ok(i.werkgebied.includes('11'), i.id);
-    // let op: 34 (Hérault) ligt met zijn zwaartepunt ca. 175 km van dit middelpunt, dus buiten 140 km; zie CLAUDE.md
+    assert.ok(i.werkgebied.includes('34'), i.id);
     assert.ok(i.werkgebied.includes('31'), i.id);
     assert.ok(!i.werkgebied.includes('59'), i.id);
     assert.equal(i.gebied, 'heel Frankrijk', 'gebied blijft ongewijzigd');

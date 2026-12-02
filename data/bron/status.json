@@ -55,6 +55,13 @@
     "aantal": 54,
     "melding": null
   },
+  "ver-locaties": {
+    "bestand": "ver-locaties.json",
+    "laatst_geslaagd": "2026-12-02",
+    "laatst_gewijzigd": "2026-12-02",
+    "aantal": 22,
+    "melding": null
+  },
   "verenigingen": {
     "bestand": "verenigingen.json",
     "laatst_geslaagd": "2026-12-02",

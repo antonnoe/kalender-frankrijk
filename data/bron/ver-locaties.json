@@ -54,7 +54,7 @@
   "locatie_label": "Vendée"
  },
  "crefnec-combrailles": {
-  "lat": 46.0,
+  "lat": 46,
   "lon": 2.9,
   "radius_km": 50,
   "locatie_label": "Combrailles / Allier"

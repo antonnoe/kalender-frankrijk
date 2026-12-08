@@ -59,12 +59,27 @@ regels:
     aftellen: [14, 7, 1]
     toon_in: [nieuwsbrief, pagina, infopoche]
     tekst: Uiterste datum om u aan te melden voor automatische afschrijving; daarna betaalt u in één keer op de vervaldatum.
-  - patroon: Taxe foncière|Taxe d.habitation|Leegstand
+  - patroon: Taxe foncière
     feed: particulier
     doelgroepen: [huiseigenaar]
     aftellen: [14, 7, 1]
     toon_in: [nieuwsbrief, pagina, infopoche]
-    tekst: Uiterste datum voor de betaling van deze lokale belasting op uw woning.
+    tekst: Uiterste betaaldatum van de taxe foncière, de lokale belasting die voor vrijwel elke huiseigenaar geldt.
+    link: https://infofrankrijk.com/de-taxe-fonciere-onroerendgoedbelasting/
+  - patroon: Taxe d.habitation
+    feed: particulier
+    doelgroepen: [huiseigenaar]
+    aftellen: [14, 7, 1]
+    toon_in: [nieuwsbrief, pagina, infopoche]
+    tekst: Uiterste betaaldatum van de taxe d'habitation; geldt sinds de hervorming alleen nog voor een tweede woning, niet voor uw hoofdverblijf.
+    link: https://infofrankrijk.com/taxe-dhabitation-tweede-woning/
+  - patroon: Leegstand
+    feed: particulier
+    doelgroepen: [huiseigenaar]
+    aftellen: [14, 7, 1]
+    toon_in: [nieuwsbrief, pagina, infopoche]
+    tekst: Uiterste betaaldatum van de leegstandheffing; geldt alleen als uw woning in Frankrijk leeg en ongemeubileerd staat in een aangewezen gebied. Reken na of dit voor u geldt met de rekentool.
+    link: https://lokale-belastingen-fr.vercel.app/
   # --- particulier: inkomstenbelasting ---
   - patroon: Online belastingaangifte gaat open|Ouverture du service
     feed: particulier

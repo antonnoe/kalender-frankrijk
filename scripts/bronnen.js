@@ -119,6 +119,18 @@ bronnen.push({
 });
 
 bronnen.push({
+  sleutel: 'ver-locaties', bestand: 'ver-locaties.json',
+  async ophalen() {
+    const d = JSON.parse(await haal('https://antonnoe.github.io/verenigingen-kalender/data/locaties.json'));
+    if (!d || typeof d !== 'object' || Array.isArray(d)) throw new Error('onverwachte opbouw (geen object)');
+    const num = (x) => typeof x === 'number' && Number.isFinite(x);
+    const geldig = Object.values(d).filter((l) => l && num(l.lat) && num(l.lon) && num(l.radius_km)).length;
+    if (geldig < 1) throw new Error('geen enkele locatie met numerieke lat, lon en radius_km, kopie niet vervangen');
+    return { tekst: JSON.stringify(d, null, 1) + '\n', aantal: geldig };
+  },
+});
+
+bronnen.push({
   sleutel: 'cafe-jeudi', bestand: 'cafe-jeudi.json',
   async ophalen() {
     const d = JSON.parse(await haal('https://nlfr-menu.vercel.app/api/banner'));

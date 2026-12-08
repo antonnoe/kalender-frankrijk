@@ -7,7 +7,8 @@
  */
 import {
   lees, plus, weekStart, weekEind, maandStart, maandEind, verschuifMaand, vandaagParijs,
-  maandDagen, weekDagen, filterPerRubriek,
+  maandDagen, weekDagen, filterPerRubriek, dagenMetItems, rubriekenMetItems,
+  schakelRubriek, bepaalWeergave, paneelNaIndex, leesMeerTekst,
 } from './kalender-weergave.js';
 
 (function () {
@@ -33,7 +34,6 @@ import {
   function datumNl(iso) { var x = lees(iso); return pad2(x.d) + '-' + pad2(x.m) + '-' + x.j; }
   function schoon(t) { return String(t == null ? '' : t); }
   function veiligeUrl(u) { return typeof u === 'string' && /^https:\/\/[^\s]+$/i.test(u) ? u : null; }
-  function hostVan(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } }
   function isHeelFrankrijk(g) { var t = Array.isArray(g) ? g.join(', ') : g; return (t || 'heel Frankrijk').toLowerCase() === 'heel frankrijk'; }
   function gebiedTekst(g) { var t = Array.isArray(g) ? g.join(', ') : g; return t || 'heel Frankrijk'; }
 
@@ -74,8 +74,9 @@ import {
   var vandaag = vandaagParijs();
   var s = {
     weergave: 'maand',
+    anker: vandaag,
     gekozen: vandaag,
-    rubriek: '',
+    aan: [],
     open: null,
     rubrieken: [],
     items: {},
@@ -84,6 +85,7 @@ import {
     klaar: false,
     fout: false,
     vensterFout: false,
+    scrollNaar: null,
   };
 
   function zetItems(lijst) {
@@ -116,8 +118,8 @@ import {
   function gedekt(van, tot) { return s.vensters.some(function (v) { return v.van <= van && v.tot >= tot; }); }
 
   function periode() {
-    if (s.weergave === 'week') return { soort: 'week', start: weekStart(s.gekozen), eind: weekEind(s.gekozen) };
-    return { soort: 'maand', start: maandStart(s.gekozen), eind: maandEind(s.gekozen) };
+    if (s.weergave === 'week') return { soort: 'week', start: weekStart(s.anker), eind: weekEind(s.anker) };
+    return { soort: 'maand', start: maandStart(s.anker), eind: maandEind(s.anker) };
   }
 
   function zorg() {
@@ -140,6 +142,7 @@ import {
     Promise.all([haalJson(API + '/api/rubrieken'), laadVenster(van, tot)]).then(function (r) {
       s.rubrieken = (Array.isArray(r[0]) ? r[0] : []).filter(function (x) { return x && typeof x.id === 'string'; });
       s.klaar = true;
+      s.scrollNaar = vandaag;
       teken();
       zorg();
     }, function () { s.fout = true; teken(); });
@@ -183,7 +186,7 @@ import {
     function stuk(w, tekst) {
       return kn('kal-schakel-knop', tekst, {
         'aria-pressed': s.weergave === w ? 'true' : 'false',
-        onclick: function () { s.weergave = w; s.open = null; teken(); zorg(); },
+        onclick: function () { if (s.gekozen) s.anker = s.gekozen; s.weergave = w; s.open = null; teken(); zorg(); },
       });
     }
     return h('div', { klas: 'kal-schakel', role: 'group', 'aria-label': 'Weergave' }, [stuk('maand', 'Maand'), stuk('week', 'Week')]);
@@ -202,7 +205,7 @@ import {
     return h('div', { klas: 'kal-nav' }, [
       kn('kal-pijl', '‹', { 'aria-label': 'Vorige ' + eenheid, onclick: function () { verschuif(-1); } }),
       h('h2', { klas: 'kal-titel', 'aria-live': 'polite', tekst: titelTekst(p) }),
-      kn('kal-vandaag', 'Vandaag', { onclick: function () { kies(vandaag); } }),
+      kn('kal-vandaag', 'Vandaag', { onclick: function () { s.scrollNaar = vandaag; kies(vandaag); } }),
       kn('kal-pijl', '›', { 'aria-label': 'Volgende ' + eenheid, onclick: function () { verschuif(1); } }),
     ]);
   }
@@ -210,9 +213,10 @@ import {
   function verschuif(n) {
     var p = periode();
     var nieuw = p.soort === 'maand' ? verschuifMaand(p.start, n) : plus(p.start, 7 * n);
-    kies(nieuw);
+    /* bladeren kiest geen dag: geen detailpaneel tot de gebruiker een dag aanklikt */
+    s.anker = nieuw; s.gekozen = null; s.open = null; teken(); zorg();
   }
-  function kies(iso) { s.gekozen = iso; s.open = null; teken(); zorg(); }
+  function kies(iso) { s.anker = iso; s.gekozen = iso; s.open = null; teken(); zorg(); }
 
   function toetsDag(ev, iso) {
     if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); kies(iso); return; }
@@ -222,20 +226,23 @@ import {
     kies(plus(iso, stap));
   }
 
-  function filterRij() {
-    var voorkomend = {};
-    Object.keys(s.items).forEach(function (id) { voorkomend[s.items[id].rubriek] = true; });
-    if (s.rubriek) voorkomend[s.rubriek] = true;
-    var ids = Object.keys(voorkomend).sort(function (a, b) { return rubriekVolgorde(a) - rubriekVolgorde(b); });
+  function filterRij(perDag) {
+    var heeft = rubriekenMetItems(perDag);
+    var ids = s.rubrieken.map(function (r) { return r.id; });
+    s.aan.forEach(function (id) { if (ids.indexOf(id) < 0) ids.push(id); });
     function chip(id, tekst) {
-      return kn('kal-chip', tekst, {
-        'aria-pressed': (id === '' ? !s.rubriek : s.rubriek === id) ? 'true' : 'false',
-        onclick: function () { s.rubriek = id; s.open = null; teken(); },
-      });
+      var actief = id === '' ? !s.aan.length : s.aan.indexOf(id) >= 0;
+      var leeg = id !== '' && !heeft[id] && !actief;
+      var props = { 'aria-pressed': actief ? 'true' : 'false' };
+      if (leeg) { props['aria-disabled'] = 'true'; props.title = 'Geen items in deze periode'; }
+      else props.onclick = function () { s.aan = schakelRubriek(s.aan, id); s.open = null; teken(); };
+      return kn('kal-chip' + (leeg ? ' kal-chip-leeg' : ''), tekst, props);
     }
     return h('div', { klas: 'kal-chips', role: 'group', 'aria-label': 'Rubriek' },
       [chip('', 'Alles')].concat(ids.map(function (id) { return chip(id, kort(id)); })));
   }
+
+  function aanNamen() { return s.aan.map(function (id) { return rubriekNaam(id).toLowerCase(); }).join(', '); }
 
   function puntjeVoor(e) {
     var p = h('span', { klas: 'kal-punt', 'aria-hidden': 'true' });
@@ -244,12 +251,12 @@ import {
   }
 
   /** Minikaart van een item binnen een dagcel van het rooster (>700px). */
-  function itemMini(e) {
+  function itemMini(e, dag) {
     var sleutel = e.item.id + '|' + e.vk.van;
     return h('button', {
       type: 'button', klas: 'kal-mini' + (s.open === sleutel ? ' kal-mini-open' : ''),
       'aria-pressed': s.open === sleutel ? 'true' : 'false',
-      onclick: function (ev) { ev.stopPropagation(); s.open = s.open === sleutel ? null : sleutel; teken(); },
+      onclick: function (ev) { ev.stopPropagation(); s.gekozen = dag; s.open = s.open === sleutel ? null : sleutel; teken(); },
     }, [puntjeVoor(e), h('span', { klas: 'kal-mini-titel', tekst: schoon(e.item.titel) })]);
   }
 
@@ -263,7 +270,7 @@ import {
       isWeek ? h('span', { klas: 'kal-celdagnaam', tekst: DAG_KORT[(new Date(Date.UTC(x.j, x.m - 1, x.d)).getUTCDay() + 6) % 7] }) : null,
       h('span', { klas: 'kal-celnr', tekst: String(x.d) }),
     ]);
-    var inhoud = h('span', { klas: 'kal-celitems' }, getoond.map(itemMini).concat(meer > 0 ? [h('span', { klas: 'kal-meer', tekst: '+' + meer + ' meer' })] : []));
+    var inhoud = h('span', { klas: 'kal-celitems' }, getoond.map(function (e) { return itemMini(e, iso); }).concat(meer > 0 ? [h('span', { klas: 'kal-meer', tekst: '+' + meer + ' meer' })] : []));
     return h('div', {
       klas: 'kal-cel' + (dag.inMaand ? '' : ' kal-buiten') + (iso === vandaag ? ' kal-nu' : '') + (gekozen ? ' kal-gekozen' : ''),
       role: 'button', 'aria-pressed': gekozen ? 'true' : 'false', 'aria-label': dagLabel(iso),
@@ -274,10 +281,15 @@ import {
   }
 
   function rooster(p, perDag) {
-    var dagen = p.soort === 'maand' ? maandDagen(s.gekozen) : weekDagen(s.gekozen);
+    var dagen = p.soort === 'maand' ? maandDagen(s.anker) : weekDagen(s.anker);
     var koppen = DAG_KORT.map(function (d) { return h('div', { klas: 'kal-dagkop', 'aria-hidden': 'true', tekst: d }); });
-    var cellen = dagen.map(function (dag) { return dagCel(dag, filterPerRubriek(perDag[dag.datum] || [], s.rubriek), p.soort === 'week'); });
-    return h('div', { klas: 'kal-rooster' + (p.soort === 'week' ? ' kal-rooster-week' : ''), role: 'group', 'aria-label': titelTekst(p) }, koppen.concat(cellen));
+    var na = paneelNaIndex(dagen, s.gekozen);
+    var kids = koppen.slice();
+    dagen.forEach(function (dag, i) {
+      kids.push(dagCel(dag, filterPerRubriek(perDag[dag.datum] || [], s.aan), p.soort === 'week'));
+      if (i === na) kids.push(daglijst(perDag)); /* breed: het detailpaneel direct onder de weekrij van de gekozen dag */
+    });
+    return h('div', { klas: 'kal-rooster' + (p.soort === 'week' ? ' kal-rooster-week' : ''), role: 'group', 'aria-label': titelTekst(p) }, kids);
   }
 
   function metaRegel(e) {
@@ -316,7 +328,7 @@ import {
       delen.push(h('p', { klas: 'kal-detail-bron' }, [externeLink(bronUrl, 'Bekijk de bron ↗', 'kal-link')]));
     }
     var link = veiligeUrl(item.link);
-    if (link) delen.push(h('p', {}, [externeLink(link, 'Lees meer op ' + hostVan(link) + ' ↗', 'kal-actie')]));
+    if (link) delen.push(h('p', {}, [externeLink(link, leesMeerTekst(link), 'kal-actie')]));
     return h('div', { klas: 'kal-detail', role: 'region', 'aria-label': 'Detail' }, delen);
   }
 
@@ -331,28 +343,45 @@ import {
     ])]);
   }
 
-  /** De volledige lijst van de gekozen dag, los van de (ingekorte) dagcel. Alleen zichtbaar bij het rooster (>700px): daaronder doet de terugval dit al. */
+  /** Het paneel van de gekozen dag (breed): de volledige lijst van die dag, een geopend item toont zijn details direct onder zichzelf. */
   function daglijst(perDag) {
-    var lijst = filterPerRubriek(perDag[s.gekozen] || [], s.rubriek);
-    var gebied = h('div', { klas: 'kal-daglijst' });
+    var lijst = filterPerRubriek(perDag[s.gekozen] || [], s.aan);
+    var gebied = h('div', { klas: 'kal-daglijst', role: 'region', 'aria-label': dagLabel(s.gekozen) });
     gebied.appendChild(h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(s.gekozen) }));
-    if (!lijst.length) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.rubriek ? 'Niets in ' + rubriekNaam(s.rubriek).toLowerCase() + ' op deze dag.' : 'Niets op deze dag.' }));
-    else lijst.forEach(function (e) { gebied.appendChild(itemRij(e)); });
+    if (!lijst.length) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + ' op deze dag.' : 'Niets op deze dag.' }));
+    else lijst.forEach(function (e) {
+      gebied.appendChild(itemRij(e));
+      if (s.open === e.item.id + '|' + e.vk.van) {
+        var det = detailPaneel();
+        if (det) { det.className += ' kal-detail-inline'; gebied.appendChild(det); }
+      }
+    });
     return gebied;
   }
 
+  /** Lijst per dag (telefoon): bij een maand alle dagen met items, bij een week de dagen van de week. Een geopend item toont zijn details direct eronder. */
   function lijstTerugval(p, perDag) {
-    var dagen = p.soort === 'maand' ? [s.gekozen] : weekDagen(s.gekozen).map(function (d) { return d.datum; });
+    var dagen = p.soort === 'maand'
+      ? dagenMetItems(maandDagen(s.anker).filter(function (d) { return d.inMaand; }).map(function (d) { return d.datum; }), perDag, s.aan, filterPerRubriek)
+      : weekDagen(s.anker).map(function (d) { return d.datum; });
     var gebied = h('div', { klas: 'kal-lijst' });
     var getoond = 0;
     dagen.forEach(function (d) {
-      var lijst = filterPerRubriek(perDag[d] || [], s.rubriek);
+      var lijst = filterPerRubriek(perDag[d] || [], s.aan);
       if (!lijst.length) return;
       getoond += lijst.length;
-      gebied.appendChild(h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(d) }));
-      lijst.forEach(function (e) { gebied.appendChild(itemRij(e)); });
+      var kop = h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(d), 'data-dag': d });
+      if (d === vandaag) kop.className += ' kal-dagtitel-nu';
+      gebied.appendChild(kop);
+      lijst.forEach(function (e) {
+        gebied.appendChild(itemRij(e));
+        if (s.open === e.item.id + '|' + e.vk.van) {
+          var det = detailPaneel();
+          if (det) { det.className += ' kal-detail-inline'; gebied.appendChild(det); }
+        }
+      });
     });
-    if (!getoond) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.rubriek ? 'Niets in ' + rubriekNaam(s.rubriek).toLowerCase() + ' op deze dagen.' : 'Niets op deze dagen.' }));
+    if (!getoond) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + (p.soort === 'maand' ? ' in deze maand.' : ' op deze dagen.') : (p.soort === 'maand' ? 'Niets in deze maand.' : 'Niets op deze dagen.') }));
     return gebied;
   }
 
@@ -370,11 +399,35 @@ import {
     });
     return h('div', { klas: 'kal-abo' }, [
       h('p', { klas: 'kal-abo-kop', tekst: 'Zet een rubriek in je eigen agenda' }),
+      h('p', { klas: 'kal-abo-uitleg', tekst: 'Klik op een rubriek en je agenda-app vraagt of je de kalender wilt toevoegen. De agenda werkt zichzelf daarna bij.' }),
       h('ul', { klas: 'kal-abo-lijst' }, regels),
     ]);
   }
 
   var root = document.getElementById('kalender');
+
+  /*
+   * Weergave en schaal: klassen op het hoofdelement, gezet door dit script (geen media query op de breedte),
+   * want in een iframe op een brede pagina zonder viewport-instelling is het venster 925 px terwijl de telefoon 390 px is.
+   * Schaal via de CSS-variabele --kal-s, waar elke maat in kalender.css mee vermenigvuldigd wordt: geef dezelfde uitkomst in elke browser en de gemeten lettergrootte klopt, waar CSS zoom pas recent overal werkt.
+   */
+  var stand = { smal: false, schaal: 1 };
+  function pasWeergaveToe() {
+    var iw = window.innerWidth || document.documentElement.clientWidth || 0;
+    var sw = window.screen && window.screen.width ? window.screen.width : 0;
+    var nieuw = bepaalWeergave(iw, sw);
+    var veranderd = nieuw.smal !== stand.smal || Math.abs(nieuw.schaal - stand.schaal) > 0.005 || !root.hasAttribute('data-stand');
+    stand = nieuw;
+    root.classList.toggle('kal-breed', !nieuw.smal);
+    root.classList.toggle('kal-eng', iw / nieuw.schaal < 421);
+    document.documentElement.style.setProperty('--kal-s', String(Math.round(nieuw.schaal * 1000) / 1000));
+    root.setAttribute('data-stand', nieuw.smal ? 'smal' : 'breed');
+    return veranderd;
+  }
+  pasWeergaveToe();
+  function bijDraaienOfResize() { if (pasWeergaveToe() && s.klaar) teken(); else stuurHoogte(); }
+  window.addEventListener('resize', bijDraaienOfResize);
+  window.addEventListener('orientationchange', function () { setTimeout(bijDraaienOfResize, 150); });
 
   function teken() {
     var delen = [];
@@ -384,24 +437,37 @@ import {
       var p = periode();
       var perDag = verzamelPerDag(p);
       delen.push(schakelaar());
+      if (s.klaar) delen.push(filterRij(perDag));
       delen.push(navigatie(p));
       if (s.vensterFout) delen.push(melding('De kalender is nu niet bereikbaar.'));
       else if (!gedekt(p.start, p.eind)) delen.push(h('p', { klas: 'kal-laden', role: 'status', tekst: 'De kalender wordt opgehaald...' }));
       else {
         delen.push(rooster(p, perDag));
-        delen.push(daglijst(perDag));
-        var detail = detailPaneel();
-        if (detail) delen.push(detail);
         delen.push(lijstTerugval(p, perDag));
       }
-      if (s.klaar) delen.push(filterRij());
       if (s.klaar) delen.push(agendaRegel());
     }
     var frag = document.createDocumentFragment();
     delen.forEach(function (d) { if (d) frag.appendChild(d); });
     root.textContent = '';
     root.appendChild(frag);
+    scrollNaarDag();
     stuurHoogte();
+  }
+
+  /** Telefoon: zet de gevraagde dag (of de eerstvolgende dag met items) bovenaan in de eigen pagina. Alleen scroll binnen dit document, nooit de bovenliggende pagina. */
+  function scrollNaarDag() {
+    if (!s.scrollNaar || !s.klaar) return;
+    var wens = s.scrollNaar;
+    s.scrollNaar = null;
+    if (root.classList.contains('kal-breed')) return;
+    var koppen = root.querySelectorAll('.kal-lijst [data-dag]');
+    var doel = null;
+    for (var i = 0; i < koppen.length; i++) {
+      if (koppen[i].getAttribute('data-dag') >= wens) { doel = koppen[i]; break; }
+    }
+    if (!doel) return;
+    try { window.scrollTo(0, Math.max(0, doel.getBoundingClientRect().top + window.pageYOffset - 4)); } catch (e) { /* geen scroll is geen ramp */ }
   }
 
   /* ---------- hoogte naar de bovenliggende pagina ---------- */
@@ -413,11 +479,7 @@ import {
     laatsteHoogte = hoogte;
     try { window.parent.postMessage({ type: 'kalender-hoogte', hoogte: hoogte }, '*'); } catch (e) { /* werkt ook zonder */ }
   }
-  if (typeof ResizeObserver === 'function') {
-    new ResizeObserver(stuurHoogte).observe(document.body);
-  } else {
-    window.addEventListener('resize', stuurHoogte);
-  }
+  if (typeof ResizeObserver === 'function') new ResizeObserver(stuurHoogte).observe(document.body);
 
   start();
 })();

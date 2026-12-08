@@ -1,65 +1,72 @@
 {
   "cafe-jeudi": {
     "bestand": "cafe-jeudi.json",
-    "laatst_geslaagd": "2026-11-16",
-    "laatst_gewijzigd": "2026-11-13",
+    "laatst_geslaagd": "2026-12-08",
+    "laatst_gewijzigd": "2026-12-04",
     "aantal": 1,
     "melding": null
   },
   "feestdagen": {
     "bestand": "feestdagen.json",
-    "laatst_geslaagd": "2026-11-16",
+    "laatst_geslaagd": "2026-12-08",
     "laatst_gewijzigd": "2026-11-02",
     "aantal": 72,
     "melding": null
   },
   "fiscaal-nederland": {
     "bestand": "fiscaal-nederland.ics",
-    "laatst_geslaagd": "2026-11-16",
+    "laatst_geslaagd": "2026-12-08",
     "laatst_gewijzigd": "2026-11-02",
     "aantal": 46,
     "melding": null
   },
   "fiscaal-particulier": {
     "bestand": "fiscaal-particulier.ics",
-    "laatst_geslaagd": "2026-11-16",
-    "laatst_gewijzigd": "2026-11-02",
-    "aantal": 97,
+    "laatst_geslaagd": "2026-12-08",
+    "laatst_gewijzigd": "2026-11-27",
+    "aantal": 142,
     "melding": null
   },
   "fiscaal-professionnel": {
     "bestand": "fiscaal-professionnel.ics",
-    "laatst_geslaagd": "2026-11-16",
-    "laatst_gewijzigd": "2026-11-14",
+    "laatst_geslaagd": "2026-12-08",
+    "laatst_gewijzigd": "2026-11-22",
     "aantal": 603,
     "melding": null
   },
   "google-fr": {
     "bestand": "google-fr.ics",
-    "laatst_geslaagd": "2026-11-16",
+    "laatst_geslaagd": "2026-12-08",
     "laatst_gewijzigd": "2026-11-02",
     "aantal": 209,
     "melding": null
   },
   "google-nl": {
     "bestand": "google-nl.ics",
-    "laatst_geslaagd": "2026-11-16",
-    "laatst_gewijzigd": "2026-11-02",
+    "laatst_geslaagd": "2026-12-08",
+    "laatst_gewijzigd": "2026-11-22",
     "aantal": 200,
     "melding": null
   },
   "schoolvakanties": {
     "bestand": "schoolvakanties.json",
-    "laatst_geslaagd": "2026-11-16",
+    "laatst_geslaagd": "2026-12-08",
     "laatst_gewijzigd": "2026-11-02",
     "aantal": 54,
     "melding": null
   },
+  "ver-locaties": {
+    "bestand": "ver-locaties.json",
+    "laatst_geslaagd": "2026-12-08",
+    "laatst_gewijzigd": "2026-12-03",
+    "aantal": 22,
+    "melding": null
+  },
   "verenigingen": {
     "bestand": "verenigingen.json",
-    "laatst_geslaagd": "2026-11-16",
-    "laatst_gewijzigd": "2026-11-14",
-    "aantal": 69,
+    "laatst_geslaagd": "2026-12-08",
+    "laatst_gewijzigd": "2026-12-08",
+    "aantal": 81,
     "melding": null
   }
 }

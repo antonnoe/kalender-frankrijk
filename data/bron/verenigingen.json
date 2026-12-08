@@ -1,13 +1,13 @@
 {
  "meta": {
-  "laatst_bijgewerkt": "2026-11-13",
-  "volgende_update": "2026-11-16",
+  "laatst_bijgewerkt": "2026-12-07",
+  "volgende_update": "2026-12-09",
   "bronnen_gecontroleerd": 11,
   "bronnen_met_events": 13,
-  "totaal_events": 69,
-  "gefilterde_items": 0,
+  "totaal_events": 81,
+  "gefilterde_items": 3,
   "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
-  "warnings": 6
+  "warnings": 0
  },
  "verenigingen": [
   {
@@ -42,50 +42,18 @@
    "contact": "secretaris@nvlr.eu",
    "events": [
     {
-     "datum": "2026-11-15",
-     "titel": "THEATERVOORSTELLING &#34;Blue Note in the Theatre&#34;",
-     "plaats": "1, Rue Traversière 11200 Escales",
-     "tijd": "15:00-19:00",
-     "type": "cultureel",
+     "datum": "2026-12-09",
+     "titel": "Bijpraatlunch regio Pézenas",
+     "plaats": "Le Grand Café, 1, Av. de Cassan, 34320 Roujan.",
+     "tijd": "11:30-15:00",
+     "type": "informatief",
      "bron": "https://www.nvlr.eu/_ical/public.ics"
     },
     {
-     "datum": "2026-11-18",
+     "datum": "2026-12-16",
      "titel": "Bijpraatlunch regio Carcassonne, Capendu",
      "plaats": "Capendu: Café-restaurant de la Terrasse.",
      "tijd": "11:30-14:30",
-     "type": "sociaal",
-     "bron": "https://www.nvlr.eu/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-24",
-     "titel": "Bijpraatlunch Aigne",
-     "plaats": "Restaurant Lo Cagarol, Aigne.",
-     "tijd": "12:00-14:30",
-     "type": "sportief",
-     "bron": "https://www.nvlr.eu/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-25",
-     "titel": "Wandeling:",
-     "plaats": "niet vermeld",
-     "tijd": "09:45-15:00",
-     "type": "sportief",
-     "bron": "https://www.nvlr.eu/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-29",
-     "titel": "‘Niet vallen’ kun je trainen",
-     "plaats": "36 Av. de la Gare Nissan lez Enserune",
-     "tijd": "14:00-16:00",
-     "type": "sportief",
-     "bron": "https://www.nvlr.eu/_ical/public.ics"
-    },
-    {
-     "datum": "2026-12-02",
-     "titel": "Bijpraatlunch Brugairolles",
-     "plaats": "restaurant &#34;Côté Resto&#34; in Domaine Gayda te Brugairolles (11300),",
-     "tijd": "12:00-15:00",
      "type": "sociaal",
      "bron": "https://www.nvlr.eu/_ical/public.ics"
     },
@@ -114,6 +82,14 @@
      "bron": "https://www.nvlr.eu/_ical/public.ics"
     },
     {
+     "datum": "2027-01-10",
+     "titel": "Nieuwjaarsreceptie in Bize-Minervois",
+     "plaats": "Restaurant La Grange, La Bouillette, 11120 Bize-Minervois, (Route de Cabezac)",
+     "tijd": "11:00-17:30",
+     "type": "sociaal",
+     "bron": "https://www.nvlr.eu/_ical/public.ics"
+    },
+    {
      "datum": "2027-01-16",
      "titel": "Indische rijsttafel in la Livinière!",
      "plaats": "5, Impasse de Parignoles 34210 La Livinière",
@@ -138,11 +114,27 @@
      "bron": "https://www.nvlr.eu/_ical/public.ics"
     },
     {
+     "datum": "2027-02-28",
+     "titel": "Slim voorbereid op een noodsituatie",
+     "plaats": "36 Av. de la Gare Nissan lez Enserune",
+     "tijd": "14:00-16:00",
+     "type": "informatief",
+     "bron": "https://www.nvlr.eu/_ical/public.ics"
+    },
+    {
      "datum": "2027-05-16",
      "titel": "Lezing positief denken",
      "plaats": "42, avenue du Languedoc 11700 Azille",
      "tijd": "14:00-16:00",
      "type": "cultureel",
+     "bron": "https://www.nvlr.eu/_ical/public.ics"
+    },
+    {
+     "datum": "2027-05-18",
+     "titel": "Cabriorit",
+     "plaats": "niet vermeld",
+     "tijd": "00:00-00:00",
+     "type": "sportief",
      "bron": "https://www.nvlr.eu/_ical/public.ics"
     },
     {
@@ -171,38 +163,6 @@
    "contact": "contact@nedazur.org",
    "events": [
     {
-     "datum": "2026-11-28",
-     "titel": "Oranje Borrel",
-     "plaats": "Saint Raphaël",
-     "tijd": "17:00-19:00",
-     "type": "informatief",
-     "bron": "https://www.nedazur.org/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-28",
-     "titel": "Cleveringabijeenkomst 2026",
-     "plaats": "Mougins",
-     "tijd": "11:00-15:00",
-     "type": "sportief",
-     "bron": "https://www.nedazur.org/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-29",
-     "titel": "Aankomst van Sinterklaas",
-     "plaats": "Cagnes-sur-Mer",
-     "tijd": "14:00-14:00",
-     "type": "cultureel",
-     "bron": "https://www.nedazur.org/_ical/public.ics"
-    },
-    {
-     "datum": "2026-12-02",
-     "titel": "Jeu de boules Sainte-Maxime",
-     "plaats": "Sainte-Maxime",
-     "tijd": "09:15-09:15",
-     "type": "sportief",
-     "bron": "https://www.nedazur.org/_ical/public.ics"
-    },
-    {
      "datum": "2026-12-11",
      "titel": "Golfwedstrijd Golf Bluegreen Sainte-Maxime",
      "plaats": "Sainte-Maxime",
@@ -211,7 +171,111 @@
      "bron": "https://www.nedazur.org/_ical/public.ics"
     },
     {
+     "datum": "2026-12-19",
+     "titel": "Aangeklede kerstborrel",
+     "plaats": "Nice",
+     "tijd": "16:00-18:00",
+     "type": "sociaal",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-01-06",
+     "titel": "Jeu de boules Sainte-Maxime",
+     "plaats": "Sainte-Maxime",
+     "tijd": "09:15-09:15",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-01-16",
+     "titel": "Nieuwjaarsreceptie",
+     "plaats": "Mougins",
+     "tijd": "11:30-13:30",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
      "datum": "2027-02-01",
+     "titel": "Jeu de boules Saint-Paul",
+     "plaats": "Saint-Paul de Vence",
+     "tijd": "09:30-09:30",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-02-03",
+     "titel": "Jeu de boules Sainte-Maxime",
+     "plaats": "Sainte-Maxime",
+     "tijd": "09:15-09:15",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-03-01",
+     "titel": "Jeu de boules Saint-Paul",
+     "plaats": "Saint-Paul de Vence",
+     "tijd": "09:30-09:30",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-03-03",
+     "titel": "Jeu de boules Sainte-Maxime",
+     "plaats": "Sainte-Maxime",
+     "tijd": "09:15-09:15",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-04-05",
+     "titel": "Jeu de boules Saint-Paul",
+     "plaats": "Saint-Paul de Vence",
+     "tijd": "09:30-09:30",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-04-07",
+     "titel": "Jeu de boules Sainte-Maxime",
+     "plaats": "Sainte-Maxime",
+     "tijd": "09:15-09:15",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-04-08",
+     "titel": "Workshop Computerbeveiliging",
+     "plaats": "Sainte-Maxime",
+     "tijd": "hele dag",
+     "type": "informatief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-05-03",
+     "titel": "Jeu de boules Saint-Paul",
+     "plaats": "Saint-Paul de Vence",
+     "tijd": "09:30-09:30",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-05-05",
+     "titel": "Jeu de boules Sainte-Maxime",
+     "plaats": "Sainte-Maxime",
+     "tijd": "09:15-09:15",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-06-02",
+     "titel": "Jeu de boules Sainte-Maxime",
+     "plaats": "Sainte-Maxime",
+     "tijd": "09:15-09:15",
+     "type": "sportief",
+     "bron": "https://www.nedazur.org/_ical/public.ics"
+    },
+    {
+     "datum": "2027-06-07",
      "titel": "Jeu de boules Saint-Paul",
      "plaats": "Saint-Paul de Vence",
      "tijd": "09:30-09:30",
@@ -236,78 +300,6 @@
    "contact": "contact@a-n-m.com",
    "events": [
     {
-     "datum": "2026-11-13",
-     "titel": "RAF Boules",
-     "plaats": "Flayosc",
-     "tijd": "14:00-17:00",
-     "type": "sportief",
-     "bron": "https://www.a-n-m.nl/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-18",
-     "titel": "Koor ANM-Vocale",
-     "plaats": "Fréjus",
-     "tijd": "13:00-17:00",
-     "type": "cultureel",
-     "bron": "https://www.a-n-m.nl/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-19",
-     "titel": "Cultuurgroep",
-     "plaats": "Aups",
-     "tijd": "10:00-14:00",
-     "type": "cultureel",
-     "bron": "https://www.a-n-m.nl/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-24",
-     "titel": "ANM Bridge",
-     "plaats": "Le Muy",
-     "tijd": "14:30-20:30",
-     "type": "informatief",
-     "bron": "https://www.a-n-m.nl/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-26",
-     "titel": "ANM &#39;Thanksgiving&#39; golf",
-     "plaats": "La Motte",
-     "tijd": "10:00-15:00",
-     "type": "sportief",
-     "bron": "https://www.a-n-m.nl/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-27",
-     "titel": "Vrijwilligersborrel 2026",
-     "plaats": "Hôtel L’Estirado, Les Adrets de L&#39;Esterel.",
-     "tijd": "14:00-17:00",
-     "type": "sociaal",
-     "bron": "https://www.a-n-m.nl/_ical/public.ics"
-    },
-    {
-     "datum": "2026-11-27",
-     "titel": "RAF Boules",
-     "plaats": "Flayosc",
-     "tijd": "14:00-17:00",
-     "type": "sportief",
-     "bron": "https://www.a-n-m.nl/_ical/public.ics"
-    },
-    {
-     "datum": "2026-12-02",
-     "titel": "Koor ANM-Vocale",
-     "plaats": "n.n.b.",
-     "tijd": "13:00-17:00",
-     "type": "cultureel",
-     "bron": "https://www.a-n-m.nl/_ical/public.ics"
-    },
-    {
-     "datum": "2026-12-04",
-     "titel": "Holland Apéro Provence (HAP) borrel",
-     "plaats": "Les Adrets-de-l&#39;Esterel",
-     "tijd": "17:00-19:00",
-     "type": "sociaal",
-     "bron": "https://www.a-n-m.nl/_ical/public.ics"
-    },
-    {
      "datum": "2026-12-11",
      "titel": "RAF Boules",
      "plaats": "Flayosc",
@@ -321,6 +313,14 @@
      "plaats": "n.n.b.",
      "tijd": "13:00-17:00",
      "type": "cultureel",
+     "bron": "https://www.a-n-m.nl/_ical/public.ics"
+    },
+    {
+     "datum": "2027-01-07",
+     "titel": "ANM &#39;Epiphanie&#39; golf",
+     "plaats": "La Motte",
+     "tijd": "10:00-15:00",
+     "type": "sportief",
      "bron": "https://www.a-n-m.nl/_ical/public.ics"
     },
     {
@@ -350,12 +350,20 @@
    "opmerking": "Publiceert events per maand als blogposts",
    "events": [
     {
-     "datum": "2026-11-29",
-     "titel": "Sinterklaasfeest",
+     "datum": "2027-01-21",
+     "titel": "Nieuwjaarsreceptie",
      "plaats": "niet vermeld",
      "tijd": "niet vermeld",
      "type": "sociaal",
-     "bron": "https://nlvp.fr/29-november-sinterklaasfeest/"
+     "bron": "https://nlvp.fr/21-januari-nieuwjaarsreceptie/"
+    },
+    {
+     "datum": "2027-02-05",
+     "titel": "Concert Jaap van Zweden",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "cultureel",
+     "bron": "https://nlvp.fr/5-februari-concert-jaap-van-zweden/"
     }
    ],
    "rubriek": "regionaal"
@@ -405,16 +413,16 @@
     {
      "titel": "Kerststukjes maken met Kerstengelen",
      "datum": "2026-12-16",
-     "tijd": "niet vermeld",
-     "plaats": "plaats niet vermeld",
+     "tijd": "13:30",
+     "plaats": "plaats nog te bevestigen",
      "type": "sociaal",
      "bron": "https://www.latulipe.net/nl/agenda#2026-12/1509"
     },
     {
      "titel": "Kerstwandeling en aansluitend kerstlunch",
      "datum": "2026-12-26",
-     "tijd": "niet vermeld",
-     "plaats": "Le Clou",
+     "tijd": "10:30",
+     "plaats": "Parkeerplaats achter de school in Mouzens",
      "type": "sociaal",
      "bron": "https://www.latulipe.net/nl/agenda#2026-12/1510"
     },
@@ -445,19 +453,11 @@
    "opmerking": "Platform van de Nederlandse ambassade in Parijs voor creatieve bedrijfstakken. 22 Avenue Victoria, 75001 Paris.",
    "events": [
     {
-     "datum": "2026-11-20",
-     "titel": "Boeklancering: Capitalism's Favorite Child",
+     "datum": "2027-01-14",
+     "titel": "Nieuwjaarsborrel",
      "plaats": "niet vermeld",
-     "tijd": "niet vermeld",
-     "type": "cultureel",
-     "bron": "https://atelierneerlandais.com/kalender/"
-    },
-    {
-     "datum": "2026-11-27",
-     "titel": "Johan de Witt Stichting: Geruchten en Reputatie in de Diplomatie",
-     "plaats": "niet vermeld",
-     "tijd": "niet vermeld",
-     "type": "informatief",
+     "tijd": "18:00-20:00",
+     "type": "sociaal",
      "bron": "https://atelierneerlandais.com/kalender/"
     }
    ],
@@ -479,30 +479,6 @@
    "opmerking": "Nederlandse Protestantse Kerk, 172 boulevard Vincent Auriol, 75013 Paris. Diensten ook via YouTube.",
    "events": [
     {
-     "datum": "2026-11-15",
-     "titel": "Kerkdienst",
-     "plaats": "172 boulevard Vincent Auriol 75013 Paris",
-     "tijd": "09:45",
-     "type": "kerkdienst",
-     "bron": "https://ernparis.fr/agenda/"
-    },
-    {
-     "datum": "2026-12-06",
-     "titel": "Kerkdienst - Doop Elisa Mirjam Braakman",
-     "plaats": "172 boulevard Vincent Auriol 75013 Paris",
-     "tijd": "09:45",
-     "type": "kerkdienst",
-     "bron": "https://ernparis.fr/agenda/"
-    },
-    {
-     "datum": "2026-12-25",
-     "titel": "Kerkdienst - Kerstmis",
-     "plaats": "172 boulevard Vincent Auriol 75013 Paris",
-     "tijd": "09:45",
-     "type": "kerkdienst",
-     "bron": "https://ernparis.fr/agenda/"
-    },
-    {
      "datum": "2027-01-17",
      "titel": "Kerkdienst",
      "plaats": "172 boulevard Vincent Auriol 75013 Paris",
@@ -512,6 +488,14 @@
     },
     {
      "datum": "2027-02-07",
+     "titel": "Kerkdienst",
+     "plaats": "172 boulevard Vincent Auriol 75013 Paris",
+     "tijd": "09:45",
+     "type": "kerkdienst",
+     "bron": "https://ernparis.fr/agenda/"
+    },
+    {
+     "datum": "2027-02-21",
      "titel": "Kerkdienst",
      "plaats": "172 boulevard Vincent Auriol 75013 Paris",
      "tijd": "09:45",
@@ -544,20 +528,44 @@
    ],
    "events": [
     {
-     "datum": "2026-11-19",
-     "titel": "Borrelmiddag Tarn/Garonne Moissac",
-     "plaats": "Ced & Alex LAtelier, 6 Place Roger Delthil in Moissac",
+     "datum": "2026-12-13",
+     "titel": "Borrelmiddag/daghap st Martin/Redon Lot op Bouysset",
+     "plaats": "Bouysset, Saint Martin le Redon",
+     "tijd": "15:00",
+     "type": "sociaal",
+     "bron": "https://www.lotgenoten.fr/borrelmiddag-daghap-st-martin-redon-lot-op-bouysset/"
+    },
+    {
+     "datum": "2026-12-19",
+     "titel": "Caféavond Monpazier 'Biere de la Bastide'",
+     "plaats": "Monpazier",
+     "tijd": "12:00",
+     "type": "sociaal",
+     "bron": "https://www.lotgenoten.fr/cafeavond-monpazier/"
+    },
+    {
+     "datum": "2027-01-01",
+     "titel": "UNOX Nieuwjaarsduik LOTgenoten",
+     "plaats": "Camping Le Couderc, Naussannes",
+     "tijd": "niet vermeld",
+     "type": "sociaal",
+     "bron": "https://www.lotgenoten.fr/unox-nieuwjaarsduik-lotgenoten-2026/"
+    },
+    {
+     "datum": "2027-01-03",
+     "titel": "Nieuwjaarsbrunch Villeneuve/Lot",
+     "plaats": "La Table du Marché, 18-22 rue Lakanal, 47300 Villeneuve sur Lot",
+     "tijd": "12:00",
+     "type": "sociaal",
+     "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
+    },
+    {
+     "datum": "2027-01-21",
+     "titel": "Borrelmiddag Tarn/Garonne Montauban",
+     "plaats": "Montauban (precieze locatie volgt in januari)",
      "tijd": "15:00-18:00",
      "type": "sociaal",
      "bron": "https://www.lotgenoten.fr/nieuw-borrelmiddag-voor-de-zuiderlijke-lotgenoten-tarn-et-garonne/"
-    },
-    {
-     "datum": "2026-11-27",
-     "titel": "Lotgenotenavond in Villeneuve sur Lot",
-     "plaats": "LA TABLE DU MARCHÉ, 18-22 rue Lakanal, 47300 Villeneuve sur Lot",
-     "tijd": "18:00",
-     "type": "sociaal",
-     "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
     }
    ],
    "rubriek": "regionaal"
@@ -594,30 +602,6 @@
    "contact": null,
    "opmerking": "Forum met 25.000+ leden. Café Jeudi is een wekelijkse, ongedwongen bijeenkomst via Google Meet, iedere donderdag van 18:00 tot 19:30 — toegang via de banner bovenaan het forum of de link in de nieuwsbrief. Al meer dan 5 jaar delen we verhalen en tips over wonen in Frankrijk; wat tijdens de covid-periode begon als sociaal moment, is inmiddels een vaste traditie geworden.",
    "events": [
-    {
-     "titel": "Café Jeudi — virtueel samenzijn",
-     "datum": "2026-11-19",
-     "tijd": "18:00-19:30",
-     "plaats": "Online (Google Meet, link op het forum)",
-     "type": "sociaal",
-     "bron": "https://www.nederlanders.fr"
-    },
-    {
-     "titel": "Café Jeudi — virtueel samenzijn",
-     "datum": "2026-11-26",
-     "tijd": "18:00-19:30",
-     "plaats": "Online (Google Meet, link op het forum)",
-     "type": "sociaal",
-     "bron": "https://www.nederlanders.fr"
-    },
-    {
-     "titel": "Café Jeudi — virtueel samenzijn",
-     "datum": "2026-12-03",
-     "tijd": "18:00-19:30",
-     "plaats": "Online (Google Meet, link op het forum)",
-     "type": "sociaal",
-     "bron": "https://www.nederlanders.fr"
-    },
     {
      "titel": "Café Jeudi — virtueel samenzijn",
      "datum": "2026-12-10",
@@ -657,6 +641,30 @@
      "plaats": "Online (Google Meet, link op het forum)",
      "type": "sociaal",
      "bron": "https://www.nederlanders.fr"
+    },
+    {
+     "titel": "Café Jeudi — virtueel samenzijn",
+     "datum": "2027-01-14",
+     "tijd": "18:00-19:30",
+     "plaats": "Online (Google Meet, link op het forum)",
+     "type": "sociaal",
+     "bron": "https://www.nederlanders.fr"
+    },
+    {
+     "titel": "Café Jeudi — virtueel samenzijn",
+     "datum": "2027-01-21",
+     "tijd": "18:00-19:30",
+     "plaats": "Online (Google Meet, link op het forum)",
+     "type": "sociaal",
+     "bron": "https://www.nederlanders.fr"
+    },
+    {
+     "titel": "Café Jeudi — virtueel samenzijn",
+     "datum": "2027-01-28",
+     "tijd": "18:00-19:30",
+     "plaats": "Online (Google Meet, link op het forum)",
+     "type": "sociaal",
+     "bron": "https://www.nederlanders.fr"
     }
    ],
    "rubriek": "hulporganisatie",
@@ -687,14 +695,6 @@
    "contact": null,
    "opmerking": "Publieke lijst 'Planning DBCRA <jaar>' op dbcra.nl/nederlandse-club-lyon (jaar in de kop). Alleen datum en titel; tijd en plaats volgen via persoonlijke uitnodiging en de datums zijn volgens de pagina nog niet definitief, daarom staat 'datum onder voorbehoud' bij de titel. Gelezen door een deterministische parser.",
    "events": [
-    {
-     "titel": "Sinterklaas (datum onder voorbehoud)",
-     "datum": "2026-12-03",
-     "tijd": "niet vermeld",
-     "plaats": "plaats nog te bevestigen",
-     "type": "sociaal",
-     "bron": "https://dbcra.nl/nederlandse-club-lyon/"
-    },
     {
      "titel": "DBCRA Kerstdiner (datum onder voorbehoud)",
      "datum": "2026-12-17",
@@ -754,35 +754,155 @@
    "opmerking": "Agenda-pagina bevat jaarkalender en uitgewerkte event-blokken (AfterNetWork borrels, Koningsdag, wandelingen, leesclub, paspoort pop-up).",
    "events": [
     {
-     "datum": "2026-11-16",
-     "titel": "AfterNetWork borrel",
-     "plaats": "Le comptoir Saint Sernin, Toulouse centrum",
-     "tijd": "18:00-20:00",
-     "type": "zakelijk",
-     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
-    },
-    {
-     "datum": "2026-11-25",
-     "titel": "ALV, borrel, boekenbeurs en etentje",
-     "plaats": "Café du Commerce, place Dupuy, Toulouse",
-     "tijd": "19:00",
-     "type": "bestuurlijk",
-     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
-    },
-    {
-     "datum": "2026-12-06",
-     "titel": "Sinterklaasfeest",
-     "plaats": "salle Limayrac, Quartier la Terrasse, 22 rue Xavier Darasse, 31500 Toulouse",
-     "tijd": "15:00",
-     "type": "sociaal",
-     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
-    },
-    {
      "datum": "2027-01-04",
      "titel": "Wandeling",
      "plaats": "niet vermeld",
      "tijd": "niet vermeld",
      "type": "sportief",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-01-29",
+     "titel": "Nieuwjaarsborrel",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "sociaal",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-02-05",
+     "titel": "AfterNetwork borrel",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "zakelijk",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-03-01",
+     "titel": "Wandeling",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "sportief",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-03-19",
+     "titel": "Leesclub",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "cultureel",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-03-24",
+     "titel": "AfterNetWork borrel",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "zakelijk",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-04-27",
+     "titel": "AfterNetWork borrel",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "zakelijk",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-05-20",
+     "titel": "Koningsdag receptie",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "sociaal",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-06-11",
+     "titel": "Leesclub",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "cultureel",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-07-16",
+     "titel": "Zomers etentje",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "sociaal",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-09-02",
+     "titel": "Leesclub",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "cultureel",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-10-01",
+     "titel": "Rentree borrel",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "sociaal",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-10-04",
+     "titel": "Wandeling",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "sportief",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-10-07",
+     "titel": "Leesclub",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "cultureel",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-10-11",
+     "titel": "Appelpluk uitje",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "sociaal",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-11-04",
+     "titel": "Leesclub",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "cultureel",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-11-16",
+     "titel": "AfterNetWork borrel",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "zakelijk",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-11-25",
+     "titel": "ALV, boekenbeurs, etentje",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "bestuurlijk",
+     "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
+    },
+    {
+     "datum": "2027-12-02",
+     "titel": "Leesclub",
+     "plaats": "niet vermeld",
+     "tijd": "niet vermeld",
+     "type": "cultureel",
      "bron": "https://www.neerlandia.fr/index.php/nl/agenda"
     }
    ],
@@ -803,34 +923,10 @@
    "opmerking": "Gezelligheidsvereniging voor Nederlanders en liefhebbers van Nederland in en om Lille. Geen agendapagina: de startpagina linkt losse activiteitenpagina's; datum en tijd worden daaruit gelezen, het jaar wordt afgeleid uit de weekdag.",
    "events": [
     {
-     "titel": "Kindermiddag",
-     "datum": "2026-11-22",
-     "tijd": "15:00",
-     "plaats": "plaats nog te bevestigen",
-     "type": "sociaal",
-     "bron": "https://www.cercleneerlandais.com/info-kindermiddag.html"
-    },
-    {
-     "titel": "Kookatelier",
-     "datum": "2026-12-02",
-     "tijd": "19:00",
-     "plaats": "Villeneuve d'Ascq",
-     "type": "sociaal",
-     "bron": "https://www.cercleneerlandais.com/info-kookatelier.html"
-    },
-    {
-     "titel": "Sinterklaasfeest",
-     "datum": "2026-12-06",
-     "tijd": "vanaf 15:00",
-     "plaats": "Lille",
-     "type": "sociaal",
-     "bron": "https://www.cercleneerlandais.com/aanmelden-sinterklaasfeest.html"
-    },
-    {
      "titel": "Sinterkerstborrel met quiz",
      "datum": "2026-12-17",
      "tijd": "19:00",
-     "plaats": "Lille, NŪ - Lille 59000 - 93, avenue le Corbusier Bar à cocktail",
+     "plaats": "Lille, bar le Lovibond 169 bd de la Liberté Lille",
      "type": "sociaal",
      "bron": "https://www.cercleneerlandais.com/sinterkerstborrel.html"
     }
@@ -1025,14 +1121,6 @@
    "events": [
     {
      "titel": "Maandelijkse ontmoeting met lunch",
-     "datum": "2026-12-03",
-     "tijd": "ca. 12:00 uur",
-     "plaats": "Restaurant l'Estela, Saint-Nexans",
-     "type": "sociaal",
-     "bron": "vast ritme (automatisch gegenereerd)"
-    },
-    {
-     "titel": "Maandelijkse ontmoeting met lunch",
      "datum": "2027-01-07",
      "tijd": "ca. 12:00 uur",
      "plaats": "Restaurant l'Estela, Saint-Nexans",
@@ -1066,6 +1154,14 @@
     {
      "titel": "Maandelijkse ontmoeting met diner",
      "datum": "2027-05-06",
+     "tijd": "ca. 18:00 uur",
+     "plaats": "Restaurant l'Estela, Saint-Nexans",
+     "type": "sociaal",
+     "bron": "vast ritme (automatisch gegenereerd)"
+    },
+    {
+     "titel": "Maandelijkse ontmoeting met diner",
+     "datum": "2027-06-03",
      "tijd": "ca. 18:00 uur",
      "plaats": "Restaurant l'Estela, Saint-Nexans",
      "type": "sociaal",

@@ -6999,10 +6999,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5db2f06267ba8b4496c538cf2119e649@infofrankrijk.com
-LAST-MODIFIED:20261010T160623Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+LAST-MODIFIED:20261209T050141Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
 SUMMARY:Bronheffing — PASRAU-aangifte en betaling
 DESCRIPTION:Prélèvement à la source – PASRAU\n\nDate limite pour la t
  élédéclaration PASRAU (revenus de remplacement) de décembre 2026 et le
@@ -7015,8 +7015,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:48a92ef034944646a8515e15197d864a@infofrankrijk.com
-LAST-MODIFIED:20261107T050255Z
-SEQUENCE:0
+LAST-MODIFIED:20261209T050141Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Btw-plichtige ondernemingen
+DESCRIPTION:Entreprises soumises à la TVA\n\nDate limite de dépôt de l'
+ état récapitulatif des clients pour les opérations intracommunautaires 
+ réalisées en décembre 2026.\n\nBron: https://www.impots.gouv.fr/profess
+ ionnel/calendrier-fiscal/2027-01\nOverzicht: https://infofrankrijk.com/fis
+ cale-kalender-frankrijk/
+URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e58796431cc5f15911048168979bf7e0@infofrankrijk.com
+LAST-MODIFIED:20261209T050141Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Btw-plichtige ondernemingen
@@ -7030,17 +7046,90 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:e58796431cc5f15911048168979bf7e0@infofrankrijk.com
+UID:100caa243b920a315d88fdf14b2b64ea@infofrankrijk.com
+LAST-MODIFIED:20261106T050333Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Taxe sur les véhicules de tourisme (taxe sur les émissions de dio
+ xyde de carbone \; taxe sur l’ancienneté des véhicules)
+DESCRIPTION:Entre le 15 et le 25 janvier 2027 :Si l'entreprise relève d'un
+  régime réel d'imposition : les taxes seront télédéclarées et télé
+ payées sur l'annexe n° 3310 A à la déclaration de la TVA de décembre 
+ ou du quatrième trimestre civil.\nSi l'entreprise n'est pas redevable de 
+ la TVA : les taxes seront télédéclarées et télépayées sur l'annexe 
+ n° 3310 A à la déclaration de TVA.\n\nBron: https://www.impots.gouv.fr/
+ professionnel/calendrier-fiscal/2027-01\nOverzicht: https://infofrankrijk.
+ com/fiscale-kalender-frankrijk/
+URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:445eaa9b841d62cda8d81145dc67908c@infofrankrijk.com
+LAST-MODIFIED:20261010T160623Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Bronheffing — DSN-aangifte en betaling
+DESCRIPTION:Prélèvement à la source – DSN\n\nDate limite pour la tél
+ édéclaration DSN de décembre 2026 (entreprises de moins de 50 salariés
+ ) et le télépaiement (paiement mensuel et option de paiement trimestriel
+ ).\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/202
+ 7-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
+URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cf9dfdd63d392e450dfae0de2c85a4f2@infofrankrijk.com
 LAST-MODIFIED:20261107T050255Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Btw-plichtige ondernemingen
-DESCRIPTION:Entreprises soumises à la TVA\n\nDate limite de dépôt de l'
- état récapitulatif des clients pour les opérations intracommunautaires 
- réalisées en décembre 2026.\n\nBron: https://www.impots.gouv.fr/profess
- ionnel/calendrier-fiscal/2027-01\nOverzicht: https://infofrankrijk.com/fis
- cale-kalender-frankrijk/
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270126
+SUMMARY:Btw — normaal belastingregime
+DESCRIPTION:Dit is een aangifte- of betaalperiode\, geen persoonlijke uiter
+ ste datum. Raadpleeg uw professionele belastingruimte voor uw exacte datum
+ .\n\nTVA régime réel normal d'imposition\n\nEntre les 15 et 25 janvier 2
+ 027\, dépôt et paiement de la déclaration mensuelle ou trimestrielle de
+  TVA à la date figurant dans votre espace professionnel.\n\nBron: https:/
+ /www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01\nOverzicht: ht
+ tps://infofrankrijk.com/fiscale-kalender-frankrijk/
+URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f77179407f6a544cf5bbe778aabb218@infofrankrijk.com
+LAST-MODIFIED:20261107T050255Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270126
+SUMMARY:Taxe annuelle sur les véhicules lourds de transport de marchandise
+ s
+DESCRIPTION:Dit is een aangifte- of betaalperiode\, geen persoonlijke uiter
+ ste datum. Raadpleeg uw professionele belastingruimte voor uw exacte datum
+ .\n\nEntre les 15 et 25 janvier 2027 : dépôt et paiement de l’annexe 3
+ 310 A pour les redevables au régime réel normal de TVA à la date de dé
+ pôt de la déclaration de TVA figurant dans votre espace professionnel.\n
+ \nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+ \nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
+URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd200038c094200f3895b703f75dbd40@infofrankrijk.com
+LAST-MODIFIED:20261106T050333Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Vennootschappen onderworpen aan vennootschapsbelasting (IS)
+DESCRIPTION:Sociétés soumises à l'IS\n\nDate limite de télépaiement du
+  solde de l'IS\, de la contribution sociale sur l'IS de 3\,3 % à l'aide d
+ u relevé de solde n° 2572\, si votre exercice est clos le 30 septembre 2
+ 027.\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2
+ 027-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
 URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -7082,58 +7171,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:445eaa9b841d62cda8d81145dc67908c@infofrankrijk.com
-LAST-MODIFIED:20261010T160623Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Bronheffing — DSN-aangifte en betaling
-DESCRIPTION:Prélèvement à la source – DSN\n\nDate limite pour la tél
- édéclaration DSN de décembre 2026 (entreprises de moins de 50 salariés
- ) et le télépaiement (paiement mensuel et option de paiement trimestriel
- ).\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/202
- 7-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
-URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:bd200038c094200f3895b703f75dbd40@infofrankrijk.com
-LAST-MODIFIED:20261106T050333Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Vennootschappen onderworpen aan vennootschapsbelasting (IS)
-DESCRIPTION:Sociétés soumises à l'IS\n\nDate limite de télépaiement du
-  solde de l'IS\, de la contribution sociale sur l'IS de 3\,3 % à l'aide d
- u relevé de solde n° 2572\, si votre exercice est clos le 30 septembre 2
- 027.\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2
- 027-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
-URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:100caa243b920a315d88fdf14b2b64ea@infofrankrijk.com
-LAST-MODIFIED:20261106T050333Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Taxe sur les véhicules de tourisme (taxe sur les émissions de dio
- xyde de carbone \; taxe sur l’ancienneté des véhicules)
-DESCRIPTION:Entre le 15 et le 25 janvier 2027 :Si l'entreprise relève d'un
-  régime réel d'imposition : les taxes seront télédéclarées et télé
- payées sur l'annexe n° 3310 A à la déclaration de la TVA de décembre 
- ou du quatrième trimestre civil.\nSi l'entreprise n'est pas redevable de 
- la TVA : les taxes seront télédéclarées et télépayées sur l'annexe 
- n° 3310 A à la déclaration de TVA.\n\nBron: https://www.impots.gouv.fr/
- professionnel/calendrier-fiscal/2027-01\nOverzicht: https://infofrankrijk.
- com/fiscale-kalender-frankrijk/
-URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:f0d99dd55d8d9c6dc4d5df9b5ae0ce5d@infofrankrijk.com
 LAST-MODIFIED:20261107T050255Z
 SEQUENCE:0
@@ -7149,43 +7186,6 @@ DESCRIPTION:Prélèvement et retenues à la source sur les RCM\n\nDate limi
   à la source sur les revenus de capitaux mobiliers (déclaration n° 2777
  ).\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/202
  7-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
-URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cf9dfdd63d392e450dfae0de2c85a4f2@infofrankrijk.com
-LAST-MODIFIED:20261107T050255Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270126
-SUMMARY:Btw — normaal belastingregime
-DESCRIPTION:Dit is een aangifte- of betaalperiode\, geen persoonlijke uiter
- ste datum. Raadpleeg uw professionele belastingruimte voor uw exacte datum
- .\n\nTVA régime réel normal d'imposition\n\nEntre les 15 et 25 janvier 2
- 027\, dépôt et paiement de la déclaration mensuelle ou trimestrielle de
-  TVA à la date figurant dans votre espace professionnel.\n\nBron: https:/
- /www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01\nOverzicht: ht
- tps://infofrankrijk.com/fiscale-kalender-frankrijk/
-URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3f77179407f6a544cf5bbe778aabb218@infofrankrijk.com
-LAST-MODIFIED:20261107T050255Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270126
-SUMMARY:Taxe annuelle sur les véhicules lourds de transport de marchandise
- s
-DESCRIPTION:Dit is een aangifte- of betaalperiode\, geen persoonlijke uiter
- ste datum. Raadpleeg uw professionele belastingruimte voor uw exacte datum
- .\n\nEntre les 15 et 25 janvier 2027 : dépôt et paiement de l’annexe 3
- 310 A pour les redevables au régime réel normal de TVA à la date de dé
- pôt de la déclaration de TVA figurant dans votre espace professionnel.\n
- \nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
- \nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
 URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

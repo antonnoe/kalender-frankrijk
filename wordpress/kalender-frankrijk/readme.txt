@@ -4,7 +4,7 @@ Tags: kalender, frankrijk, agenda
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 
 Toont de Kalender Frankrijk met een shortcode: data die ertoe doen voor Nederlanders en Belgen in Frankrijk.
@@ -13,9 +13,9 @@ Toont de Kalender Frankrijk met een shortcode: data die ertoe doen voor Nederlan
 
 Kalender Frankrijk is een uitgave van Communities Abroad. Eén kalender met belastingdata, uitkeringen en pensioenen, feestdagen, schoolvakanties, seizoen, verkiezingen en verenigingen. Alleen data die tegen de bron zijn gecontroleerd.
 
-Het blok heeft een maand- en een weekweergave, een filter per rubriek en een knop om de kalender (of één rubriek) in uw eigen agenda-app te zetten.
+Het blok heeft een maand- en een weekweergave, een filter per rubriek en een knop om de kalender (of één rubriek) in je eigen agenda-app te zetten.
 
-De data komt uit de openbare API van Kalender Frankrijk. De browser van de bezoeker haalt hem op; uw website doet geen aanroepen, er is geen opties-pagina en er wordt niets in de database bewaard.
+De data komt uit de openbare API van Kalender Frankrijk. De browser van de bezoeker haalt hem op; jouw website doet geen aanroepen, er is geen opties-pagina en er wordt niets in de database bewaard.
 
 Shortcode:
 
@@ -33,7 +33,7 @@ Rubrieken: fiscaal, uitkeringen, feestdagen, school, wonen, buiten, zorg, stemme
 
 == Changelog ==
 
-= 1.0.2 =
+= 1.0.3 =
 * Korte naam voor de nieuwe rubriek Moestuin.
 
 = 1.0.1 =

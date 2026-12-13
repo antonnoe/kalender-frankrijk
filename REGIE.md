@@ -76,3 +76,6 @@ https://kalender-frankrijk.vercel.app, Vercel deployt vanzelf vanuit main. Gecon
 
 1. Eenmalig de forumlink testen, zie `docs/FORUMLINK.md`.
 2. Het IFI-artikel op Infofrankrijk bestaat blijkbaar nog niet (de zoekopdracht vond er geen); de IFI-items verwijzen nu naar de pagina van de fiscale kalender.
+
+## Overal je, jij, jouw (13-12-2026)
+Besluit van de opdrachtgever (6 december 2026): overal de je-vorm, ook op Infofrankrijk. Omgezet: teksten in de plugin en op de startpagina, `data/verrijking-fiscaal.yaml`, `zorg.yaml` en `moestuin.yaml`, README's en docs. Externe fiscale feeds met de u-vorm gaan bij het inlezen door `naarJe()` (lib/bronnen.js), alleen voor weergave; de id blijft gelijk. Plugin 1.0.3: opnieuw uploaden in WordPress. De openingsalinea boven de kalender ("kies het filter Fiscaal als u alleen die wilt zien") staat in de WordPress-pagina zelf en moet daar worden aangepast.

@@ -8,7 +8,7 @@ Er is geen database en er zijn geen sleutels nodig. Alle data staat als leesbare
 
 ## De startpagina (keuzepagina)
 
-De startpagina `/` is een kaal keuzescherm: de bezoeker kiest of hij de kalender bekijkt op Infofrankrijk (website) of in InfoPoche (app), met daaronder de iCal-links per rubriek. De nieuwsbrief linkt hierheen met "Kalender Frankrijk →". De twee bestemmingen staan op één plek, in `lib/afnemers.js`, en wijzen sinds 2 november 2026 naar de pagina https://infofrankrijk.com/kalender-frankrijk/ en het scherm Kalender in InfoPoche (https://infopoche.fr/#/kalender). Na een wijziging daar draait u `npm run bouw`: dat genereert `public/index.html` uit `lib/afnemers.js` en de rubrieken in `lib/model.js` (script `scripts/maak-startpagina.js`). Commit het gegenereerde bestand mee; `npm test` faalt als het niet gelijk is aan wat het script maakt.
+De startpagina `/` is een kaal keuzescherm: de bezoeker kiest of hij de kalender bekijkt op Infofrankrijk (website) of in InfoPoche (app), met daaronder de iCal-links per rubriek. De nieuwsbrief linkt hierheen met "Kalender Frankrijk →". De twee bestemmingen staan op één plek, in `lib/afnemers.js`, en wijzen sinds 2 november 2026 naar de pagina https://infofrankrijk.com/kalender-frankrijk/ en het scherm Kalender in InfoPoche (https://infopoche.fr/#/kalender). Na een wijziging daar draai je `npm run bouw`: dat genereert `public/index.html` uit `lib/afnemers.js` en de rubrieken in `lib/model.js` (script `scripts/maak-startpagina.js`). Commit het gegenereerde bestand mee; `npm test` faalt als het niet gelijk is aan wat het script maakt.
 
 ## De kalender in een iframe (/kalender)
 
@@ -20,7 +20,7 @@ De startpagina `/` is een kaal keuzescherm: de bezoeker kiest of hij de kalender
 
 ## WordPress-plugin
 
-Voor Infofrankrijk.com (WordPress met Divi) staat er een plugin klaar die met de shortcode `[kalender_frankrijk]` de kalender toont: maand- en weekweergave, een filter per rubriek en een knop om de kalender in uw eigen agenda-app te zetten. De plugin leest alleen de openbare API van deze repo, in de browser van de bezoeker (geen PHP-aanroepen, geen opties-pagina, geen database). Uitleg in gewone taal voor de installatie: `wordpress/README.md`.
+Voor Infofrankrijk.com (WordPress met Divi) staat er een plugin klaar die met de shortcode `[kalender_frankrijk]` de kalender toont: maand- en weekweergave, een filter per rubriek en een knop om de kalender in je eigen agenda-app te zetten. De plugin leest alleen de openbare API van deze repo, in de browser van de bezoeker (geen PHP-aanroepen, geen opties-pagina, geen database). Uitleg in gewone taal voor de installatie: `wordpress/README.md`.
 
 - **Waar de zip staat:** https://kalender-frankrijk.vercel.app/download/kalender-frankrijk.zip, altijd de laatste versie (de zip staat in `public/download/` en gaat mee in git).
 - **Eerst bekijken:** https://kalender-frankrijk.vercel.app/pagina.html is de voorbeeldpagina met exact dezelfde JS en CSS op de achtergrond van Infofrankrijk (#f5f0eb).
@@ -31,14 +31,14 @@ Voor Infofrankrijk.com (WordPress met Divi) staat er een plugin klaar die met de
 
 ## Een datum toevoegen of aanpassen (via de GitHub-website)
 
-U hoeft niets te installeren. Elke rubriek heeft één bestand in `data/rubrieken/`: `fiscaal.yaml`, `uitkeringen.yaml`, `feestdagen.yaml`, `school.yaml`, `wonen.yaml`, `buiten.yaml`, `zorg.yaml`, `stemmen.yaml`, `genieten.yaml` en `verenigingen.yaml`.
+Je hoeft niets te installeren. Elke rubriek heeft één bestand in `data/rubrieken/`: `fiscaal.yaml`, `uitkeringen.yaml`, `feestdagen.yaml`, `school.yaml`, `wonen.yaml`, `buiten.yaml`, `zorg.yaml`, `stemmen.yaml`, `genieten.yaml` en `verenigingen.yaml`.
 
 1. Ga op github.com naar de repo `antonnoe/kalender-frankrijk`, open de map `data`, dan `rubrieken`, en klik op het bestand van de rubriek.
 2. Klik rechtsboven op het potloodje (Edit this file).
 3. Kopieer een bestaand blok (van `- id:` tot en met de laatste regel van dat blok) en plak het onderaan, met een lege regel ertussen.
 4. Pas het blok aan. Wijzig het `id` altijd: dat moet uniek zijn, bestaat uit kleine letters, cijfers en streepjes en blijft daarna altijd gelijk (abonnees in hun agenda houden zo hun afspraak).
 5. Klik op "Commit changes", laat "Commit directly to the main branch" staan en bevestig.
-6. Na een minuut of twee staat er bij de commit een groen vinkje of een rood kruis. Bij een rood kruis: klik erop, dan op "Details" bij "Controle van de data". De melding noemt het bestand en het regelnummer, bijvoorbeeld `genieten.yaml regel 42: datum 31-11-2026 bestaat niet`. Verbeter dat en sla opnieuw op. Wat er dan gebeurt: Vercel bouwt gewoon door, maar een blok met een fout wordt overgeslagen (de rest blijft werken), `/api/status` meldt `ok: false` met de fout, en de GitHub-controle geeft een rood kruis met dezelfde melding. Een fout blok verschijnt dus pas weer in de agenda en de nieuwsbrief als u het hebt verbeterd.
+6. Na een minuut of twee staat er bij de commit een groen vinkje of een rood kruis. Bij een rood kruis: klik erop, dan op "Details" bij "Controle van de data". De melding noemt het bestand en het regelnummer, bijvoorbeeld `genieten.yaml regel 42: datum 31-11-2026 bestaat niet`. Verbeter dat en sla opnieuw op. Wat er dan gebeurt: Vercel bouwt gewoon door, maar een blok met een fout wordt overgeslagen (de rest blijft werken), `/api/status` meldt `ok: false` met de fout, en de GitHub-controle geeft een rood kruis met dezelfde melding. Een fout blok verschijnt dus pas weer in de agenda en de nieuwsbrief als je het hebt verbeterd.
 7. Is het groen, dan is de nieuwe datum binnen enkele minuten in de API en in de agenda's. De nieuwsbrief neemt het de volgende ochtend mee.
 
 Voorbeeldblok (`data/rubrieken/genieten.yaml`):
@@ -58,7 +58,7 @@ Voorbeeldblok (`data/rubrieken/genieten.yaml`):
   toon_in: [nieuwsbrief, pagina, infopoche]
 ```
 
-Let op de spaties vóór de veldnamen (twee spaties) en de dubbele punt met een spatie erachter. Tekst met een dubbele punt erin zet u tussen aanhalingstekens.
+Let op de spaties vóór de veldnamen (twee spaties) en de dubbele punt met een spatie erachter. Tekst met een dubbele punt erin zet je tussen aanhalingstekens.
 
 ### De velden
 
@@ -71,7 +71,7 @@ Let op de spaties vóór de veldnamen (twee spaties) en de dubbele punt met een 
 | `wanneer` | zie hieronder |
 | `aftellen` | op hoeveel dagen vooraf het item terugkomt, bijvoorbeeld `[14, 7, 1]`. Weglaten mag: een fiscale of stem-deadline krijgt dan 14, 7 en 1, andere items krijgen geen aftelling. Bij een periode gaat het om dagen vóór het begin; bij een feestdag telt `0` voor de dag zelf |
 | `gebied` | een vaste lijst: `heel Frankrijk`, `zone A`, `zone B`, `zone C`, `Elzas-Moezel`, `Nederland`, `bergdepartementen`, `kust`, of een lijst departementsnummers zoals `[11, 34]`. Weglaten betekent heel Frankrijk. Items uit de verenigingsagenda krijgen automatisch het departement uit de postcode (vijf cijfers) in de plaats of titel; Corsica 20000 tot 20199 is `2A`, 20200 tot 20699 is `2B`; geen postcode, meer dan één departement of een onbekende postcode laat het gebied op `heel Frankrijk`, en dat betekent bij verenigingsitems: onbekend. Een andere waarde (bijvoorbeeld `Lyon`) is een rode fout; gebruik dan het departementsnummer `[69]` |
-| `tekst` | één neutrale zin zonder je of u. Alleen waar dat stroef wordt: `tekst_je` (nieuwsbrief, InfoPoche) en `tekst_u` (Infofrankrijk) |
+| `tekst` | één neutrale zin zonder je of jij. Alleen waar dat stroef wordt: `tekst_je` (nieuwsbrief, InfoPoche) en `tekst_u` (pagina op Infofrankrijk, ook in de je-vorm) |
 | `link` | bij voorkeur het artikel op Infofrankrijk |
 | `bron` | `{url: ..., gecontroleerd: JJJJ-MM-DD}`, allebei verplicht |
 | `status` | `vastgesteld` of `te_verifieren`. Te verifiëren komt alleen in de agenda-feeds (met de toevoeging "(te verifiëren)"), nooit in de API-lijst, de nieuwsbrief, InfoPoche of de pagina |
@@ -88,7 +88,7 @@ Een banner (feestperiode in de nieuwsbrief) heeft daarbij `soort: banner`, een p
 
 Eén datum, een periode, of een regel die het systeem zelf uitrekent. Alles hieronder mag, in een blok als `wanneer: ...`:
 
-| Zo schrijft u het | Betekenis |
+| Zo schrijf je het | Betekenis |
 |---|---|
 | `{datum: 2026-11-16}` | één datum (jaar-maand-dag) |
 | `{van: 2026-11-01, tot: 2027-03-31}` | één periode |

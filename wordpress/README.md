@@ -1,12 +1,12 @@
 # WordPress-plugin Kalender Frankrijk
 
-Met deze plugin zet u de Kalender Frankrijk op een pagina van Infofrankrijk.com. U typt één regel (een shortcode) en de kalender verschijnt, met een maandweergave, een weekweergave, een filter per rubriek en een knop om de kalender in uw eigen agenda-app te zetten.
+Met deze plugin zet je de Kalender Frankrijk op een pagina van Infofrankrijk.com. Je typt één regel (een shortcode) en de kalender verschijnt, met een maandweergave, een weekweergave, een filter per rubriek en een knop om de kalender in je eigen agenda-app te zetten.
 
 De plugin vraagt zelf niets aan de server van Infofrankrijk: de browser van de bezoeker haalt de data op bij https://kalender-frankrijk.vercel.app. Er is geen instellingenpagina en er wordt niets in de database bewaard.
 
 ## Eerst bekijken
 
-Hoe het blok eruitziet op een pagina met de achtergrond van Infofrankrijk, ziet u op https://kalender-frankrijk.vercel.app/pagina.html. Dat is exact dezelfde code als in de plugin.
+Hoe het blok eruitziet op een pagina met de achtergrond van Infofrankrijk, zie je op https://kalender-frankrijk.vercel.app/pagina.html. Dat is exact dezelfde code als in de plugin.
 
 ## Installeren
 
@@ -24,11 +24,11 @@ Hoe het blok eruitziet op een pagina met de achtergrond van Infofrankrijk, ziet 
 | `[kalender_frankrijk weergave="week"]` | de kalender in weekweergave |
 | `[kalender_frankrijk rubriek="fiscaal"]` | de kalender met de rubriek Fiscaal voorgekozen, voor een fiscale pagina |
 
-De rubrieken zijn `fiscaal`, `uitkeringen`, `feestdagen`, `school`, `wonen`, `buiten`, `zorg`, `stemmen`, `genieten` en `verenigingen`. De bezoeker kan het filter altijd zelf aanpassen. De shortcode heeft ook een attribuut `api`; dat hoeft u normaal nooit te gebruiken.
+De rubrieken zijn `fiscaal`, `uitkeringen`, `feestdagen`, `school`, `wonen`, `buiten`, `zorg`, `stemmen`, `genieten` en `verenigingen`. De bezoeker kan het filter altijd zelf aanpassen. De shortcode heeft ook een attribuut `api`; dat hoef je normaal nooit te gebruiken.
 
 ## Bijwerken
 
-Een nieuwe versie van de plugin staat altijd op dezelfde plek (het zipbestand hierboven). Upload hem opnieuw via Plugins, Nieuwe plugin, Plugin uploaden; WordPress vraagt dan of u de huidige versie wilt vervangen. De data in de kalender zelf werkt vanzelf bij, daarvoor hoeft u niets te doen.
+Een nieuwe versie van de plugin staat altijd op dezelfde plek (het zipbestand hierboven). Upload hem opnieuw via Plugins, Nieuwe plugin, Plugin uploaden; WordPress vraagt dan of je de huidige versie wilt vervangen. De data in de kalender zelf werkt vanzelf bij, daarvoor hoef je niets te doen.
 
 ## Voor wie de plugin wijzigt (beheer van de repo)
 

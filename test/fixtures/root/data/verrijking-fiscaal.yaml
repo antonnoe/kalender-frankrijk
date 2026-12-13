@@ -28,7 +28,7 @@ regels:
     feed: particulier
     doelgroepen: [huiseigenaar]
     groep: ifi
-    tekst: Uiterste datum om u aan te melden voor automatische afschrijving van de IFI op de vervaldatum.
+    tekst: Uiterste datum om je aan te melden voor automatische afschrijving van de IFI op de vervaldatum.
     link: https://infofrankrijk.com/fiscale-kalender-frankrijk/
   - patroon: IFI.*uiterste betaaldatum
     feed: particulier
@@ -36,7 +36,7 @@ regels:
     groep: ifi
     aftellen: [14, 7, 1]
     toon_in: [nieuwsbrief, pagina, infopoche]
-    tekst: Uiterste betaaldatum van de vermogensbelasting op vastgoed (IFI) als u niet online betaalt.
+    tekst: Uiterste betaaldatum van de vermogensbelasting op vastgoed (IFI) als je niet online betaalt.
     link: https://infofrankrijk.com/fiscale-kalender-frankrijk/
   - patroon: IFI.*online betaling
     feed: particulier
@@ -58,13 +58,13 @@ regels:
     doelgroepen: [huiseigenaar]
     aftellen: [14, 7, 1]
     toon_in: [nieuwsbrief, pagina, infopoche]
-    tekst: Uiterste datum om u aan te melden voor automatische afschrijving; daarna betaalt u in één keer op de vervaldatum.
+    tekst: Uiterste datum om je aan te melden voor automatische afschrijving; daarna betaal je in één keer op de vervaldatum.
   - patroon: Taxe foncière|Taxe d.habitation|Leegstand
     feed: particulier
     doelgroepen: [huiseigenaar]
     aftellen: [14, 7, 1]
     toon_in: [nieuwsbrief, pagina, infopoche]
-    tekst: Uiterste datum voor de betaling van deze lokale belasting op uw woning.
+    tekst: Uiterste datum voor de betaling van deze lokale belasting op jouw woning.
   # --- particulier: inkomstenbelasting ---
   - patroon: Online belastingaangifte gaat open|Ouverture du service
     feed: particulier
@@ -83,7 +83,7 @@ regels:
     tekst: Uiterste betaaldatum van het saldo inkomstenbelasting en sociale heffingen.
   - patroon: maandafschrijving|kwartaalafschrijving|maandelijkse afschrijving|Inkomstenbelasting en sociale heffingen
     feed: particulier
-    tekst: De belastingdienst schrijft deze termijn van uw rekening af; zorg dat het saldo aanwezig is.
+    tekst: De belastingdienst schrijft deze termijn van je rekening af; zorg dat het saldo aanwezig is.
   # --- Nederland ---
   - patroon: AOW wordt uitbetaald
     feed: nederland
@@ -107,7 +107,7 @@ regels:
     feed: nederland
     aftellen: [30, 14, 7, 1]
     toon_in: [nieuwsbrief, pagina, infopoche]
-    tekst: Laatste dag voor de Nederlandse aangifte inkomstenbelasting, tenzij u uitstel hebt aangevraagd.
+    tekst: Laatste dag voor de Nederlandse aangifte inkomstenbelasting, tenzij je uitstel hebt aangevraagd.
   - patroon: uitstel|Voorlopige aanslag|M-formulier|M-aangifte
     feed: nederland
     aftellen: [14, 7, 1]
@@ -121,7 +121,7 @@ regels:
   # --- professionnel: alles voor ondernemers, alleen op de pagina ---
   - patroon: Btw
     feed: professionnel
-    tekst: Btw-aangifte of btw-betaling voor ondernemers; welke datum voor u geldt hangt af van uw regime.
+    tekst: Btw-aangifte of btw-betaling voor ondernemers; welke datum voor jou geldt hangt af van je regime.
   - patroon: Bronheffing
     feed: professionnel
     tekst: Aangifte en betaling van de bronheffing (prélèvement à la source) door werkgevers.

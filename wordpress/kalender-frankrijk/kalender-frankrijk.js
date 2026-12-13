@@ -543,13 +543,13 @@
       var pid = 'kfr' + nr + '-abo';
       var kaart = h('div', { klas: 'kfr-kaart kfr-abo' }, [
         h('div', { klas: 'kfr-abo-rij' }, [
-          h('p', { tekst: 'Ook in uw eigen agenda-app?' }),
-          kn('kfr-agenda', 'Zet in uw agenda', { 'aria-expanded': s.aboOpen ? 'true' : 'false', 'aria-controls': pid, 'data-kf': 'abo', onclick: function () { s.aboOpen = !s.aboOpen; teken('abo'); } })
+          h('p', { tekst: 'Ook in je eigen agenda-app?' }),
+          kn('kfr-agenda', 'Zet in je agenda', { 'aria-expanded': s.aboOpen ? 'true' : 'false', 'aria-controls': pid, 'data-kf': 'abo', onclick: function () { s.aboOpen = !s.aboOpen; teken('abo'); } })
         ])
       ]);
       var paneel = h('div', { klas: 'kfr-abo-paneel', id: pid });
       if (s.aboOpen) {
-        paneel.appendChild(h('p', { klas: 'kfr-abo-uitleg', tekst: 'Uw agenda-app haalt de data zelf op en houdt ze bij. Kies de hele kalender of alleen een rubriek.' }));
+        paneel.appendChild(h('p', { klas: 'kfr-abo-uitleg', tekst: 'Jouw agenda-app haalt de data zelf op en houdt ze bij. Kies de hele kalender of alleen een rubriek.' }));
         var regels = [h('li', {}, [externeLink(api + '/ical/alles.ics', 'Hele kalender', 'kfr-link')])];
         s.rubrieken.forEach(function (r) {
           regels.push(h('li', {}, [externeLink(api + '/ical/' + encodeURIComponent(r.id) + '.ics', schoon(r.naam), 'kfr-link')]));

@@ -134,3 +134,13 @@ test('feestdagen: Franse naam in de titel, toelichting na de vaste zin', () => {
   assert.match(per['2026-04-06'].tekst, /dicht\.$/, 'zonder toelichting alleen de vaste zin');
   for (const i of items) assert.ok(!/[\u2013\u2014]/.test(i.titel + i.tekst));
 });
+
+test('naarJe zet de u-vorm uit externe bronnen om in je, jij en jouw', async () => {
+  const { naarJe } = await import('../lib/bronnen.js');
+  assert.equal(naarJe('Voorlopige aanslag 2026 aanvragen als u geen aangifte hoeft te doen'), 'Voorlopige aanslag 2026 aanvragen als je geen aangifte hoeft te doen');
+  assert.equal(naarJe('Moet u wel aangifte doen, dan kan het tot het moment van uw aangifte.'), 'Moet je wel aangifte doen, dan kan het tot het moment van jouw aangifte.');
+  assert.equal(naarJe('Kreeg u een aangiftebrief, dan doet u aangifte.'), 'Kreeg je een aangiftebrief, dan doe je aangifte.');
+  assert.equal(naarJe('Kunt u dat? Heeft u tijd? Bent u er?'), 'Kun je dat? Heb je tijd? Ben je er?');
+  assert.equal(naarJe('Raadpleeg uw belastingruimte'), 'Raadpleeg jouw belastingruimte');
+  assert.equal(naarJe('Tekst zonder voornaamwoord, U.S. Naval Observatory, où est-ce, au 5 mai'), 'Tekst zonder voornaamwoord, U.S. Naval Observatory, où est-ce, au 5 mai');
+});

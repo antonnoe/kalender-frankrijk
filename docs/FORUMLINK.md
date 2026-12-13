@@ -22,7 +22,7 @@ Het veld `gesprek` geeft een item de link "Bespreek op het forum →" naar https
 
 - `forum_url` is de kale url `https://www.nederlanders.fr/profiles/blog/new`, alleen bij items met `gesprek: ja`. Deadlines hebben geen forumlink.
 - `forum_aanzet` is per item een kant-en-klare aanzet: `{titel, tekst}` met de titel van het item (met de datum erbij) en de eerste zin plus een uitnodigende vraag. De pagina op Infofrankrijk toont die aanzet met een kopieerknop, zoals het ontwerp voorschreef voor het geval vooraf invullen niet kan.
-- In `lib/forum.js` staat één instelling, `FORUM_PREFILL_TITEL`. Staat die op `null`, dan wordt niets toegevoegd. Zet u er een parameternaam in (bijvoorbeeld `'title'`), dan krijgt elke `forum_url` `?title=<aanzettitel>` erbij. Verder hoeft er niets te veranderen.
+- In `lib/forum.js` staat één instelling, `FORUM_PREFILL_TITEL`. Staat die op `null`, dan wordt niets toegevoegd. Zet je er een parameternaam in (bijvoorbeeld `'title'`), dan krijgt elke `forum_url` `?title=<aanzettitel>` erbij. Verder hoeft er niets te veranderen.
 
 ## Eén controle voor de opdrachtgever (eenmalig, twee minuten)
 

@@ -45,7 +45,7 @@ Eigen jaarkalender (seizoen en mijlpalen, niemand anders houdt dit bij voor deze
 4. Bosbrand alleen in het seizoen en bij een actuele waarschuwing.
 5. Geen links naar persaggregators; geen beelden van derden; officiële bronnen met bronvermelding.
 6. Zo eenvoudig mogelijk; gebruikers niet opsluiten (per rubriek een eigen iCal, lezer kiest); toekomstbestendig (data in een repo, geen afhankelijkheid van de WordPress-server; als een externe bron wegvalt blijft de laatste kopie werken).
-7. Nederlands, u-vorm op Infofrankrijk, je-vorm in de nieuwsbrief en InfoPoche; huisstijl #800000, achtergrond #f5f0eb, kaarten #faf5f5 met rand #ecd9d9, Poppins koppen, Mulish tekst; themabeelden zoals InfoPoche (pictogram in themakleur op getinte achtergrond, nooit foto's van derden).
+7. Nederlands, overal de je-vorm (je, jij, jouw), ook op Infofrankrijk (besluit 6 december 2026, was: u-vorm op Infofrankrijk); huisstijl #800000, achtergrond #f5f0eb, kaarten #faf5f5 met rand #ecd9d9, Poppins koppen, Mulish tekst; themabeelden zoals InfoPoche (pictogram in themakleur op getinte achtergrond, nooit foto's van derden).
 8. Opmaakregels voor teksten: geen lange streepjes (komma's), geen "ecosysteem" (zeg "netwerk van platforms"), titels in Nederlandse zinsopbouw met kleine letters.
 
 ## Afnemers

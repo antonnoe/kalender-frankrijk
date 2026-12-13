@@ -13,7 +13,7 @@ const css = bron('kalender-frankrijk.css');
 
 test('PHP heeft de pluginkop en de shortcode', () => {
   for (const regel of [
-    'Plugin Name: Kalender Frankrijk', 'Version: 1.0.2', 'Author: Communities Abroad', 'Author URI: https://www.communitiesabroad.com',
+    'Plugin Name: Kalender Frankrijk', 'Version: 1.0.3', 'Author: Communities Abroad', 'Author URI: https://www.communitiesabroad.com',
     'Text Domain: kalender-frankrijk', 'Requires at least: 6.0', 'Requires PHP: 7.4', 'Description:',
   ]) assert.ok(php.includes(regel), regel);
   assert.ok(/add_shortcode\(\s*'kalender_frankrijk'/.test(php));
@@ -74,7 +74,7 @@ test('JS: de vaste instellingen uit de opdracht', () => {
   assert.ok(js.includes('De kalender is nu niet bereikbaar.'));
   assert.ok(js.includes('Opnieuw proberen'));
   assert.ok(js.includes('Toon alles'));
-  assert.ok(js.includes('Zet in uw agenda'));
+  assert.ok(js.includes('Zet in je agenda'));
   assert.ok(js.includes('Kalender Frankrijk is een uitgave van Communities Abroad. Alleen data die tegen de bron zijn gecontroleerd.'));
   assert.ok(js.includes("indexOf('pagina')"), 'filter op toon_in pagina');
 });

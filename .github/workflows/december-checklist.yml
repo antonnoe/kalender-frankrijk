@@ -20,7 +20,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           JAAR=$(( $(date -u +%Y) + 1 ))
-          gh issue create --repo "$GITHUB_REPOSITORY" --title "Jaarronde: data voor $JAAR bijwerken" --body "Neem deze bronnen met de hand over voor $JAAR (bestanden in data/rubrieken/). Zet wat u nog niet zeker weet op status te_verifieren.
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Jaarronde: data voor $JAAR bijwerken" --body "Neem deze bronnen met de hand over voor $JAAR (bestanden in data/rubrieken/). Zet wat je nog niet zeker weet op status te_verifieren.
 
           - [ ] Verkiezingsdata Frankrijk en inschrijfdeadline kiezers (Service-Public F1939)
           - [ ] Verkiezingen Nederland (Kiesraad)

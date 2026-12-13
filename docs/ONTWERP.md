@@ -70,7 +70,7 @@ Elke datum is één blok in het bestand van zijn rubriek. Velden in gewone woord
 - **wanneer**: een datum, of een periode met begin en einde. Herhaling als regel: `jaarlijks 11-11`, `derde donderdag van november`, `laatste zondag van maart`, `pasen +1` (Paasmaandag), `pasen -2` (Goede Vrijdag), of een vaste lijst data per jaar. Pasen rekent het systeem zelf uit.
 - **aftellen**: lijst van dagen vooraf waarop het item terugkomt, bijvoorbeeld 30, 14, 7, 1. Standaard voor een deadline 14, 7, 1; nooit alleen de dag zelf. Bij een periode: melding op de begindag, en valt die op zondag of een feestdag, ook op de eerste werkdag daarna.
 - **gebied**: heel Frankrijk, zone A, B of C, departementen, Elzas-Moezel, of Nederland.
-- **tekst**: één neutrale zin zonder je of u. Alleen waar dat stroef wordt een eigen `tekst_je` (nieuwsbrief, InfoPoche) en `tekst_u` (Infofrankrijk).
+- **tekst**: één neutrale zin zonder je of jij. Alleen waar dat stroef wordt een eigen `tekst_je` (nieuwsbrief, InfoPoche) en `tekst_u` (pagina op Infofrankrijk, ook in de je-vorm).
 - **link**: bij voorkeur het Infofrankrijk-artikel; **bron** met url en datum van controle.
 - **status**: vastgesteld of te verifiëren. Te verifiëren komt wel op de pagina (met label), nooit in de nieuwsbrief.
 - **toon in**: nieuwsbrief, pagina, InfoPoche (elk ja of nee).

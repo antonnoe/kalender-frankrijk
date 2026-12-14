@@ -17,8 +17,7 @@ export function startpaginaHtml() {
 <html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kalender Frankrijk</title>
 <meta name="description" content="Alle data die ertoe doen voor Nederlanders en Belgen in Frankrijk: belastingen, uitkeringen, feestdagen, schoolvakanties, seizoen en verenigingen.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&family=Poppins:wght@500;600&display=swap">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f5f0eb;color:#333;font:16px/1.7 Mulish,'Segoe UI',Arial,sans-serif}

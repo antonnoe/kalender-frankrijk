@@ -130,7 +130,8 @@ test('voorbeeldpagina gebruikt dezelfde code, met lettertypen alleen hier', () =
   assert.ok(pagina.includes('href="/plugin/kalender-frankrijk.css"'));
   assert.ok(pagina.includes('src="/plugin/kalender-frankrijk.js"'));
   assert.ok(/<div class="kfr" data-kfr /.test(pagina));
-  assert.ok(pagina.includes('fonts.googleapis.com'));
+  assert.ok(pagina.includes('href="/fonts/fonts.css"'));
+  assert.ok(!/googleapis|gstatic/.test(pagina));
   assert.ok(pagina.includes('#f5f0eb'));
 });
 

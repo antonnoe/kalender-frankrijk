@@ -1288,6 +1288,21 @@
   gesprek: nee
   opmerking: "Vierde zondag voor Kerstmis, tot en met 2036."
 
+- id: tweede-advent
+  titel: "Tweede advent"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datums: [2027-12-05, 2028-12-10, 2029-12-09, 2030-12-08, 2031-12-07, 2032-12-05, 2033-12-04, 2034-12-10, 2035-12-09, 2036-12-07]}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De tweede zondag van de advent."
+  bron: {url: "https://fr.wikipedia.org/wiki/Avent", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+  opmerking: "Een week na eerste advent, tot en met 2036."
+
 - id: derde-advent
   titel: "Derde advent"
   rubriek: genieten
@@ -1302,6 +1317,21 @@
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: nee
   opmerking: "Twee weken na eerste advent, tot en met 2036."
+
+- id: vierde-advent
+  titel: "Vierde advent"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datums: [2027-12-19, 2028-12-24, 2029-12-23, 2030-12-22, 2031-12-21, 2032-12-19, 2033-12-18, 2034-12-24, 2035-12-23, 2036-12-21]}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De vierde en laatste zondag van de advent, vlak voor Kerstmis."
+  bron: {url: "https://fr.wikipedia.org/wiki/Avent", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+  opmerking: "Drie weken na eerste advent, tot en met 2036."
 
 - id: geboortedag-edith-piaf
   titel: "Geboortedag van Édith Piaf (1915)"

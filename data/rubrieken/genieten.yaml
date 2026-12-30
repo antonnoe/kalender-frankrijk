@@ -32,6 +32,21 @@
   gesprek: ja
   opmerking: "Persdossier galette 2025 van de Confédération nationale de la boulangerie-pâtisserie française: Épiphanie op 6 januari, verkoop en traditie de hele maand januari."
 
+- id: driekoningen
+  titel: "Driekoningen (Épiphanie)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 06-01"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 6 januari is het Driekoningen. In Frankrijk hoort daar de galette des rois bij, met een verstopte fève."
+  bron: {url: https://boulangerie.org/wp-content/uploads/DP-galette-2025.pdf, gecontroleerd: 2026-11-02}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+  opmerking: "Zelfde bron als galette-des-rois: Épiphanie op 6 januari."
+
 - id: chandeleur
   titel: "Crêpes op Chandeleur"
   rubriek: genieten

@@ -59,3 +59,13 @@ test('na de jaarwisseling blijft ook het lopende jaar compleet', () => {
     for (const j of [Math.max(2027, nu), nu + JAREN_VOORUIT]) controleerJaar(res, j);
   }
 });
+
+test('Driekoningen staat elk jaar op 6 januari, precies een keer', async () => {
+  const { laadAlles, ROOT } = await import('../lib/laden.js');
+  const { itemsInBereik } = await import('../lib/engine.js');
+  const { items } = laadAlles(ROOT, { bron: `${ROOT}/test/fixtures/echt/bron`, vandaag: '2026-12-30' });
+  for (const jaar of [2027, 2028, 2036]) {
+    const dag = itemsInBereik(items, `${jaar}-01-06`, `${jaar}-01-06`, {}, '').filter((i) => /driekoningen/i.test(i.titel));
+    assert.deepEqual(dag.map((i) => i.id), ['driekoningen'], String(jaar));
+  }
+});

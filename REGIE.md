@@ -83,3 +83,5 @@ Besluit van de opdrachtgever (6 december 2026): overal de je-vorm, ook op Infofr
 ## Openen op een dag: /kalender?dag=JJJJ-MM-DD (30 december 2026)
 
 Voor de dagbanner van Nederlanders.fr. Met een geldige datum (vorig jaar tot en met tien jaar vooruit, `leesDagParam` in `public/kalender/kalender-weergave.js`) opent de maand van die dag met de dag gekozen; op de telefoon staat de dag in de lijst gemarkeerd en bovenaan, ook als er niets op valt. Ongeldig of zonder `dag` verandert er niets. De pagina stuurt dan ook `{type: 'kalender-dag', y}` naar de pagina eromheen: een iframe op volle hoogte kan zelf niet scrollen. API, iCal, plugin, InfoPoche en nieuwsbrief zijn niet geraakt.
+
+Driekoningen (6 januari, elk jaar) is sinds 30-12-2026 een eigen item in genieten.yaml.

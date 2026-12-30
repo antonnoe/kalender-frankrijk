@@ -142,15 +142,15 @@
   rubriek: genieten
   soort: periode
   doelgroepen: [iedereen]
-  wanneer: {van: 2027-01-06, tot: 2027-02-02}
+  wanneer: {van: 2027-01-06, tot: 2027-02-09}
   aftellen: [7, 1]
   gebied: "heel Frankrijk"
-  tekst: "De wintersolden beginnen woensdag 6 januari om 8.00 uur en duren vier weken; in een paar grensdepartementen gelden andere data."
-  bron: {url: https://www.service-public.gouv.fr/particuliers/actualites/A17952, gecontroleerd: 2026-11-02}
+  tekst: "De wintersolden beginnen woensdag 6 januari om 8.00 uur en duren dit jaar vijf weken, tot en met 9 februari; in een paar grensdepartementen gelden andere data."
+  bron: {url: https://www.service-public.gouv.fr/particuliers/actualites/A17952, gecontroleerd: 2026-12-30}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: nee
-  opmerking: "Regel uit de bron: tweede woensdag van januari, of de eerste als de tweede na de 12e valt; in 2027 is dat 6 januari."
+  opmerking: "Regel uit de bron: tweede woensdag van januari, of de eerste als de tweede na de 12e valt; in 2027 is dat 6 januari. Bij arrêté van 22-12-2026 eenmalig verlengd van vier naar vijf weken."
 
 - id: soldes-ete-2027
   titel: "Soldes d'été"

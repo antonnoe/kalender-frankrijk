@@ -127,11 +127,11 @@
   aftellen: [1]
   gebied: "Nederland"
   tekst: "In Nederland lopen kinderen op 11 november met lampions langs de deuren; in Frankrijk is het dezelfde dag de wapenstilstand."
-  bron: {url: https://www.rijksoverheid.nl/, gecontroleerd: 2026-11-02}
-  status: te_verifieren
+  bron: {url: https://www.euraxess.nl/netherlands/news/dutch-customs-you-might-not-know-about, gecontroleerd: 2026-12-30}
+  status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: nee
-  opmerking: "Geen gezaghebbende bron gevonden; immaterieelerfgoed.nl gaf 404 op de opgevraagde pagina."
+  opmerking: "Euraxess Nederland: 11 november, lampions langs de deuren."
 
 - id: sinterklaasavond
   titel: "Sinterklaasavond"
@@ -141,19 +141,19 @@
   wanneer: {regel: "jaarlijks 05-12"}
   aftellen: [14, 1]
   gebied: "Nederland"
-  tekst: "Pakjesavond is in Nederland een gedenkdag, geen vrije dag; veel Nederlandse verenigingen in Frankrijk vieren het eerder."
-  bron: {url: https://www.immaterieelerfgoed.nl/nl/sinterklaasfeest, gecontroleerd: 2026-11-02}
-  status: te_verifieren
+  tekst: "Pakjesavond is in Nederland geen vrije dag; veel Nederlandse verenigingen in Frankrijk vieren het eerder."
+  bron: {url: https://www.kabk.nl/praktische-zaken/studeren-in-den-haag/national-holidays-and-festivities, gecontroleerd: 2026-12-30}
+  status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: nee
-  opmerking: "immaterieelerfgoed.nl gaf 403; geen andere gezaghebbende bron gevonden."
+  opmerking: "5 december, geen officiele vrije dag."
 
 - id: koningsdag
   titel: "Koningsdag"
   rubriek: feestdagen
   soort: datum
   doelgroepen: [iedereen]
-  wanneer: {regel: "jaarlijks 27-04"}
+  wanneer: {regel: "jaarlijks 27-04, niet op zondag"}
   aftellen: [7, 1]
   gebied: "Nederland"
   tekst: "Op 27 april viert Nederland Koningsdag; in Frankrijk is het een gewone werkdag, ambassade en verenigingen organiseren soms een receptie."
@@ -161,7 +161,7 @@
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: nee
-  opmerking: "Bron: 27 april, de dag ervoor als 27 april op zondag valt; in 2027 is dat dinsdag 27 april."
+  opmerking: "Bron: 27 april, de dag ervoor als 27 april op zondag valt (zoals in 2031)."
 
 - id: dodenherdenking
   titel: "Nationale Dodenherdenking"
@@ -172,11 +172,11 @@
   aftellen: [1]
   gebied: "Nederland"
   tekst: "Op 4 mei om 20.00 uur herdenkt Nederland met twee minuten stilte; in Frankrijk zijn er herdenkingen bij Nederlandse oorlogsgraven."
-  bron: {url: https://www.4en5mei.nl/, gecontroleerd: 2026-11-02}
-  status: te_verifieren
+  bron: {url: https://www.rijksoverheid.nl/onderwerpen/tweede-wereldoorlog/nationale-herdenkingen, gecontroleerd: 2026-12-30}
+  status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: nee
-  opmerking: "4en5mei.nl (Nationaal Comité) bereikt, maar de voorpagina noemt de data niet expliciet; nog een pagina met de datum zoeken."
+  opmerking: "Rijksoverheid: altijd op 4 mei, 20.00 uur twee minuten stilte."
 
 - id: bevrijdingsdag
   titel: "Bevrijdingsdag"
@@ -186,27 +186,27 @@
   wanneer: {regel: "jaarlijks 05-05"}
   aftellen: [1]
   gebied: "Nederland"
-  tekst: "Op 5 mei viert Nederland de bevrijding; Frankrijk viert de capitulatie op 8 mei, in 2027 een zaterdag."
-  bron: {url: https://www.4en5mei.nl/, gecontroleerd: 2026-11-02}
-  status: te_verifieren
+  tekst: "Op 5 mei viert Nederland de bevrijding; Frankrijk viert het einde van de oorlog op 8 mei."
+  bron: {url: https://www.rijksoverheid.nl/onderwerpen/tweede-wereldoorlog/bevrijdingsdag-5-mei, gecontroleerd: 2026-12-30}
+  status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: nee
-  opmerking: "4en5mei.nl (Nationaal Comité) bereikt, maar de voorpagina noemt de data niet expliciet; nog een pagina met de datum zoeken."
+  opmerking: "5 mei, de dag na de Nationale Herdenking."
 
 - id: moederdag-2027
   titel: "Moederdag in Nederland"
   rubriek: feestdagen
   soort: datum
   doelgroepen: [iedereen]
-  wanneer: {datum: 2027-05-09}
+  wanneer: {regel: "tweede zondag van mei"}
   aftellen: [7]
   gebied: "heel Frankrijk"
-  tekst: "Zondag 9 mei is het Moederdag in Nederland, de tweede zondag van mei."
-  bron: {url: https://nl.wikipedia.org/wiki/Moederdag, gecontroleerd: 2026-11-02}
-  status: te_verifieren
+  tekst: "Moederdag in Nederland is altijd de tweede zondag van mei; in Frankrijk valt het meestal later."
+  bron: {url: https://www.weeronline.nl/nieuws/weer-met-moederdag-in-het-verleden, gecontroleerd: 2026-12-30}
+  status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: nee
-  opmerking: "Tweede zondag van mei is gewoonte, geen wettelijke datum; geen gezaghebbende bron gevonden."
+  opmerking: "Bron (Weeronline): Moederdag valt elk jaar op de tweede zondag van mei."
 
 - id: fete-des-meres-2027
   titel: "Fête des mères in Frankrijk"
@@ -217,11 +217,109 @@
   aftellen: [7]
   gebied: "heel Frankrijk"
   tekst: "Zondag 30 mei is het Fête des mères in Frankrijk, drie weken later dan Moederdag in Nederland."
-  bron: {url: https://fr.wikipedia.org/wiki/F%C3%AAte_des_m%C3%A8res, gecontroleerd: 2026-11-02}
-  status: te_verifieren
+  bron: {url: https://www.laposte.fr/fete-des-meres, gecontroleerd: 2026-12-30}
+  status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: nee
-  opmerking: "Regel (loi du 24 mai 1950, art. D215-1 Code de l'action sociale et des familles): laatste zondag van mei, de eerste zondag van juni als Pinksteren op die zondag valt. Pinksteren 2027 is 16 mei, dus 30 mei. Legifrance gaf 403 en laposte.fr 403; regel niet in een primaire bron gezien."
+  opmerking: "Bron (La Poste): laatste zondag van mei, bij Pinksteren de eerste zondag van juni. 2027 is dat 30 mei. Latere jaren worden berekend (lib/berekend.js)."
+
+- id: valentijnsdag
+  titel: "Valentijnsdag"
+  rubriek: feestdagen
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 14-02"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 14 februari is het Valentijnsdag, in Frankrijk de Saint-Valentin."
+  bron: {url: "https://calendar.google.com/calendar/ical/nl.dutch%23holiday%40group.v.calendar.google.com/public/basic.ics", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: eerste-paasdag
+  titel: "Eerste paasdag"
+  rubriek: feestdagen
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "pasen"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Paaszondag; in Frankrijk is de maandag erna de vrije dag."
+  bron: {url: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsovereenkomst-en-cao/officiele-feestdagen", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: eerste-pinksterdag
+  titel: "Eerste pinksterdag"
+  rubriek: feestdagen
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "pasen +49"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Pinksterzondag, zeven weken na Pasen."
+  bron: {url: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsovereenkomst-en-cao/officiele-feestdagen", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: kerstavond
+  titel: "Kerstavond"
+  rubriek: feestdagen
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 24-12"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 24 december is het kerstavond, in Frankrijk le réveillon de Noël."
+  bron: {url: "https://calendar.google.com/calendar/ical/nl.dutch%23holiday%40group.v.calendar.google.com/public/basic.ics", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: tweede-kerstdag-nederland
+  titel: "Tweede kerstdag in Nederland"
+  rubriek: feestdagen
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 26-12"}
+  aftellen: []
+  gebied: "Nederland"
+  tekst: "In Nederland is 26 december tweede kerstdag; in Frankrijk is het buiten Elzas-Moezel geen feestdag."
+  bron: {url: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsovereenkomst-en-cao/officiele-feestdagen", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: oudejaarsavond
+  titel: "Oudejaarsavond"
+  rubriek: feestdagen
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 31-12"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 31 december vieren de Fransen de Saint-Sylvestre, de laatste avond van het jaar."
+  bron: {url: "https://calendar.google.com/calendar/ical/nl.dutch%23holiday%40group.v.calendar.google.com/public/basic.ics", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: vaderdag
+  titel: "Vaderdag"
+  rubriek: feestdagen
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "derde zondag van juni"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De derde zondag van juni is het Vaderdag, in Nederland en in Frankrijk op dezelfde dag."
+  bron: {url: "https://calendar.google.com/calendar/ical/nl.dutch%23holiday%40group.v.calendar.google.com/public/basic.ics", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
 
 - id: fete-de-la-musique
   titel: "Fête de la musique"
@@ -293,7 +391,7 @@
   rubriek: feestdagen
   soort: banner
   doelgroepen: [iedereen]
-  wanneer: {regel: "jaarlijks 27-04 tot 27-04"}
+  wanneer: {regel: "jaarlijks 27-04, niet op zondag tot 27-04, niet op zondag"}
   aftellen: []
   gebied: "Nederland"
   tekst: "Fijne Koningsdag · Bonne fête du Roi"

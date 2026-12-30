@@ -10,8 +10,11 @@ import { laadAlles } from '../lib/laden.js';
 
 const DATA = join(import.meta.dirname, '..', 'data');
 const lees = (p) => JSON.parse(readFileSync(join(DATA, p), 'utf8'));
-const bron = lees('bron/verenigingen.json');
-const locaties = lees('bron/ver-locaties.json');
+// Vaste kopie van 11-12-2026. Nooit de dagelijkse kopie in data/bron: die verandert, en dan hield een verdwenen activiteit de hele
+// dagelijkse bijwerking tegen (gebeurd van 12 tot en met 30 december 2026).
+const VAST = join(import.meta.dirname, 'fixtures', 'werkgebied');
+const bron = JSON.parse(readFileSync(join(VAST, 'verenigingen.json'), 'utf8'));
+const locaties = JSON.parse(readFileSync(join(VAST, 'ver-locaties.json'), 'utf8'));
 const centra = lees('dep-centra.json').centra;
 const items = verenigingItems(bron, '2026-12-02', { locaties, centra });
 const zonder = verenigingItems(bron, '2026-12-02');
@@ -68,7 +71,8 @@ test('nationale vereniging krijgt nooit een werkgebied; zonder locaties verander
   assert.deepEqual(zonder.map((i) => i.gebied), items.map((i) => i.gebied));
 });
 
-const res = laadAlles(); // echte data, inclusief werkgebied
+const alles = laadAlles(undefined, { bron: join(import.meta.dirname, 'fixtures', 'echt', 'bron'), vandaag: '2026-12-02' });
+const res = { ...alles, items: [...alles.items.filter((i) => i.herkomst !== 'verenigingen'), ...items] };
 const titels = (v) => v.regels.map((r) => r.tekst).join(' | ');
 
 test('dep=59 toont de Lille-borrel en niet de Bijpraatlunch Capendu; dep=11 andersom', () => {

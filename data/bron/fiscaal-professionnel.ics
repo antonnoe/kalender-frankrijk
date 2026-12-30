@@ -7015,8 +7015,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:48a92ef034944646a8515e15197d864a@infofrankrijk.com
-LAST-MODIFIED:20261209T050141Z
-SEQUENCE:1
+LAST-MODIFIED:20261223T053003Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Btw-plichtige ondernemingen
+DESCRIPTION:Entreprises soumises à la TVA\n\nDate limite de dépôt de la 
+ DES (déclaration européenne de services) pour les opérations intracommu
+ nautaires réalisées en décembre 2026.\n\nBron: https://www.impots.gouv.
+ fr/professionnel/calendrier-fiscal/2027-01\nOverzicht: https://infofrankri
+ jk.com/fiscale-kalender-frankrijk/
+URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e58796431cc5f15911048168979bf7e0@infofrankrijk.com
+LAST-MODIFIED:20261223T053003Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Btw-plichtige ondernemingen
@@ -7030,17 +7046,53 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:e58796431cc5f15911048168979bf7e0@infofrankrijk.com
-LAST-MODIFIED:20261209T050141Z
+UID:f0d99dd55d8d9c6dc4d5df9b5ae0ce5d@infofrankrijk.com
+LAST-MODIFIED:20261107T050255Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Heffingen en broninhoudingen op inkomsten uit roerend kapitaal (RCM
+ )
+DESCRIPTION:Prélèvement et retenues à la source sur les RCM\n\nDate limi
+ te de :dépôt de la déclaration de retenue à la source sur les revenus 
+ des obligations et autres titres d'emprunt négociables relative au mois d
+ e décembre 2026 (déclaration n° 2753) \;\ndépôt de la déclaration re
+ lative au mois de décembre 2026 concernant les prélèvements et retenues
+  à la source sur les revenus de capitaux mobiliers (déclaration n° 2777
+ ).\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/202
+ 7-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
+URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd200038c094200f3895b703f75dbd40@infofrankrijk.com
+LAST-MODIFIED:20261223T053003Z
 SEQUENCE:1
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Btw-plichtige ondernemingen
-DESCRIPTION:Entreprises soumises à la TVA\n\nDate limite de dépôt de la 
- DES (déclaration européenne de services) pour les opérations intracommu
- nautaires réalisées en décembre 2026.\n\nBron: https://www.impots.gouv.
- fr/professionnel/calendrier-fiscal/2027-01\nOverzicht: https://infofrankri
- jk.com/fiscale-kalender-frankrijk/
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Vennootschappen onderworpen aan vennootschapsbelasting (IS)
+DESCRIPTION:Sociétés soumises à l'IS\n\nDate limite de télépaiement du
+  solde de l'IS\, de la contribution sociale sur l'IS de 3\,3 % à l'aide d
+ u relevé de solde n° 2572\, si votre exercice est clos le 30 septembre 2
+ 026.\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2
+ 027-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
+URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:445eaa9b841d62cda8d81145dc67908c@infofrankrijk.com
+LAST-MODIFIED:20261010T160623Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Bronheffing — DSN-aangifte en betaling
+DESCRIPTION:Prélèvement à la source – DSN\n\nDate limite pour la tél
+ édéclaration DSN de décembre 2026 (entreprises de moins de 50 salariés
+ ) et le télépaiement (paiement mensuel et option de paiement trimestriel
+ ).\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/202
+ 7-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
 URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -7066,17 +7118,18 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:445eaa9b841d62cda8d81145dc67908c@infofrankrijk.com
-LAST-MODIFIED:20261010T160623Z
+UID:7fb96fa6d37256e3b18f1e68ac714570@infofrankrijk.com
+LAST-MODIFIED:20261106T050333Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Bronheffing — DSN-aangifte en betaling
-DESCRIPTION:Prélèvement à la source – DSN\n\nDate limite pour la tél
- édéclaration DSN de décembre 2026 (entreprises de moins de 50 salariés
- ) et le télépaiement (paiement mensuel et option de paiement trimestriel
- ).\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/202
- 7-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
+SUMMARY:Belasting op verzekeringsovereenkomsten
+DESCRIPTION:Taxe sur les conventions d'assurances\n\nLa taxe due doit être
+  télédéclarée et télépayée avec le formulaire n°2787-SD au titre d
+ es primes émises\, des conventions conclues et des sommes échues au cour
+ s du mois de décembre 2026.\n\nBron: https://www.impots.gouv.fr/professio
+ nnel/calendrier-fiscal/2027-01\nOverzicht: https://infofrankrijk.com/fisca
+ le-kalender-frankrijk/
 URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -7119,39 +7172,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bd200038c094200f3895b703f75dbd40@infofrankrijk.com
-LAST-MODIFIED:20261106T050333Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Vennootschappen onderworpen aan vennootschapsbelasting (IS)
-DESCRIPTION:Sociétés soumises à l'IS\n\nDate limite de télépaiement du
-  solde de l'IS\, de la contribution sociale sur l'IS de 3\,3 % à l'aide d
- u relevé de solde n° 2572\, si votre exercice est clos le 30 septembre 2
- 027.\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2
- 027-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
-URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7fb96fa6d37256e3b18f1e68ac714570@infofrankrijk.com
-LAST-MODIFIED:20261106T050333Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Belasting op verzekeringsovereenkomsten
-DESCRIPTION:Taxe sur les conventions d'assurances\n\nLa taxe due doit être
-  télédéclarée et télépayée avec le formulaire n°2787-SD au titre d
- es primes émises\, des conventions conclues et des sommes échues au cour
- s du mois de décembre 2026.\n\nBron: https://www.impots.gouv.fr/professio
- nnel/calendrier-fiscal/2027-01\nOverzicht: https://infofrankrijk.com/fisca
- le-kalender-frankrijk/
-URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:c199097261335c0f33a31fb487a6b5b1@infofrankrijk.com
 LAST-MODIFIED:20261106T050333Z
 SEQUENCE:0
@@ -7166,26 +7186,6 @@ DESCRIPTION:Taxe sur les salaires\n\nDate limite de télédéclaration annu
  imestre 2026 (redevables trimestriels).\n\nBron: https://www.impots.gouv.f
  r/professionnel/calendrier-fiscal/2027-01\nOverzicht: https://infofrankrij
  k.com/fiscale-kalender-frankrijk/
-URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f0d99dd55d8d9c6dc4d5df9b5ae0ce5d@infofrankrijk.com
-LAST-MODIFIED:20261107T050255Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Heffingen en broninhoudingen op inkomsten uit roerend kapitaal (RCM
- )
-DESCRIPTION:Prélèvement et retenues à la source sur les RCM\n\nDate limi
- te de :dépôt de la déclaration de retenue à la source sur les revenus 
- des obligations et autres titres d'emprunt négociables relative au mois d
- e décembre 2026 (déclaration n° 2753) \;\ndépôt de la déclaration re
- lative au mois de décembre 2026 concernant les prélèvements et retenues
-  à la source sur les revenus de capitaux mobiliers (déclaration n° 2777
- ).\n\nBron: https://www.impots.gouv.fr/professionnel/calendrier-fiscal/202
- 7-01\nOverzicht: https://infofrankrijk.com/fiscale-kalender-frankrijk/
 URL:https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-01
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

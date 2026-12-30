@@ -539,3 +539,87 @@
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: ja
   opmerking: "Bron: IMO Meteor Shower Calendar 2027, Perseids (007 PER): Maximum August 13, 08h to 10h UT, ZHR 110+; Active July 17 to August 24; waxing Moon at the peak. De Franse tijd is UTC plus 2 uur (zomertijd), dus 10.00 tot 12.00 uur."
+
+- id: mardi-gras
+  titel: "Mardi gras, carnaval in Frankrijk"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "pasen -47"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Verkleden, optochten en vooral beignets en crêpes: dit is de laatste feestdag voor de vastentijd. In Duinkerken gaat het er het wildst aan toe."
+  bron: {url: "https://www.europe1.fr/node/8265", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: fete-des-grands-meres
+  titel: "Fête des grands-mères, omadag"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "eerste zondag van maart"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Alle oma's in het zonnetje, met dank aan een koffiemerk dat de dag in 1987 bedacht."
+  bron: {url: "https://www.laposte.fr/fetes-des-grands-meres", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: poisson-avril
+  titel: "Poisson d'avril, 1 april"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 01-04"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Kijk vandaag op je rug: Franse grappenmakers plakken er een papieren vis op en roepen dan poisson d'avril."
+  bron: {url: "https://www.sortiraparis.com/actualites/a-paris/articles/243723-poisson-d-avril-pourquoi-celebre-t-on-la-journee-des-blagues-le-1er-avril", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: sainte-catherine
+  titel: "Sainte-Catherine, plantdag"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 25-11"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "À la Sainte-Catherine, tout bois prend racine, zeggen de Fransen: wat je nu plant, slaat aan. Goed moment voor een boom of heg."
+  bron: {url: "https://www.futura-sciences.com/maison/questions-reponses/jardinage-planter-arbre-7088/", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: saint-nicolas
+  titel: "Saint-Nicolas in Oost- en Noord-Frankrijk"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 06-12"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sinterklaas komt ook in Frankrijk, een dag later: in de Elzas, Lotharingen en het noorden brengt Saint-Nicolas clementines en peperkoek."
+  bron: {url: "https://www.france.fr/fr/article/saint-nicolas-en-france/", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: halloween
+  titel: "Halloween"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 31-10"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Halloween kwam eind vorige eeuw met de Amerikaanse cultuur naar Frankrijk. Niet iedereen doet mee, maar een schaaltje snoep bij de deur kan geen kwaad."
+  bron: {url: "https://www.slate.fr/societe/halloween-octobre-france-fete-folklore-traditions-celtes-samain-bonbons-origines", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee

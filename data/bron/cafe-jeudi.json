@@ -1,12 +1,12 @@
 {
-  "aan": false,
-  "aanTot": null,
-  "datum": null,
-  "volgende": "2026-12-17",
+  "aan": true,
+  "aanTot": "2027-01-01",
+  "datum": "2027-01-01",
+  "volgende": "2027-01-07",
   "wekelijks": {
-    "weekdag": 4,
-    "begin": "18:00",
-    "eind": "19:30"
+    "weekdag": 5,
+    "begin": "10:00",
+    "eind": "11:00"
   },
   "overslaan": [],
   "knop": {

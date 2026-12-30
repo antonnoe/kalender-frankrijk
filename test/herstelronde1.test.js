@@ -16,6 +16,8 @@ import { laadAlles } from '../lib/laden.js';
 import { plusDagen } from '../lib/datum.js';
 
 const ROOT = join(import.meta.dirname, 'fixtures', 'root');
+const VAST_BRON = join(import.meta.dirname, 'fixtures', 'echt', 'bron'); // vaste kopie, nooit de dagelijkse data/bron
+const echt = () => laadAlles(undefined, { bron: VAST_BRON, vandaag: '2026-11-02' });
 
 let teller = 0;
 function maak(extra) {
@@ -115,7 +117,7 @@ test('verenigingsactiviteiten met gelijke titel van twee verenigingen blijven ap
 });
 
 test('de echte data: 20 december 2026 tot 7 januari 2027 heeft geen dubbele titels per dag', () => {
-  const r = laadAlles();
+  const r = echt();
   assert.deepEqual(dubbelen(r.items, '2026-12-20', '2027-01-07'), []);
   assert.ok(!itemsInBereik(r.items, '2026-12-20', '2027-01-07').some((i) => i.soort === 'banner'));
 });
@@ -147,7 +149,7 @@ test('hooguit één seizoensregel per ISO-week, tip en aftelling samen', () => {
 });
 
 test('de echte data: 16 tot en met 22 november 2026 heeft hooguit één tip- of seizoensregel', () => {
-  const r = laadAlles();
+  const r = echt();
   const seizoensIds = new Set(r.items.filter((i) => i.soort === 'seizoen').map((i) => i.id));
   const regels = [];
   for (let d = '2026-11-16'; d <= '2026-11-22'; d = plusDagen(d, 1)) regels.push(...vandaagInHetKort(r.items, r.banner, d).regels);
@@ -219,7 +221,7 @@ test('een vereniging-item zonder webadres in bron: de website wordt de bron-url,
   assert.match(ics.replace(/\r\n /g, ''), /vast ritme \(automatisch gegenereerd\)/);
   assert.ok(!/URL:vast/.test(ics));
   // en in de bron-url van de echte data staat nergens tekst
-  for (const i of laadAlles().items) if (i.bron?.url) assert.match(i.bron.url, /^https?:\/\/\S+$/, i.id);
+  for (const i of echt().items) if (i.bron?.url) assert.match(i.bron.url, /^https?:\/\/\S+$/, i.id);
 });
 
 // ---------- 4. Café Jeudi live ----------

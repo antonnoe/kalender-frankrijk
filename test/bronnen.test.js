@@ -1,11 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { leesIcs, ontstreep, fiscaleItems, feestdagItems, googleItems, schoolvakantieItems, verenigingItems, cafeJeudiVandaag, decodeer } from '../lib/bronnen.js';
 import { laadVerrijking } from '../lib/verrijking.js';
 import { laadAlles, ROOT } from '../lib/laden.js';
 
+const VAST_BRON = join(import.meta.dirname, 'fixtures', 'echt', 'bron'); // vaste kopie, nooit de dagelijkse data/bron
 const FIX = join(import.meta.dirname, 'fixtures', 'root', 'data');
 const lees = (n) => readFileSync(join(FIX, 'bron', n), 'utf8');
 const verrijking = laadVerrijking(join(ROOT, 'data', 'verrijking-fiscaal.yaml'));
@@ -111,8 +112,8 @@ test('Café Jeudi alleen op donderdag en alleen als de banner aan staat', () => 
   assert.equal(cafeJeudiVandaag(null, '2026-11-05'), null);
 });
 
-test('de echte kopie in data/bron: geen lange streepjes, geen dubbelen per dag, alle fiscale items binnen', { skip: !existsSync(join(ROOT, 'data/bron/fiscaal-particulier.ics')) }, () => {
-  const r = laadAlles(ROOT);
+test('een vaste kopie van de echte bronnen: geen lange streepjes, geen dubbelen per dag, alle fiscale items binnen', () => {
+  const r = laadAlles(ROOT, { bron: VAST_BRON, vandaag: '2026-12-02' });
   assert.deepEqual(r.fouten.filter((f) => !/\.yaml/.test(f)), []);
   const fiscaal = r.items.filter((i) => i.herkomst.startsWith('fiscaal-'));
   assert.ok(fiscaal.every((i) => !/[—–]/.test(i.titel)), 'geen lang streepje in titels');

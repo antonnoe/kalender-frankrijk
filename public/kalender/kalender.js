@@ -490,9 +490,9 @@ import {
    * hoogte kan zelf niet scrollen; of de pagina eromheen iets met dit bericht doet, bepaalt zij.
    */
   function meldDag(el, scrollen) {
-    var boven = Math.max(0, Math.round(el.getBoundingClientRect().top + window.pageYOffset));
+    var y = Math.max(0, Math.round(el.getBoundingClientRect().top + window.pageYOffset));
     if (scrollen) scrolNaar(el);
-    try { window.parent.postMessage({ type: 'kalender-dag', boven: boven }, '*'); } catch (e) { /* werkt ook zonder */ }
+    try { window.parent.postMessage({ type: 'kalender-dag', y: y }, '*'); } catch (e) { /* werkt ook zonder */ }
   }
 
   /* ---------- hoogte naar de bovenliggende pagina ---------- */

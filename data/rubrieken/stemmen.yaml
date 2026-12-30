@@ -7,57 +7,59 @@
   rubriek: stemmen
   soort: datum
   doelgroepen: [iedereen]
-  wanneer: {datum: 2027-04-18}
+  wanneer: {datum: 2027-04-11}
   aftellen: [30, 7, 1]
   gebied: "heel Frankrijk"
-  tekst: "Op 18 april is de eerste ronde van de presidentsverkiezing; stemmen kan alleen wie de Franse nationaliteit heeft en op de kiezerslijst staat."
-  bron: {url: https://www.service-public.gouv.fr/particuliers/vosdroits/F1939, gecontroleerd: 2026-11-02}
+  tekst: "Op 11 april is de eerste ronde van de presidentsverkiezing; stemmen kan alleen wie de Franse nationaliteit heeft en op de kiezerslijst staat."
+  bron: {url: https://www.service-public.gouv.fr/particuliers/actualites/A15053, gecontroleerd: 2026-12-30}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: presidentielle-2027
   gesprek: nee
+  opmerking: "Op 23-12-2026 door het Élysée een week vervroegd (was 18 april en 2 mei). Het decreet dat de kiezers oproept volgt uiterlijk eind januari 2027."
 
 - id: presidentielle-2027-2
   titel: "Presidentsverkiezing Frankrijk, tweede ronde"
   rubriek: stemmen
   soort: datum
   doelgroepen: [iedereen]
-  wanneer: {datum: 2027-05-02}
+  wanneer: {datum: 2027-04-25}
   aftellen: [7, 1]
   gebied: "heel Frankrijk"
-  tekst: "Op 2 mei is de tweede ronde van de presidentsverkiezing tussen de twee kandidaten met de meeste stemmen."
-  bron: {url: https://www.service-public.gouv.fr/particuliers/vosdroits/F1939, gecontroleerd: 2026-11-02}
+  tekst: "Op 25 april is de tweede ronde van de presidentsverkiezing tussen de twee kandidaten met de meeste stemmen."
+  bron: {url: https://www.service-public.gouv.fr/particuliers/actualites/A15053, gecontroleerd: 2026-12-30}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: presidentielle-2027
   gesprek: nee
+  opmerking: "Op 23-12-2026 door het Élysée een week vervroegd (was 18 april en 2 mei). Het decreet dat de kiezers oproept volgt uiterlijk eind januari 2027."
 
 - id: presidentielle-2027-inschrijving
   titel: "Inschrijven op de Franse kiezerslijst"
   rubriek: stemmen
   soort: datum
   doelgroepen: [iedereen]
-  wanneer: {datum: 2027-03-12}
+  wanneer: {datum: 2027-03-05}
   aftellen: [30, 14, 7]
   gebied: "heel Frankrijk"
-  tekst: "Wie de Franse nationaliteit heeft en wil stemmen voor de presidentsverkiezing, moet tijdig op de kiezerslijst staan; online kan het tot de zesde woensdag, bij de mairie tot de zesde vrijdag voor de stemdag."
-  bron: {url: https://www.service-public.gouv.fr/particuliers/vosdroits/F1367, gecontroleerd: 2026-11-02}
-  status: te_verifieren
+  tekst: "Wie de Franse nationaliteit heeft en wil stemmen voor de presidentsverkiezing, moet uiterlijk vrijdag 5 maart op de kiezerslijst staan, online of bij de mairie."
+  bron: {url: https://www.service-public.gouv.fr/particuliers/actualites/A15053, gecontroleerd: 2026-12-30}
+  status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: presidentielle-2027
   gesprek: nee
-  opmerking: "Berekend: zesde vrijdag voor 18 april is 12 maart, online zesde woensdag 10 maart; regel niet letterlijk in F1367 teruggevonden."
+  opmerking: "Zesde vrijdag voor 11 april; sinds 1-7-2026 dezelfde uiterste dag online en bij de mairie (touteleurope.eu en info.gouv.fr, gelezen 30-12-2026)."
 
 - id: presidentielle-2027-procuration
   titel: "Stemmen bij volmacht (procuration)"
   rubriek: stemmen
   soort: seizoen
   doelgroepen: [iedereen]
-  wanneer: {van: 2027-03-15, tot: 2027-04-15}
+  wanneer: {van: 2027-03-08, tot: 2027-04-23}
   aftellen: []
   gebied: "heel Frankrijk"
-  tekst: "Wie op 18 april of 2 mei niet thuis is, kan een procuration geven via maprocuration.gouv.fr en die bevestigen bij politie of gendarmerie."
-  bron: {url: https://www.service-public.gouv.fr/particuliers/vosdroits/F1939, gecontroleerd: 2026-11-02}
+  tekst: "Wie op 11 of 25 april niet thuis is, kan een procuration geven via maprocuration.gouv.fr en die bevestigen bij politie of gendarmerie."
+  bron: {url: https://www.service-public.gouv.fr/particuliers/actualites/A15053, gecontroleerd: 2026-12-30}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: presidentielle-2027

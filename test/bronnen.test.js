@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { leesIcs, ontstreep, fiscaleItems, feestdagItems, googleItems, schoolvakantieItems, verenigingItems, cafeJeudiVandaag, decodeer } from '../lib/bronnen.js';
+import { leesIcs, ontstreep, fiscaleItems, feestdagItems, googleItems, schoolvakantieItems, verenigingItems, cafeJeudiVandaag, cafeJeudiItem, cafeJeudiBijzonder, decodeer } from '../lib/bronnen.js';
 import { laadVerrijking } from '../lib/verrijking.js';
 import { laadAlles, ROOT } from '../lib/laden.js';
 
@@ -144,4 +144,16 @@ test('naarJe zet de u-vorm uit externe bronnen om in je, jij en jouw', async () 
   assert.equal(naarJe('Kunt u dat? Heeft u tijd? Bent u er?'), 'Kun je dat? Heb je tijd? Ben je er?');
   assert.equal(naarJe('Raadpleeg uw belastingruimte'), 'Raadpleeg jouw belastingruimte');
   assert.equal(naarJe('Tekst zonder voornaamwoord, U.S. Naval Observatory, où est-ce, au 5 mai'), 'Tekst zonder voornaamwoord, U.S. Naval Observatory, où est-ce, au 5 mai');
+});
+
+test('Café Jeudi: een eenmalige vrijdagochtend verandert het weekritme niet en krijgt een eigen item', () => {
+  const banner = { aan: true, titel: 'Café Jeudi du Matin', aanTot: '2027-01-01', datum: '2027-01-01', wekelijks: { weekdag: 5, begin: '10:00', eind: '11:00' }, overslaan: [] };
+  const vast = cafeJeudiItem(banner, '2026-12-30');
+  assert.equal(vast.wanneer.regel.weekdag, 4);
+  assert.equal(vast.tijd, '18:00-19:30');
+  const eens = cafeJeudiBijzonder(banner, '2026-12-30');
+  assert.equal(eens.wanneer.datum, '2027-01-01');
+  assert.equal(eens.titel, 'Café Jeudi du Matin');
+  assert.equal(cafeJeudiBijzonder({ ...banner, wekelijks: { weekdag: 4, begin: '18:00', eind: '19:30' }, datum: '2027-01-07' }, 'x'), null);
+  assert.equal(cafeJeudiVandaag(banner, '2027-01-01').titel, 'Café Jeudi du Matin');
 });

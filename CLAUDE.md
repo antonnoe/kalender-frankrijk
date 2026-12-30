@@ -72,3 +72,4 @@ Bronnen: README.md en REGIE.md.
 ## Laatst nagelopen
 
 Laatst nagelopen: 2 december 2026
+- Café Jeudi op een andere dag (30-12-2026): staat de banner van nlfr-menu op een andere weekdag dan donderdag (Café Jeudi du Matin, vrijdag 1 januari), dan is dat een eigen item voor die ene datum (`cafeJeudiBijzonder`); het weekritme blijft donderdag 18.00 tot 19.30. De nieuwsbriefregel zegt vanochtend, vanmiddag of vanavond naar de begintijd en gebruikt de titel van de banner.

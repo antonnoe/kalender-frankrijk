@@ -240,3 +240,17 @@
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: ja
   opmerking: "De officiële datum komt uit de schoolkalender (data.education.gouv.fr) die automatisch wordt ingelezen."
+
+- id: nl-scholen-weer-begonnen-2027
+  titel: "Alle Nederlandse zomervakanties zijn voorbij"
+  rubriek: school
+  soort: datum
+  doelgroepen: [gezin]
+  wanneer: {datum: 2027-09-06}
+  aftellen: []
+  gebied: "Nederland"
+  tekst: "Ook regio zuid is na de zomervakantie weer naar school."
+  bron: {url: "https://www.rijksoverheid.nl/onderwerpen/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2026-2027", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee

@@ -638,3 +638,710 @@
   status: vastgesteld
   toon_in: [pagina, infopoche]
   gesprek: nee
+
+- id: frans-duitse-dag
+  titel: "Frans-Duitse dag"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 22-01"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 22 januari 1963 tekenden De Gaulle en Adenauer het Élysée-verdrag over de samenwerking tussen Frankrijk en Duitsland."
+  bron: {url: "https://fr.wikipedia.org/wiki/Journ%C3%A9e_franco-allemande", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: holocaust-herdenkingsdag
+  titel: "Internationale Herdenkingsdag voor de Holocaust"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 27-01"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 27 januari worden de slachtoffers van de Holocaust herdacht. Op die dag in 1945 werd Auschwitz bevrijd."
+  bron: {url: "https://www.unesco.org/fr/days/holocaust-remembrance", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-jules-verne
+  titel: "Geboortedag van Jules Verne (1828)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 08-02"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De schrijver Jules Verne is op 8 februari 1828 in Nantes geboren."
+  bron: {url: "https://fr.wikipedia.org/wiki/Jules_Verne", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-renoir
+  titel: "Geboortedag van Auguste Renoir (1841)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 25-02"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De schilder Auguste Renoir is op 25 februari 1841 in Limoges geboren."
+  bron: {url: "https://fr.wikipedia.org/wiki/Auguste_Renoir", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-victor-hugo
+  titel: "Geboortedag van Victor Hugo (1802)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 26-02"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De schrijver Victor Hugo is op 26 februari 1802 in Besançon geboren."
+  bron: {url: "https://fr.wikipedia.org/wiki/Victor_Hugo", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: internationale-vrouwendag
+  titel: "Internationale Vrouwendag"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 08-03"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 8 maart is het Internationale Vrouwendag; in Frankrijk heet die dag de Journée internationale des droits des femmes."
+  bron: {url: "https://www.un.org/fr/observances/womens-day", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: pi-dag
+  titel: "Pi-dag"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 14-03"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "14 maart, in Amerikaanse schrijfwijze 3/14, is de dag van het getal pi en ook de internationale dag van de wiskunde."
+  bron: {url: "https://www.unesco.org/fr/days/mathematics", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: begin-lente
+  titel: "Begin van de lente"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datums: [2027-03-20, 2028-03-20, 2029-03-20, 2030-03-20, 2031-03-20, 2032-03-20, 2033-03-20, 2034-03-20, 2035-03-20, 2036-03-20]}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De astronomische lente begint."
+  bron: {url: "https://aa.usno.navy.mil/api/seasons?year=2027", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+  opmerking: "Datums in Franse tijd, berekend per jaar met de USNO-gegevens, tot en met 2036."
+
+- id: verdrag-van-rome
+  titel: "Ondertekening van het Verdrag van Rome (1957)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 25-03"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 25 maart 1957 tekenden zes landen, waaronder Nederland en België, in Rome het verdrag voor de Europese Economische Gemeenschap."
+  bron: {url: "https://www.europarl.europa.eu/factsheets/fr/sheet/1/les-premiers-traites", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-van-gogh
+  titel: "Geboortedag van Vincent van Gogh (1853)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 30-03"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Vincent van Gogh is op 30 maart 1853 in Zundert geboren en werkte later onder meer in Arles."
+  bron: {url: "https://fr.wikipedia.org/wiki/Vincent_van_Gogh", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: verjaardag-eiffeltoren
+  titel: "Inhuldiging van de Eiffeltoren (1889)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 31-03"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De Eiffeltoren in Parijs werd op 31 maart 1889 ingehuldigd."
+  bron: {url: "https://fr.wikipedia.org/wiki/Tour_Eiffel", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: verschijning-kleine-prins
+  titel: "Verschijning van De Kleine Prins (1943)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 06-04"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Le Petit Prince van Antoine de Saint-Exupéry verscheen op 6 april 1943 in New York."
+  bron: {url: "https://fr.wikipedia.org/wiki/Le_Petit_Prince", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: herdenking-slavernij
+  titel: "Nationale herdenking van de slavernij"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 10-05"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 10 mei herdenkt Frankrijk de slavenhandel, de slavernij en de afschaffing ervan."
+  bron: {url: "https://www.elysee.fr/emmanuel-macron/2020/05/10/souvenons-nous-des-heros-de-la-liberte-qui-se-sont-dresses-contre-lesclavage", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: dag-van-de-resistance
+  titel: "Nationale dag van het verzet (Résistance)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 27-05"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 27 mei herdenkt Frankrijk het verzet: op die dag in 1943 kwam de Conseil national de la Résistance voor het eerst bijeen."
+  bron: {url: "https://fr.wikipedia.org/wiki/Conseil_national_de_la_R%C3%A9sistance", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: herdenking-d-day
+  titel: "Herdenking van D-Day (1944)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 06-06"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 6 juni 1944 landden de geallieerden in Normandië."
+  bron: {url: "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-cousteau
+  titel: "Geboortedag van Jacques-Yves Cousteau (1910)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 11-06"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De zeeonderzoeker Jacques-Yves Cousteau is op 11 juni 1910 bij Bordeaux geboren."
+  bron: {url: "https://fr.wikipedia.org/wiki/Jacques-Yves_Cousteau", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: verdrag-van-schengen
+  titel: "Ondertekening van het akkoord van Schengen (1985)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 14-06"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 14 juni 1985 werd het akkoord van Schengen getekend, aan boord van een schip op de Moezel."
+  bron: {url: "https://luxembourg.public.lu/en/society-and-culture/international-openness/schengen-40-years-european-history-ship.html", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: oproep-18-juni
+  titel: "Herdenking van de oproep van 18 juni 1940"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 18-06"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 18 juni 1940 riep generaal De Gaulle via de radio uit Londen op om door te vechten."
+  bron: {url: "https://fr.wikipedia.org/wiki/Appel_du_18_Juin", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-pascal
+  titel: "Geboortedag van Blaise Pascal (1623)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 19-06"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Blaise Pascal is op 19 juni 1623 in Clermont geboren; later bouwde hij een rekenmachine om zijn vader te helpen."
+  bron: {url: "https://fr.wikipedia.org/wiki/Blaise_Pascal", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-saint-exupery
+  titel: "Geboortedag van Antoine de Saint-Exupéry (1900)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 29-06"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De schrijver en piloot Antoine de Saint-Exupéry is op 29 juni 1900 in Lyon geboren."
+  bron: {url: "https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: tour-de-france-start-2027
+  titel: "Start van de Tour de France in Edinburgh"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datum: 2027-07-02}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De Tour de France van 2027 start in Edinburgh; na drie etappes in Groot-Brittannië gaat de ronde verder in Frankrijk."
+  bron: {url: "https://www.letour.fr/en/overall-route", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: wereldkampioen-1998
+  titel: "Frankrijk voor het eerst wereldkampioen voetbal (1998)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 12-07"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 12 juli 1998 won Frankrijk de finale van het WK voetbal."
+  bron: {url: "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_de_1998", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: herdenking-vel-dhiv
+  titel: "Herdenking van de razzia van het Vél d'Hiv"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datums: [2027-07-18, 2028-07-16, 2029-07-22, 2030-07-21, 2031-07-20, 2032-07-18, 2033-07-17, 2034-07-16, 2035-07-22, 2036-07-20]}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Frankrijk herdenkt de Joden die bij de razzia van juli 1942 zijn opgepakt en weggevoerd, en de andere slachtoffers van racistische en antisemitische vervolging."
+  bron: {url: "https://fr.wikipedia.org/wiki/Rafle_du_V%C3%A9lodrome_d%27Hiver", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+  opmerking: "Zondag op of na 16 juli, tot en met 2036."
+
+- id: metro-van-parijs
+  titel: "Opening van de eerste metrolijn van Parijs (1900)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 19-07"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 19 juli 1900 ging lijn 1 van de metro van Parijs open."
+  bron: {url: "https://fr.wikipedia.org/wiki/Ligne_1_du_m%C3%A9tro_de_Paris", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: tour-de-france-slot-2027
+  titel: "Slotdag van de Tour de France in Parijs"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datum: 2027-07-25}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De Tour de France van 2027 eindigt op de Champs-Élysées."
+  bron: {url: "https://www.letour.fr/en/overall-route", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: interceltique-begin-2027
+  titel: "Begin van het Festival Interceltique in Lorient"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datum: 2027-07-30}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Het Keltische festival van Lorient duurt van 30 juli tot en met 8 augustus 2027."
+  bron: {url: "https://morbihan.com/a-voir-a-faire/agenda/tout-lagenda/festival-interceltique-lorient-lorient-fr-4384983", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: tour-femmes-slot-2027
+  titel: "Laatste etappe van de Tour de France Femmes"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datum: 2027-08-07}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De Tour de France Femmes van 2027 eindigt met een etappe van Clermont-Ferrand naar de Puy de Dôme."
+  bron: {url: "https://www.letourfemmes.fr/en/overall-route", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: interceltique-slot-2027
+  titel: "Laatste dag van het Festival Interceltique in Lorient"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datum: 2027-08-08}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Het Keltische festival van Lorient sluit op 8 augustus 2027."
+  bron: {url: "https://morbihan.com/a-voir-a-faire/agenda/tout-lagenda/festival-interceltique-lorient-lorient-fr-4384983", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: opening-louvre
+  titel: "Opening van het Louvre als museum (1793)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 10-08"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 10 augustus 1793 ging het Louvre open als museum. Ga je erheen: op dinsdag is het gesloten."
+  bron: {url: "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: vrijdag-de-dertiende
+  titel: "Vrijdag de dertiende"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datums: [2027-08-13, 2028-10-13, 2029-04-13, 2029-07-13, 2030-09-13, 2030-12-13, 2031-06-13, 2032-02-13, 2032-08-13, 2033-05-13, 2034-01-13, 2034-10-13, 2035-04-13, 2035-07-13, 2036-06-13]}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De dertiende van de maand valt op een vrijdag."
+  bron: {url: "https://fr.wikipedia.org/wiki/Vendredi_13", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+  opmerking: "Alle datums tot en met 2036."
+
+- id: uitvinding-fotografie
+  titel: "Fotografie openbaar uitgelegd in Parijs (1839)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 19-08"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 19 augustus 1839 werd in Parijs de daguerreotypie, een vroege vorm van fotografie, openbaar uitgelegd."
+  bron: {url: "https://fr.wikipedia.org/wiki/Daguerr%C3%A9otype", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: bevrijding-van-parijs
+  titel: "Herdenking van de bevrijding van Parijs (1944)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 25-08"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 25 augustus 1944 werd Parijs bevrijd."
+  bron: {url: "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: ontdekking-lascaux
+  titel: "Ontdekking van de grot van Lascaux (1940)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 12-09"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 12 september 1940 ontdekten vier jongens de grot van Lascaux met haar prehistorische schilderingen."
+  bron: {url: "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: eerste-tgv-lijn
+  titel: "Inhuldiging van de eerste TGV-lijn (1981)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 22-09"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 22 september 1981 werd het eerste deel van de hogesnelheidslijn Parijs-Lyon ingehuldigd."
+  bron: {url: "https://fr.wikipedia.org/wiki/LGV_Sud-Est", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: begin-herfst
+  titel: "Begin van de herfst"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datums: [2027-09-23, 2028-09-22, 2029-09-22, 2030-09-23, 2031-09-23, 2032-09-22, 2033-09-22, 2034-09-23, 2035-09-23, 2036-09-22]}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De astronomische herfst begint."
+  bron: {url: "https://aa.usno.navy.mil/api/seasons?year=2027", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+  opmerking: "Datums in Franse tijd (USNO), tot en met 2036."
+
+- id: la-saint-michel
+  titel: "Saint-Michel, feestdag van de aartsengel"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 29-09"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "29 september is de dag van de aartsengel Michaël, naar wie de Mont-Saint-Michel is genoemd."
+  bron: {url: "https://fr.wikipedia.org/wiki/Michaelmas", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: dierendag
+  titel: "Werelddierendag"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 04-10"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 4 oktober is het Dierendag, de Journée mondiale des animaux."
+  bron: {url: "https://fr.wikipedia.org/wiki/Journ%C3%A9e_mondiale_des_animaux", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-tati
+  titel: "Geboortedag van Jacques Tati (1907)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 09-10"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De filmmaker Jacques Tati is op 9 oktober 1907 geboren."
+  bron: {url: "https://fr.wikipedia.org/wiki/Jacques_Tati", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-brassens
+  titel: "Geboortedag van Georges Brassens (1921)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 22-10"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De zanger Georges Brassens is op 22 oktober 1921 in Sète geboren."
+  bron: {url: "https://en.wikipedia.org/wiki/Georges_Brassens", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: verjaardag-asterix
+  titel: "Eerste verschijning van Astérix (1959)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 29-10"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 29 oktober 1959 verscheen Astérix voor het eerst, in het blad Pilote."
+  bron: {url: "https://nl.wikipedia.org/wiki/Asterix", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: allerzielen
+  titel: "Allerzielen"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 02-11"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 2 november worden de overledenen herdacht."
+  bron: {url: "https://fr.wikipedia.org/wiki/Comm%C3%A9moration_des_fid%C3%A8les_d%C3%A9funts", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-marie-curie
+  titel: "Geboortedag van Marie Curie (1867)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 07-11"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De natuurkundige en scheikundige Marie Curie is op 7 november 1867 in Warschau geboren."
+  bron: {url: "https://fr.wikipedia.org/wiki/Marie_Curie", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: herdenking-13-november
+  titel: "Herdenking van de aanslagen van 13 november 2015"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 13-11"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Frankrijk herdenkt de slachtoffers van de aanslagen in Parijs en Saint-Denis."
+  bron: {url: "https://fr.wikipedia.org/wiki/Attentats_du_13_novembre_2015_en_France", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-monet
+  titel: "Geboortedag van Claude Monet (1840)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 14-11"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De schilder Claude Monet is op 14 november 1840 geboren."
+  bron: {url: "https://fr.wikipedia.org/wiki/Claude_Monet", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: geboortedag-toulouse-lautrec
+  titel: "Geboortedag van Henri de Toulouse-Lautrec (1864)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 24-11"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De schilder Henri de Toulouse-Lautrec is op 24 november 1864 in Albi geboren."
+  bron: {url: "https://fr.wikipedia.org/wiki/Henri_de_Toulouse-Lautrec", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: eerste-advent
+  titel: "Eerste advent"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datums: [2027-11-28, 2028-12-03, 2029-12-02, 2030-12-01, 2031-11-30, 2032-11-28, 2033-11-27, 2034-12-03, 2035-12-02, 2036-11-30]}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Met de eerste advent begint de aanloop naar Kerstmis."
+  bron: {url: "https://fr.wikipedia.org/wiki/Avent", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+  opmerking: "Vierde zondag voor Kerstmis, tot en met 2036."
+
+- id: derde-advent
+  titel: "Derde advent"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datums: [2027-12-12, 2028-12-17, 2029-12-16, 2030-12-15, 2031-12-14, 2032-12-12, 2033-12-11, 2034-12-17, 2035-12-16, 2036-12-14]}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De derde zondag van de advent."
+  bron: {url: "https://fr.wikipedia.org/wiki/Avent", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+  opmerking: "Twee weken na eerste advent, tot en met 2036."
+
+- id: geboortedag-edith-piaf
+  titel: "Geboortedag van Édith Piaf (1915)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 19-12"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De zangeres Édith Piaf is op 19 december 1915 in Parijs geboren."
+  bron: {url: "https://fr.wikipedia.org/wiki/%C3%89dith_Piaf", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee
+
+- id: begin-winter
+  titel: "Begin van de winter"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {datums: [2027-12-22, 2028-12-21, 2029-12-21, 2030-12-21, 2031-12-22, 2032-12-21, 2033-12-21, 2034-12-21, 2035-12-22, 2036-12-21]}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "De astronomische winter begint."
+  bron: {url: "https://aa.usno.navy.mil/api/seasons?year=2027", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  gesprek: nee
+  opmerking: "Datums in Franse tijd (USNO), tot en met 2036."
+
+- id: eerste-filmvoorstelling
+  titel: "Eerste openbare filmvoorstelling met kaartjes (1895)"
+  rubriek: genieten
+  soort: datum
+  doelgroepen: [iedereen]
+  wanneer: {regel: "jaarlijks 28-12"}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Op 28 december 1895 gaven de gebroeders Lumière in Parijs hun eerste betaalde openbare filmvoorstelling."
+  bron: {url: "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Lumi%C3%A8re", gecontroleerd: 2026-12-30}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  gesprek: nee

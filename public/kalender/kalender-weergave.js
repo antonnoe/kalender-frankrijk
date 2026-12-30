@@ -37,6 +37,17 @@ export function vandaagParijs() {
 }
 
 /**
+ * De dag uit het adres (?dag=JJJJ-MM-DD), bijvoorbeeld vanaf de dagbanner van Nederlanders.fr. Alleen een echte datum
+ * van vorig jaar tot en met tien jaar vooruit (zo ver reikt de kalender); al het andere geeft null: gewoon openen.
+ */
+export function leesDagParam(zoek, vandaag) {
+  const dag = new URLSearchParams(zoek || '').get('dag');
+  if (!dag || !/^\d{4}-\d{2}-\d{2}$/.test(dag) || plus(dag, 0) !== dag) return null;
+  const verschil = lees(dag).j - lees(vandaag).j;
+  return verschil >= -1 && verschil <= 10 ? dag : null;
+}
+
+/**
  * De dagen van een maandoverzicht: hele weken (maandag tot en met zondag) die samen de
  * maand van `iso` dekken. Elke dag heeft `inMaand` (voor de opmaak van dagen buiten de maand).
  * Altijd een veelvoud van 7 dagen, meestal 35 of 42.

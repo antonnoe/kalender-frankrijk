@@ -74,6 +74,7 @@ p { margin: 0; }
 .kal-dagtitel { margin: calc(16px * var(--kal-s)) 0 calc(8px * var(--kal-s)); font-family: Mulish, 'Segoe UI', Arial, sans-serif; font-size: calc(13px * var(--kal-s)); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #800000; }
 .kal-dagtitel:first-child { margin-top: 0; }
 .kal-dagtitel-nu { color: #2f6b3d; }
+.kal-dagtitel-gekozen { padding: calc(8px * var(--kal-s)) calc(10px * var(--kal-s)); background: #f5ebeb; border-radius: calc(8px * var(--kal-s)); }
 .kal-detail-inline { margin: 0 0 calc(8px * var(--kal-s)); }
 .kal-rij {
   display: flex; align-items: flex-start; gap: calc(10px * var(--kal-s)); width: 100%; min-height: calc(48px * var(--kal-s)); padding: calc(10px * var(--kal-s)) calc(12px * var(--kal-s)); text-align: left;

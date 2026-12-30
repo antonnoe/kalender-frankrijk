@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { maandDagen, weekDagen, filterPerRubriek, dagenMetItems, rubriekenMetItems, schakelRubriek, bepaalWeergave, paneelNaIndex, leesMeerTekst } from '../public/kalender/kalender-weergave.js';
+import { maandDagen, weekDagen, filterPerRubriek, dagenMetItems, rubriekenMetItems, schakelRubriek, bepaalWeergave, paneelNaIndex, leesMeerTekst, leesDagParam } from '../public/kalender/kalender-weergave.js';
 
 test('maandDagen: november 2026 begint op zondag 1 en dekt hele weken', () => {
   const dagen = maandDagen('2026-11-16');
@@ -162,4 +162,16 @@ test('linktekst: vercel.app-host met naam, zonder naam, en gewone host', () => {
   assert.equal(leesMeerTekst('https://kalender-frankrijk.vercel.app/'), 'Lees meer op Kalender Frankrijk ↗');
   assert.equal(leesMeerTekst('https://iets-anders.vercel.app/a'), 'Lees meer ↗');
   assert.equal(leesMeerTekst('https://www.service-public.fr/p'), 'Lees meer op service-public.fr ↗');
+});
+
+test('leesDagParam: een echte datum binnen het bereik, ook ver vooruit', () => {
+  assert.equal(leesDagParam('?dag=2027-01-06', '2026-12-30'), '2027-01-06');
+  assert.equal(leesDagParam('?dag=2036-12-31', '2026-12-30'), '2036-12-31');
+  assert.equal(leesDagParam('?dag=2025-01-01', '2026-12-30'), '2025-01-01');
+});
+
+test('leesDagParam: ongeldig, ontbrekend of buiten het bereik geeft null', () => {
+  for (const zoek of ['', '?x=1', '?dag=', '?dag=2027-02-30', '?dag=2027-13-01', '?dag=6-1-2027', '?dag=2027-01-06x', '?dag=2024-12-31', '?dag=2037-01-01', '?dag=%3Cscript%3E']) {
+    assert.equal(leesDagParam(zoek, '2026-12-30'), null, zoek);
+  }
 });

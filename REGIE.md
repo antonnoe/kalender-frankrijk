@@ -79,3 +79,7 @@ https://kalender-frankrijk.vercel.app, Vercel deployt vanzelf vanuit main. Gecon
 
 ## Overal je, jij, jouw (13-12-2026)
 Besluit van de opdrachtgever (6 december 2026): overal de je-vorm, ook op Infofrankrijk. Omgezet: teksten in de plugin en op de startpagina, `data/verrijking-fiscaal.yaml`, `zorg.yaml` en `moestuin.yaml`, README's en docs. Externe fiscale feeds met de u-vorm gaan bij het inlezen door `naarJe()` (lib/bronnen.js), alleen voor weergave; de id blijft gelijk. Plugin 1.0.3: opnieuw uploaden in WordPress. De openingsalinea boven de kalender ("kies het filter Fiscaal als u alleen die wilt zien") staat in de WordPress-pagina zelf en moet daar worden aangepast.
+
+## Openen op een dag: /kalender?dag=JJJJ-MM-DD (30 december 2026)
+
+Voor de dagbanner van Nederlanders.fr. Met een geldige datum (vorig jaar tot en met tien jaar vooruit, `leesDagParam` in `public/kalender/kalender-weergave.js`) opent de maand van die dag met de dag gekozen; op de telefoon staat de dag in de lijst gemarkeerd en bovenaan, ook als er niets op valt. Ongeldig of zonder `dag` verandert er niets. De pagina stuurt dan ook `{type: 'kalender-dag', boven}` naar de pagina eromheen: een iframe op volle hoogte kan zelf niet scrollen. API, iCal, plugin, InfoPoche en nieuwsbrief zijn niet geraakt.

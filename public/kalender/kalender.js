@@ -8,7 +8,7 @@
 import {
   lees, plus, weekStart, weekEind, maandStart, maandEind, verschuifMaand, vandaagParijs,
   maandDagen, weekDagen, filterPerRubriek, dagenMetItems, rubriekenMetItems,
-  schakelRubriek, bepaalWeergave, paneelNaIndex, leesMeerTekst,
+  schakelRubriek, bepaalWeergave, paneelNaIndex, leesMeerTekst, leesDagParam,
 } from './kalender-weergave.js';
 
 (function () {
@@ -72,10 +72,11 @@ import {
   }
 
   var vandaag = vandaagParijs();
+  var gevraagd = leesDagParam(window.location.search, vandaag); /* ?dag=, anders null */
   var s = {
     weergave: 'maand',
-    anker: vandaag,
-    gekozen: vandaag,
+    anker: gevraagd || vandaag,
+    gekozen: gevraagd || vandaag,
     aan: [],
     open: null,
     rubrieken: [],
@@ -142,7 +143,7 @@ import {
     Promise.all([haalJson(API + '/api/rubrieken'), laadVenster(van, tot)]).then(function (r) {
       s.rubrieken = (Array.isArray(r[0]) ? r[0] : []).filter(function (x) { return x && typeof x.id === 'string'; });
       s.klaar = true;
-      s.scrollNaar = vandaag;
+      s.scrollNaar = gevraagd || vandaag;
       teken();
       zorg();
     }, function () { s.fout = true; teken(); });
@@ -364,15 +365,19 @@ import {
     var dagen = p.soort === 'maand'
       ? dagenMetItems(maandDagen(s.anker).filter(function (d) { return d.inMaand; }).map(function (d) { return d.datum; }), perDag, s.aan, filterPerRubriek)
       : weekDagen(s.anker).map(function (d) { return d.datum; });
+    if (p.soort === 'maand' && gevraagd && gevraagd === s.gekozen && dagen.indexOf(gevraagd) < 0) dagen = dagen.concat(gevraagd).sort();
     var gebied = h('div', { klas: 'kal-lijst' });
     var getoond = 0;
     dagen.forEach(function (d) {
       var lijst = filterPerRubriek(perDag[d] || [], s.aan);
-      if (!lijst.length) return;
+      var uitAdres = d === gevraagd && d === s.gekozen; /* de dag uit ?dag= staat er ook als er niets op valt */
+      if (!lijst.length && !uitAdres) return;
       getoond += lijst.length;
       var kop = h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(d), 'data-dag': d });
       if (d === vandaag) kop.className += ' kal-dagtitel-nu';
+      if (uitAdres) kop.className += ' kal-dagtitel-gekozen';
       gebied.appendChild(kop);
+      if (!lijst.length) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + ' op deze dag.' : 'Niets op deze dag.' }));
       lijst.forEach(function (e) {
         gebied.appendChild(itemRij(e));
         if (s.open === e.item.id + '|' + e.vk.van) {
@@ -381,7 +386,7 @@ import {
         }
       });
     });
-    if (!getoond) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + (p.soort === 'maand' ? ' in deze maand.' : ' op deze dagen.') : (p.soort === 'maand' ? 'Niets in deze maand.' : 'Niets op deze dagen.') }));
+    if (!getoond && !gebied.firstChild) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + (p.soort === 'maand' ? ' in deze maand.' : ' op deze dagen.') : (p.soort === 'maand' ? 'Niets in deze maand.' : 'Niets op deze dagen.') }));
     return gebied;
   }
 
@@ -459,15 +464,35 @@ import {
   function scrollNaarDag() {
     if (!s.scrollNaar || !s.klaar) return;
     var wens = s.scrollNaar;
+    if (!root.querySelector('.kal-lijst')) return; /* de maand is nog niet opgehaald: straks opnieuw */
     s.scrollNaar = null;
-    if (root.classList.contains('kal-breed')) return;
+    if (root.classList.contains('kal-breed')) {
+      var cel = wens === gevraagd && root.querySelector('.kal-cel.kal-gekozen');
+      if (cel) meldDag(cel, cel.getBoundingClientRect().bottom > window.innerHeight);
+      return;
+    }
     var koppen = root.querySelectorAll('.kal-lijst [data-dag]');
     var doel = null;
     for (var i = 0; i < koppen.length; i++) {
       if (koppen[i].getAttribute('data-dag') >= wens) { doel = koppen[i]; break; }
     }
     if (!doel) return;
-    try { window.scrollTo(0, Math.max(0, doel.getBoundingClientRect().top + window.pageYOffset - 4)); } catch (e) { /* geen scroll is geen ramp */ }
+    if (wens === gevraagd) meldDag(doel, true);
+    else scrolNaar(doel);
+  }
+
+  function scrolNaar(el) {
+    try { window.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - 4)); } catch (e) { /* geen scroll is geen ramp */ }
+  }
+
+  /*
+   * De dag uit ?dag= in beeld: in dit document scrollen, en de bovenliggende pagina de plek melden. Een iframe op volle
+   * hoogte kan zelf niet scrollen; of de pagina eromheen iets met dit bericht doet, bepaalt zij.
+   */
+  function meldDag(el, scrollen) {
+    var boven = Math.max(0, Math.round(el.getBoundingClientRect().top + window.pageYOffset));
+    if (scrollen) scrolNaar(el);
+    try { window.parent.postMessage({ type: 'kalender-dag', boven: boven }, '*'); } catch (e) { /* werkt ook zonder */ }
   }
 
   /* ---------- hoogte naar de bovenliggende pagina ---------- */

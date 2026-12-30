@@ -18,21 +18,24 @@
     "laatst_geslaagd": "2026-12-30",
     "laatst_gewijzigd": "2026-11-02",
     "aantal": 46,
-    "melding": null
+    "melding": "ophalen mislukt: https://infofrankrijk.com/?if_fc_ical=nederland: UND_ERR_SOCKET",
+    "laatste_poging": "2026-12-30"
   },
   "fiscaal-particulier": {
     "bestand": "fiscaal-particulier.ics",
     "laatst_geslaagd": "2026-12-30",
     "laatst_gewijzigd": "2026-11-27",
     "aantal": 142,
-    "melding": null
+    "melding": "ophalen mislukt: https://infofrankrijk.com/?if_fc_ical=particulier: UND_ERR_SOCKET",
+    "laatste_poging": "2026-12-30"
   },
   "fiscaal-professionnel": {
     "bestand": "fiscaal-professionnel.ics",
     "laatst_geslaagd": "2026-12-30",
     "laatst_gewijzigd": "2026-12-30",
     "aantal": 603,
-    "melding": null
+    "melding": "ophalen mislukt: https://infofrankrijk.com/?if_fc_ical=professionnel: UND_ERR_SOCKET",
+    "laatste_poging": "2026-12-30"
   },
   "google-fr": {
     "bestand": "google-fr.ics",

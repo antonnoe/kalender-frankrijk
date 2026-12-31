@@ -10,6 +10,10 @@
     "eind": "11:00"
   },
   "overslaan": [],
+  "vervallen": [
+    "2026-12-24",
+    "2026-12-31"
+  ],
   "knop": {
     "tekst": "ENTREZ",
     "url": "https://meet.google.com/gea-tjsy-gwk"

@@ -258,9 +258,13 @@ test('/api/vandaag leest de banner live: een ja op donderdagochtend werkt direct
   const val = await routeLive('/api/vandaag', { datum: '2026-11-05' }, h, { root: ROOT, nu: NU, haal: async () => { throw new Error('weg'); } });
   assert.equal(val.headers['x-cafe-jeudi'], 'kopie');
   assert.ok(JSON.parse(val.body).regels.some((r) => r.id === 'cafe-jeudi'));
-  // andere routes blijven gewoon gecachet en doen geen netwerkaanroep
-  const items = await routeLive('/api/items', {}, h, { root: ROOT, nu: NU, haal: async () => { throw new Error('mag niet'); } });
-  assert.match(items.headers['cache-control'], /s-maxage=3600/);
+  // de lijst volgt de schakelaar van Café Jeudi (akkoord eigenaar 31-12-2026) en staat vijf minuten in de cache; een storing geeft gewoon de lijst
+  const items = await routeLive('/api/items', {}, h, { root: ROOT, nu: NU, haal: async () => { throw new Error('weg'); } });
+  assert.equal(items.status, 200);
+  assert.match(items.headers['cache-control'], /s-maxage=300,/);
+  // andere routes blijven een uur gecachet en doen geen netwerkaanroep
+  const rub = await routeLive('/api/rubrieken', {}, h, { root: ROOT, nu: NU, haal: async () => { throw new Error('mag niet'); } });
+  assert.match(rub.headers['cache-control'], /s-maxage=3600/);
 });
 
 test('iCal: Café Jeudi is één wekelijkse afspraak met RRULE en de zin over weken zonder aankondiging', () => {

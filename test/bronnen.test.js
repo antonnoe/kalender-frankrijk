@@ -158,9 +158,28 @@ test('Café Jeudi: een eenmalige vrijdagochtend verandert het weekritme niet en 
   assert.equal(cafeJeudiVandaag(banner, '2027-01-01').titel, 'Café Jeudi du Matin');
 });
 
-test('Café Jeudi: alleen 31-12-2026 vervalt, een andere dag in de banner haalt nooit vanzelf een donderdag weg', async () => {
+test('Café Jeudi: alleen de donderdagen die de eigenaar op nee zette vervallen, nooit vanzelf', async () => {
   const { voorkomens } = await import('../lib/model.js');
-  const item = cafeJeudiItem({ aan: true, datum: '2027-02-12', wekelijks: { weekdag: 5, begin: '10:00', eind: '11:00' }, overslaan: [] }, 'x');
+  const { metCafeJeudiStand, kortBanner } = await import('../lib/bronnen.js');
+  const banner = { aan: true, datum: '2027-02-12', wekelijks: { weekdag: 5, begin: '10:00', eind: '11:00' }, overslaan: [], vervallen: ['2026-12-31'] };
+  const item = cafeJeudiItem(banner, 'x');
   assert.deepEqual(voorkomens(item.wanneer, '2026-12-24', '2027-01-07').map((o) => o.start), ['2026-12-24', '2027-01-07']);
   assert.deepEqual(voorkomens(item.wanneer, '2027-02-08', '2027-02-14').map((o) => o.start), ['2027-02-11']);
+  // de live stand komt erbij; andere items blijven hetzelfde object
+  const ander = { id: 'iets', wanneer: {} };
+  const [a, b] = metCafeJeudiStand([item, ander], { vervallen: ['2027-02-11', 'onzin'] });
+  assert.deepEqual(voorkomens(a.wanneer, '2027-02-01', '2027-02-20').map((o) => o.start), ['2027-02-04', '2027-02-18']);
+  assert.equal(b, ander);
+  assert.deepEqual(metCafeJeudiStand([item], null), [item]);
+  assert.deepEqual(kortBanner({ aan: false }).vervallen, []);
+});
+
+test('Café Jeudi: /api/items en de agenda volgen de schakelaar live, en houden de kopie bij een storing', async () => {
+  const { routeLive } = await import('../lib/api.js');
+  const haal = (v) => async () => ({ ok: true, json: async () => ({ aan: false, wekelijks: { weekdag: 4, begin: '18:00', eind: '19:30' }, vervallen: v }) });
+  const dagen = async (opties) => JSON.parse((await routeLive('/api/items', { id: 'cafe-jeudi', van: '2027-01-01', tot: '2027-01-31' }, {}, opties)).body).items[0].voorkomens.map((x) => x.van);
+  assert.deepEqual(await dagen({ haal: haal(['2027-01-14']) }), ['2027-01-07', '2027-01-21', '2027-01-28']);
+  assert.deepEqual(await dagen({ haal: async () => { throw new Error('weg'); } }), ['2027-01-07', '2027-01-14', '2027-01-21', '2027-01-28']);
+  const ics = await routeLive('/ical/verenigingen.ics', {}, {}, { haal: haal(['2027-01-14']) });
+  assert.match(ics.body, /EXDATE;TZID=Europe\/Paris:20270114T180000/);
 });

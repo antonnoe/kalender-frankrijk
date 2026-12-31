@@ -508,6 +508,7 @@ import {
     scrollNaarDag();
     stuurHoogte();
     toonDagbanner();
+    meldDagOpnieuw();
   }
 
   /* De dagbanner van de gekozen dag staat er (of er is er geen): het dagblok eenmaal in beeld brengen, ook in de pagina eromheen. */
@@ -518,7 +519,11 @@ import {
     if (!blok) return;
     s.wacht = null;
     dagNr += 1;
-    meldDag(blok, !breed || blok.getBoundingClientRect().bottom > window.innerHeight);
+    var dag = s.gekozen;
+    meldDag(function () {
+      if (root.classList.contains('kal-breed')) return root.querySelector('.kal-daglijst');
+      return root.querySelector('.kal-lijst .kal-dagbanner') || root.querySelector('.kal-lijst [data-dag="' + dag + '"]');
+    }, !breed || blok.getBoundingClientRect().bottom > window.innerHeight);
   }
 
   /** Telefoon: zet de gevraagde dag (of de eerstvolgende dag met items) bovenaan in de eigen pagina. Alleen scroll binnen dit document, nooit de bovenliggende pagina. */
@@ -529,7 +534,7 @@ import {
     s.scrollNaar = null;
     if (root.classList.contains('kal-breed')) {
       var blok = wens === gevraagd && root.querySelector('.kal-daglijst');
-      if (blok) meldDag(blok, blok.getBoundingClientRect().bottom > window.innerHeight);
+      if (blok) meldDag(function () { return root.querySelector('.kal-daglijst'); }, blok.getBoundingClientRect().bottom > window.innerHeight);
       return;
     }
     var koppen = root.querySelectorAll('.kal-lijst [data-dag]');
@@ -538,7 +543,8 @@ import {
       if (koppen[i].getAttribute('data-dag') >= wens) { doel = koppen[i]; break; }
     }
     if (!doel) return;
-    if (wens === gevraagd) meldDag(doel, true);
+    var doelDag = doel.getAttribute('data-dag');
+    if (wens === gevraagd) meldDag(function () { return root.querySelector('.kal-lijst [data-dag="' + doelDag + '"]'); }, true);
     else scrolNaar(doel);
   }
 
@@ -549,20 +555,51 @@ import {
   /*
    * De dag uit ?dag= in beeld: in dit document scrollen, en de bovenliggende pagina de plek melden. Een iframe op volle
    * hoogte kan zelf niet scrollen; of de pagina eromheen iets met dit bericht doet, bepaalt zij.
+   * De plek kan na de eerste melding nog verschuiven (opmaak, lettertype, tekening, nieuwe opbouw): enkele seconden lang
+   * meten we opnieuw, tot de bezoeker zelf iets doet. `zoek` geeft het blok zoals het er nu staat.
    */
-  function meldDag(el, scrollen) {
-    var y = Math.max(0, Math.round(el.getBoundingClientRect().top + window.pageYOffset));
+  function dagY(el) { return Math.max(0, Math.round(el.getBoundingClientRect().top + window.pageYOffset)); }
+  function stuurDag() {
+    try { window.parent.postMessage({ type: 'kalender-dag', y: laatsteDagY, nr: dagNr }, '*'); } catch (e) { /* werkt ook zonder */ }
+  }
+  function meldDag(zoek, scrollen) {
+    var el = zoek();
+    if (!el) return;
+    var y = dagY(el);
     if (scrollen) scrolNaar(el);
     laatsteDagY = y;
-    try { window.parent.postMessage({ type: 'kalender-dag', y: y, nr: dagNr }, '*'); } catch (e) { /* werkt ook zonder */ }
+    volgDag = { zoek: zoek, tot: Date.now() + 8000 };
+    stuurDag();
   }
+  function meldDagOpnieuw() {
+    if (!volgDag || Date.now() > volgDag.tot) return;
+    var el = volgDag.zoek();
+    if (!el) return;
+    var y = dagY(el);
+    if (y === laatsteDagY) return;
+    laatsteDagY = y;
+    stuurDag();
+  }
+  /* De bezoeker doet zelf iets in de kalender: niet meer bijsturen, hier niet en niet in de pagina eromheen. */
+  function bezoekerBezig() {
+    volgDag = null;
+    if (window.parent === window) return;
+    try { window.parent.postMessage({ type: 'kalender-stop' }, '*'); } catch (e) { /* werkt ook zonder */ }
+  }
+  ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (soort) {
+    window.addEventListener(soort, bezoekerBezig, { capture: true, passive: true });
+  });
+  /* De tekening van de dagbanner (en andere beelden) kan later komen dan de eerste meting. */
+  root.addEventListener('load', function () { stuurHoogte(); meldDagOpnieuw(); }, true);
 
   /* De pagina eromheen luistert soms pas na onze eerste berichten: op haar vraag sturen we hoogte en plek van de dag nog eens. */
   var laatsteDagY = null;
+  var volgDag = null;
   var dagNr = 0; /* telt de dagkeuzes met dagbanner, zodat de pagina eromheen per keuze eenmaal scrolt */
   window.addEventListener('message', function (ev) {
     if (ev.source !== window.parent || window.parent === window || !ev.data || ev.data.type !== 'kalender-vraag') return;
-    if (laatsteDagY !== null) window.parent.postMessage({ type: 'kalender-dag', y: laatsteDagY, nr: dagNr }, '*');
+    meldDagOpnieuw();
+    if (laatsteDagY !== null) stuurDag();
     laatsteHoogte = 0;
     stuurHoogte();
   });
@@ -576,7 +613,7 @@ import {
     laatsteHoogte = hoogte;
     try { window.parent.postMessage({ type: 'kalender-hoogte', hoogte: hoogte }, '*'); } catch (e) { /* werkt ook zonder */ }
   }
-  if (typeof ResizeObserver === 'function') new ResizeObserver(stuurHoogte).observe(document.body);
+  if (typeof ResizeObserver === 'function') new ResizeObserver(function () { stuurHoogte(); meldDagOpnieuw(); }).observe(document.body);
 
   start();
 })();

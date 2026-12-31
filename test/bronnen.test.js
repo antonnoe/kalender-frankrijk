@@ -91,7 +91,9 @@ test('schoolvakanties: zones met dezelfde data gaan samen', () => {
   assert.equal(items.length, 2);
   assert.equal(items[0].titel, 'Herfstvakantie');
   assert.deepEqual(items[0].gebied, ['zone A', 'zone B', 'zone C']);
-  assert.deepEqual(items[0].wanneer, { type: 'periode', van: '2026-10-17', tot: '2026-11-02' });
+  // end_date van de bron (2 november) is de dag waarop de lessen weer beginnen: die is geen vakantiedag (audit 31-12-2026)
+  assert.deepEqual(items[0].wanneer, { type: 'periode', van: '2026-10-17', tot: '2026-11-01' });
+  assert.match(items[0].tekst, /tot en met zondag 1 november; de lessen beginnen weer op maandag 2 november/);
   assert.equal(items[1].titel, 'Voorjaarsvakantie zone C');
 });
 

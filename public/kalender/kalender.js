@@ -399,6 +399,13 @@ import {
     }
     var link = veiligeUrl(item.link);
     if (link) delen.push(h('p', {}, [externeLink(link, leesMeerTekst(link), 'kal-actie')]));
+    if (item.soort !== 'banner' && item.soort !== 'mijlpaal') {
+      var voorlopig = item.status === 'te_verifieren' || item.datum_zeker === false;
+      var ics = API + '/api/afspraak?id=' + encodeURIComponent(item.id) + '&datum=' + gevonden.vk.van;
+      var knop = h('a', { klas: 'kal-actie kal-ics', href: ics, download: '', tekst: voorlopig ? 'Zet in mijn agenda (voorlopige datum)' : 'Zet in mijn agenda' });
+      delen.push(h('p', {}, [knop]));
+      delen.push(h('p', { klas: 'kal-ics-uitleg', tekst: 'Voegt deze ene afspraak eenmalig toe aan je agenda-app. Verandert de datum later, dan past je agenda zich niet vanzelf aan; met een abonnement (onderaan de kalender) wel.' }));
+    }
     return h('div', { klas: 'kal-detail', role: 'region', 'aria-label': 'Detail' }, delen);
   }
 
@@ -435,7 +442,14 @@ import {
     }
     var vandaagLijst = inhoud.vandaag; var looptOok = inhoud.looptOok;
     if (!vandaagLijst.length && !looptOok.length) {
-      gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + ' op deze dag.' : 'Niets op deze dag.' }));
+      if (s.aan.length) {
+        gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: 'Niets in ' + aanNamen() + ' op deze dag.' }));
+        gebied.appendChild(kn('kal-opnieuw', 'Toon alle rubrieken', { 'data-focus': plek + ':alles:' + dag, onclick: function () { s.aan = []; teken(); } }));
+      } else if (maandMislukt(dag)) {
+        gebied.appendChild(melding('Deze dag kon niet worden geladen.'));
+      } else {
+        gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: 'Niets op deze dag.' }));
+      }
       return;
     }
     if (vandaagLijst.length && looptOok.length) gebied.appendChild(h('h4', { klas: 'kal-groep', tekst: dag === vandaag ? 'Vandaag' : 'Op deze dag' }));
@@ -494,6 +508,12 @@ import {
     ]);
   }
 
+  /** Is het venster waarin deze dag valt niet geladen (fout) en ook door geen ander venster gedekt? */
+  function maandMislukt(dag) {
+    if (gedekt(dag, dag)) return false;
+    return Object.keys(s.fouten).some(function (k) { var d = k.split('|'); return s.fouten[k] && d[0] <= dag && d[1] >= dag; });
+  }
+
   function agendaRegel() {
     var regels = [h('li', {}, [externeLink(API + '/ical/alles.ics', 'Hele kalender', 'kal-link')])];
     s.rubrieken.forEach(function (r) {
@@ -501,9 +521,25 @@ import {
     });
     return h('div', { klas: 'kal-abo' }, [
       h('p', { klas: 'kal-abo-kop', tekst: 'Zet een rubriek in je eigen agenda' }),
-      h('p', { klas: 'kal-abo-uitleg', tekst: 'Klik op een rubriek en je agenda-app vraagt of je de kalender wilt toevoegen. De agenda werkt zichzelf daarna bij.' }),
+      h('p', { klas: 'kal-abo-uitleg', tekst: 'Abonneren: klik op een rubriek en je agenda-app vraagt of je de kalender wilt toevoegen. Een agenda-app die abonnementen ondersteunt, haalt wijzigingen daarna zelf op. Wil je één afspraak toevoegen, open die dan en kies Zet in mijn agenda.' }),
       h('ul', { klas: 'kal-abo-lijst' }, regels),
+      abonnementAdres(),
     ]);
+  }
+
+  /** Het abonnementsadres om te kopiëren, voor agenda-apps die een adres vragen (Google Agenda: Via URL). */
+  function abonnementAdres() {
+    var adres = (API || (window.location.protocol + '//' + window.location.host)) + '/ical/alles.ics';
+    var veld = h('input', { klas: 'kal-abo-adres', type: 'text', readonly: 'readonly', value: adres, 'aria-label': 'Abonnementsadres van de hele kalender', onfocus: function () { veld.select(); } });
+    var status = h('span', { klas: 'kal-abo-status', role: 'status' });
+    var knop = kn('kal-opnieuw', 'Kopieer adres', { onclick: function () {
+      function mis() { veld.focus(); veld.select(); status.textContent = 'Kopiëren lukte niet: het adres is geselecteerd, kopieer het zelf.'; }
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(adres).then(function () { status.textContent = 'Adres gekopieerd.'; }, mis);
+        else mis();
+      } catch (e) { mis(); }
+    } });
+    return h('div', { klas: 'kal-abo-kopie' }, [h('p', { klas: 'kal-abo-uitleg', tekst: 'Of kopieer het adres van de hele kalender:' }), veld, knop, status]);
   }
 
   var root = document.getElementById('kalender');

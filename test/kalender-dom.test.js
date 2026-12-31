@@ -124,3 +124,22 @@ test('weergave Lijst: volledige lijst per dag zonder raster', { skip: overslaan 
   assert.equal(k.q('.kal-rooster'), null);
   assert.ok(k.q('.kal-lijst .kal-rij'));
 });
+
+test('Zet in mijn agenda: de knop in het detail wijst naar precies dit voorkomen', { skip: overslaan }, async () => {
+  const k = await open({ adres: '/kalender?dag=2027-01-21', breedte: 390 });
+  const rij = k.alle('.kal-rij').find((r) => r.textContent.includes('Afspraak op de 21e'));
+  await k.klik(rij);
+  const a = k.q('a.kal-ics');
+  assert.ok(a, 'knop ontbreekt');
+  assert.equal(a.getAttribute('href'), '/api/afspraak?id=later&datum=2027-01-21');
+  assert.equal(a.textContent, 'Zet in mijn agenda');
+  assert.match(k.q('.kal-ics-uitleg').textContent, /eenmalig/);
+});
+
+test('abonnement: het adres staat in een kopieerbaar veld', { skip: overslaan }, async () => {
+  const k = await open({ adres: '/kalender', breedte: 1280 });
+  const veld = k.q('.kal-abo-adres');
+  assert.ok(veld);
+  assert.equal(veld.getAttribute('value'), 'https://kalender.test/ical/alles.ics');
+  assert.ok(k.knop('Kopieer adres'));
+});

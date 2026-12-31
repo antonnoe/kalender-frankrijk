@@ -182,3 +182,11 @@ a.kal-actie:hover { background: #244f2e; }
 .kal-abo-kopie { margin-top: calc(12px * var(--kal-s)); }
 .kal-abo-adres { width: 100%; box-sizing: border-box; min-height: calc(44px * var(--kal-s)); padding: 0 calc(10px * var(--kal-s)); border: calc(1px * var(--kal-s)) solid #ccbcbc; border-radius: calc(4px * var(--kal-s)); font: inherit; font-size: calc(16px * var(--kal-s)); color: #333333; background: #ffffff; margin: 0 0 calc(8px * var(--kal-s)); }
 .kal-abo-status { display: block; margin-top: calc(6px * var(--kal-s)); font-size: calc(15px * var(--kal-s)); color: #2f6b3d; }
+
+/* Vandaag in Frankrijk (dagverhaal) */
+.kal-verhaal { border-left: calc(4px * var(--kal-s)) solid #800000; background: #ffffff; padding: calc(10px * var(--kal-s)) calc(14px * var(--kal-s)); margin: 0 0 calc(14px * var(--kal-s)); }
+.kal-verhaal-ook { border-left-color: #ecd9d9; margin: calc(12px * var(--kal-s)) 0 0; padding-left: calc(12px * var(--kal-s)); }
+.kal-verhaal-label { margin: 0 0 calc(4px * var(--kal-s)); font-size: calc(15px * var(--kal-s)); font-weight: 700; color: #800000; }
+.kal-verhaal-kop { margin: 0 0 calc(6px * var(--kal-s)); font-family: Poppins, 'Segoe UI', Arial, sans-serif; font-weight: 600; font-size: calc(18px * var(--kal-s)); line-height: 1.35; color: #333333; }
+.kal-verhaal-opening, .kal-verhaal-alinea { margin: 0 0 calc(8px * var(--kal-s)); font-size: calc(17px * var(--kal-s)); line-height: 1.8; color: #333333; }
+.kal-verhaal-verder { min-height: calc(44px * var(--kal-s)); display: flex; align-items: center; font-size: calc(16px * var(--kal-s)); font-weight: 700; color: #800000; cursor: pointer; }

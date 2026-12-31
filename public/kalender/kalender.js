@@ -93,6 +93,7 @@ import {
     scrollNaar: null,
     banners: {}, /* per datum: de dagbanner van Nederlanders.fr, of null. Leeg zolang die pagina niets stuurt. */
     wacht: gevraagd, /* de gekozen dag die nog in beeld gebracht moet worden */
+    verhalen: {}, /* per maand (JJJJ-MM): {dagen} uit /api/verhalen, 'bezig' of 'mis' */
   };
 
   function zetItems(lijst) {
@@ -127,6 +128,48 @@ import {
   function periode() {
     if (s.weergave === 'week') return { soort: 'week', start: weekStart(s.anker), eind: weekEind(s.anker) };
     return { soort: 'maand', start: maandStart(s.anker), eind: maandEind(s.anker) };
+  }
+
+  /** Dagverhalen per maand, alleen voor de maand die je bekijkt; een fout maakt de rest nooit onbruikbaar. */
+  function zorgVerhalen(dag) {
+    var m = dag.slice(0, 7);
+    if (s.verhalen[m]) return;
+    s.verhalen[m] = 'bezig';
+    haalJson(API + '/api/verhalen?maand=' + m).then(function (j) {
+      s.verhalen[m] = j && j.dagen && typeof j.dagen === 'object' ? j.dagen : {};
+      teken();
+    }, function () { s.verhalen[m] = 'mis'; });
+  }
+
+  function verhaalVan(dag) {
+    var m = s.verhalen[dag.slice(0, 7)];
+    return m && typeof m === 'object' && m[dag] ? m[dag] : null;
+  }
+
+  /** "Vandaag in Frankrijk": kop en opening altijd zichtbaar, de rest achter Lees verder. */
+  function verhaalBlok(dag) {
+    var d = verhaalVan(dag);
+    if (!d || !d.primair) return null;
+    function een(v, hoofd) {
+      if (!v || !v.kop) return null;
+      var binnen = [];
+      String(v.tekst || '').split(/\n\s*\n/).forEach(function (al) { if (al.trim()) binnen.push(h('p', { klas: 'kal-verhaal-alinea', tekst: al.replace(/\s+/g, ' ').trim() })); });
+      var vervolg = v.vervolg && veiligeUrl(v.vervolg.url);
+      if (vervolg) binnen.push(h('p', {}, [externeLink(vervolg, schoon(v.vervolg.tekst) + ' ↗', 'kal-link')]));
+      var bronnen = (v.bronnen || []).filter(function (b) { return veiligeUrl(b.url); });
+      if (bronnen.length) binnen.push(h('p', { klas: 'kal-detail-bron' }, ['Bron: '].concat(bronnen.map(function (b, i) {
+        return h('span', {}, [i ? ', ' : '', externeLink(b.url, schoon(b.houder) + ' ↗', 'kal-link')]);
+      }))));
+      return h(hoofd ? 'section' : 'div', { klas: 'kal-verhaal' + (hoofd ? '' : ' kal-verhaal-ook'), 'aria-label': hoofd ? 'Vandaag in Frankrijk' : null }, [
+        hoofd ? h('p', { klas: 'kal-verhaal-label', tekst: dag === vandaag ? 'Vandaag in Frankrijk' : 'Op deze dag in Frankrijk' }) : null,
+        h('h4', { klas: 'kal-verhaal-kop', tekst: schoon(v.kop) }),
+        h('p', { klas: 'kal-verhaal-opening', tekst: schoon(v.opening) }),
+        binnen.length ? h('details', { klas: 'kal-verhaal-meer' }, [h('summary', { klas: 'kal-verhaal-verder', tekst: 'Lees verder' })].concat(binnen)) : null,
+      ]);
+    }
+    var blok = een(d.primair, true);
+    (d.ook || []).forEach(function (v) { var x = een(v, false); if (x && blok) blok.appendChild(x); });
+    return blok;
   }
 
   function zorg() {
@@ -472,6 +515,9 @@ import {
     var banner = dagBanner(s.gekozen);
     if (banner) gebied.appendChild(banner);
     gebied.appendChild(h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(s.gekozen) }));
+    zorgVerhalen(s.gekozen);
+    var verhaal = verhaalBlok(s.gekozen);
+    if (verhaal) gebied.appendChild(verhaal);
     vulDagblok(gebied, s.gekozen, inhoudVan(s.gekozen), 'dag');
     return gebied;
   }
@@ -482,10 +528,13 @@ import {
     var gebied = h('div', { klas: 'kal-lijst' });
     for (var d = p.start; d <= p.eind; d = plus(d, 1)) {
       var inhoud = inhoudVan(d);
-      if (!inhoud.vandaag.length && d !== toch && !(d === p.start && inhoud.looptOok.length)) continue;
+      if (!inhoud.vandaag.length && d !== toch && !(d === p.start && inhoud.looptOok.length) && !(verhaalVan(d) && verhaalVan(d).primair)) continue;
       var banner = dagBanner(d);
       if (banner) gebied.appendChild(banner);
       gebied.appendChild(dagKop(d));
+      zorgVerhalen(d);
+      var vb = verhaalBlok(d);
+      if (vb) gebied.appendChild(vb);
       vulDagblok(gebied, d, inhoud, 'lijst');
     }
     if (!gebied.firstChild) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + (p.soort === 'maand' ? ' in deze maand.' : ' op deze dagen.') : (p.soort === 'maand' ? 'Niets in deze maand.' : 'Niets op deze dagen.') }));

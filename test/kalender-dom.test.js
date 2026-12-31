@@ -21,7 +21,7 @@ let nr = 0;
 const wacht = () => new Promise((ok) => setImmediate(ok));
 async function uit() { for (let i = 0; i < 20; i++) await wacht(); }
 
-async function open({ adres = '/kalender', breedte = 1280, mislukt = () => false } = {}) {
+async function open({ adres = '/kalender', breedte = 1280, mislukt = () => false, verhalen = {} } = {}) {
   mock.timers.reset();
   mock.timers.enable({ apis: ['Date'], now: Date.parse('2026-12-31T12:00:00Z') });
   const dom = new jsdom.JSDOM('<!doctype html><body><div id="kalender"></div></body>', { url: 'https://kalender.test' + adres });
@@ -34,6 +34,7 @@ async function open({ adres = '/kalender', breedte = 1280, mislukt = () => false
   globalThis.document = w.document;
   globalThis.fetch = async (url) => {
     if (mislukt(url)) return { ok: false, status: 500 };
+    if (url.includes('/api/verhalen')) { const m = /maand=(\d{4}-\d{2})/.exec(url)[1]; return { ok: true, json: async () => ({ maand: m, dagen: verhalen[m] ?? {} }) }; }
     return { ok: true, json: async () => (url.includes('rubrieken') ? [{ id: 'buiten', naam: 'Buiten', kleur: '#2f6b3d' }] : { items: structuredClone(ITEMS) }) };
   };
   await import('../public/kalender/kalender.js?n=' + (nr += 1));
@@ -142,4 +143,25 @@ test('abonnement: het adres staat in een kopieerbaar veld', { skip: overslaan },
   assert.ok(veld);
   assert.equal(veld.getAttribute('value'), 'https://kalender.test/ical/alles.ics');
   assert.ok(k.knop('Kopieer adres'));
+});
+
+const VERHAAL = { primair: { id: 'verhaal-2027-01-06-driekoningen', kop: 'De galette des rois', opening: 'Wie de boon vindt, is koning.', tekst: 'Eerste alinea.\n\nTweede alinea.', bronnen: [{ houder: 'Testbron', url: 'https://voorbeeld.invalid/' }] }, ook: [] };
+for (const breedte of [1280, 390]) {
+  test(`Vandaag in Frankrijk: het dagverhaal staat in het dagblok, de rest achter Lees verder (${breedte})`, { skip: overslaan }, async () => {
+    const k = await open({ adres: '/kalender?dag=2027-01-06', breedte, verhalen: { '2027-01': { '2027-01-06': VERHAAL } } });
+    const vak = breedte > 700 ? '.kal-daglijst' : '.kal-lijst'; // beide worden gebouwd, CSS toont er één
+    const blok = k.q(vak + ' .kal-verhaal');
+    assert.ok(blok, 'geen verhaal');
+    assert.match(blok.textContent, /De galette des rois/);
+    assert.match(blok.textContent, /Wie de boon vindt/);
+    const meer = blok.querySelector('details');
+    assert.equal(meer.open, false);
+    assert.equal(meer.querySelectorAll('.kal-verhaal-alinea').length, 2);
+    assert.equal(k.alle(vak + ' .kal-verhaal').length, 1); // één keer in het zichtbare vak
+  });
+}
+test('zonder verhaal of bij een fout: geen leeg blok, de kalender werkt gewoon', { skip: overslaan }, async () => {
+  const k = await open({ adres: '/kalender?dag=2027-01-06', mislukt: (u) => u.includes('/api/verhalen') });
+  assert.equal(k.q('.kal-verhaal'), null);
+  assert.ok(k.q('.kal-daglijst'));
 });

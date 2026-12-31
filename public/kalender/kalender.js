@@ -293,7 +293,9 @@ import {
     if (window.parent === window || ev.source !== window.parent || BANNER_HERKOMST.indexOf(ev.origin) < 0) return;
     if (!d || d.type !== 'nlfr-dagbanner' || !/^\d{4}-\d{2}-\d{2}$/.test(d.dag || '')) return;
     var src = d.geen ? null : bannerUrl(d.src);
-    var nieuw = src ? { src: src, alt: schoon(d.alt), regel: schoon(d.regel), naam: schoon(d.naam), noot: schoon(d.noot) } : null;
+    /* doel: de dag van de aangekondigde gebeurtenis (label Morgen of Nog een week), alleen een echte dag kort erna */
+    var doel = typeof d.doel === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d.doel) && d.doel > d.dag && d.doel <= plus(d.dag, 31) ? d.doel : null;
+    var nieuw = src ? { src: src, alt: schoon(d.alt), regel: schoon(d.regel), naam: schoon(d.naam), noot: schoon(d.noot), doel: doel } : null;
     if (Object.prototype.hasOwnProperty.call(s.banners, d.dag) && JSON.stringify(s.banners[d.dag]) === JSON.stringify(nieuw)) return;
     s.banners[d.dag] = nieuw;
     if (d.dag === s.gekozen && s.klaar) teken();
@@ -308,6 +310,9 @@ import {
         b.regel ? h('span', { klas: 'kal-dagbanner-regel', tekst: b.regel }) : null,
         b.naam ? h('span', { klas: 'kal-dagbanner-naam', tekst: b.naam + ' \u00b7 illustratie Communities Abroad' }) : null,
         b.noot ? h('span', { klas: 'kal-dagbanner-naam', tekst: b.noot }) : null,
+        b.doel ? kn('kal-opnieuw kal-dagbanner-sprong', 'Naar ' + dagNaam(b.doel) + ' ' + dagMaand(b.doel, b.doel.slice(0, 4) !== iso.slice(0, 4)) + ' ›', {
+          'data-focus': 'sprong:' + b.doel, onclick: function () { s.scrollNaar = b.doel; s.toonKeuze = true; kies(b.doel); },
+        }) : null,
       ]),
     ]);
   }

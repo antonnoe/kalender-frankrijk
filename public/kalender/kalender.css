@@ -190,3 +190,4 @@ a.kal-actie:hover { background: #244f2e; }
 .kal-verhaal-kop { margin: 0 0 calc(6px * var(--kal-s)); font-family: Poppins, 'Segoe UI', Arial, sans-serif; font-weight: 600; font-size: calc(18px * var(--kal-s)); line-height: 1.35; color: #333333; }
 .kal-verhaal-opening, .kal-verhaal-alinea { margin: 0 0 calc(8px * var(--kal-s)); font-size: calc(17px * var(--kal-s)); line-height: 1.8; color: #333333; }
 .kal-verhaal-verder { min-height: calc(44px * var(--kal-s)); display: flex; align-items: center; font-size: calc(16px * var(--kal-s)); font-weight: 700; color: #800000; cursor: pointer; }
+.kal-dagbanner-sprong { display: inline-flex; align-items: center; margin-top: calc(8px * var(--kal-s)); min-height: calc(44px * var(--kal-s)); font-size: calc(16px * var(--kal-s)); }

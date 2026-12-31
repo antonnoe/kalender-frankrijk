@@ -165,3 +165,21 @@ test('zonder verhaal of bij een fout: geen leeg blok, de kalender werkt gewoon',
   assert.equal(k.q('.kal-verhaal'), null);
   assert.ok(k.q('.kal-daglijst'));
 });
+
+test('dagbanner met Morgen: knop naar de aangekondigde dag (5 januari leidt naar 6 januari)', { skip: overslaan }, async () => {
+  const k = await open({ adres: '/kalender?dag=2027-01-05', breedte: 1280 });
+  const stuur = async (data, origin = 'https://www.nederlanders.fr') => {
+    k.w.dispatchEvent(new k.w.MessageEvent('message', { data, origin, source: k.w.parent }));
+    await uit();
+  };
+  await stuur({ type: 'nlfr-dagbanner', dag: '2027-01-05', src: 'https://www.nederlanders.fr/dagbanners/driekoningen.svg', alt: 'Driekoningen', regel: 'Morgen · Driekoningen', naam: 'Driekoningen', doel: '2027-01-06' });
+  const knop = k.q('.kal-daglijst .kal-dagbanner-sprong');
+  assert.ok(knop, 'geen sprongknop');
+  assert.equal(knop.textContent, 'Naar woensdag 6 januari ›');
+  await k.klik(knop);
+  assert.ok(k.gekozen().includes('2027-01-06'));
+  assert.match(k.q('.kal-daglijst .kal-dagtitel').textContent, /6 januari/);
+  // een doel van buiten (andere herkomst) of ver weg wordt genegeerd
+  await stuur({ type: 'nlfr-dagbanner', dag: '2027-01-06', src: 'https://www.nederlanders.fr/dagbanners/x.svg', doel: '2027-05-01' });
+  assert.equal(k.q('.kal-daglijst .kal-dagbanner-sprong'), null);
+});

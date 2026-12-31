@@ -87,6 +87,8 @@ import {
     fout: false,
     vensterFout: false,
     scrollNaar: null,
+    banners: {}, /* per datum: de dagbanner van Nederlanders.fr, of null. Leeg zolang die pagina niets stuurt. */
+    wacht: gevraagd, /* de gekozen dag die nog in beeld gebracht moet worden */
   };
 
   function zetItems(lijst) {
@@ -217,7 +219,40 @@ import {
     /* bladeren kiest geen dag: geen detailpaneel tot de gebruiker een dag aanklikt */
     s.anker = nieuw; s.gekozen = null; s.open = null; teken(); zorg();
   }
-  function kies(iso) { s.anker = iso; s.gekozen = iso; s.open = null; teken(); zorg(); meldGekozen(iso); }
+  function kies(iso) { s.wacht = iso; s.anker = iso; s.gekozen = iso; s.open = null; teken(); zorg(); meldGekozen(iso); }
+
+  /*
+   * Dagbanner van Nederlanders.fr. Alleen de pagina eromheen, op een van deze adressen, mag hem sturen; het plaatje moet daar
+   * ook vandaan komen. Alle tekst gaat als tekst in de pagina. Zonder bericht verandert er niets (InfoPoche, Infofrankrijk).
+   */
+  var BANNER_HERKOMST = ['https://www.nederlanders.fr', 'https://nlfr-v2.vercel.app'];
+  function bannerUrl(u) {
+    if (typeof u !== 'string') return null;
+    try { var url = new URL(u); return BANNER_HERKOMST.indexOf(url.origin) >= 0 ? url.href : null; } catch (e) { return null; }
+  }
+  window.addEventListener('message', function (ev) {
+    var d = ev.data;
+    if (window.parent === window || ev.source !== window.parent || BANNER_HERKOMST.indexOf(ev.origin) < 0) return;
+    if (!d || d.type !== 'nlfr-dagbanner' || !/^\d{4}-\d{2}-\d{2}$/.test(d.dag || '')) return;
+    var src = d.geen ? null : bannerUrl(d.src);
+    var nieuw = src ? { src: src, alt: schoon(d.alt), regel: schoon(d.regel), naam: schoon(d.naam), noot: schoon(d.noot) } : null;
+    if (Object.prototype.hasOwnProperty.call(s.banners, d.dag) && JSON.stringify(s.banners[d.dag]) === JSON.stringify(nieuw)) return;
+    s.banners[d.dag] = nieuw;
+    if (d.dag === s.gekozen && s.klaar) teken();
+  });
+
+  function dagBanner(iso) {
+    var b = iso === s.gekozen ? s.banners[iso] : null;
+    if (!b) return null;
+    return h('figure', { klas: 'kal-dagbanner' }, [
+      h('img', { src: b.src, alt: b.alt, width: 904, height: 200 }),
+      h('figcaption', {}, [
+        b.regel ? h('span', { klas: 'kal-dagbanner-regel', tekst: b.regel }) : null,
+        b.naam ? h('span', { klas: 'kal-dagbanner-naam', tekst: b.naam + ' \u00b7 illustratie Communities Abroad' }) : null,
+        b.noot ? h('span', { klas: 'kal-dagbanner-naam', tekst: b.noot }) : null,
+      ]),
+    ]);
+  }
 
   /* Aan de pagina eromheen (alleen als die er is): deze dag is gekozen. Niets anders dan de datum. */
   function meldGekozen(iso) {
@@ -263,7 +298,7 @@ import {
     return h('button', {
       type: 'button', klas: 'kal-mini' + (s.open === sleutel ? ' kal-mini-open' : ''),
       'aria-pressed': s.open === sleutel ? 'true' : 'false',
-      onclick: function (ev) { ev.stopPropagation(); s.gekozen = dag; s.open = s.open === sleutel ? null : sleutel; teken(); meldGekozen(dag); },
+      onclick: function (ev) { ev.stopPropagation(); if (s.gekozen !== dag) s.wacht = dag; s.gekozen = dag; s.open = s.open === sleutel ? null : sleutel; teken(); meldGekozen(dag); },
     }, [puntjeVoor(e), h('span', { klas: 'kal-mini-titel', tekst: schoon(e.item.titel) })]);
   }
 
@@ -354,6 +389,8 @@ import {
   function daglijst(perDag) {
     var lijst = filterPerRubriek(perDag[s.gekozen] || [], s.aan);
     var gebied = h('div', { klas: 'kal-daglijst', role: 'region', 'aria-label': dagLabel(s.gekozen) });
+    var banner = dagBanner(s.gekozen);
+    if (banner) gebied.appendChild(banner);
     gebied.appendChild(h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(s.gekozen) }));
     if (!lijst.length) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + ' op deze dag.' : 'Niets op deze dag.' }));
     else lijst.forEach(function (e) {
@@ -371,17 +408,23 @@ import {
     var dagen = p.soort === 'maand'
       ? dagenMetItems(maandDagen(s.anker).filter(function (d) { return d.inMaand; }).map(function (d) { return d.datum; }), perDag, s.aan, filterPerRubriek)
       : weekDagen(s.anker).map(function (d) { return d.datum; });
-    if (p.soort === 'maand' && gevraagd && gevraagd === s.gekozen && dagen.indexOf(gevraagd) < 0) dagen = dagen.concat(gevraagd).sort();
+    var toch = s.gekozen && (s.gekozen === gevraagd || s.banners[s.gekozen]) ? s.gekozen : null; /* deze dag staat er ook als er niets op valt */
+    if (p.soort === 'maand' && toch && dagen.indexOf(toch) < 0) dagen = dagen.concat(toch).sort();
     var gebied = h('div', { klas: 'kal-lijst' });
     var getoond = 0;
     dagen.forEach(function (d) {
       var lijst = filterPerRubriek(perDag[d] || [], s.aan);
       var uitAdres = d === gevraagd && d === s.gekozen; /* de dag uit ?dag= staat er ook als er niets op valt */
-      if (!lijst.length && !uitAdres) return;
+      var banner = dagBanner(d);
+      if (!lijst.length && d !== toch) return;
       getoond += lijst.length;
-      var kop = h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(d), 'data-dag': d, onclick: function () { meldGekozen(d); } });
+      var kop = h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(d), 'data-dag': d, onclick: function () {
+        /* met dagbanner verhuist die mee naar de aangeklikte dag */
+        if (Object.keys(s.banners).length && s.gekozen !== d) kies(d); else meldGekozen(d);
+      } });
       if (d === vandaag) kop.className += ' kal-dagtitel-nu';
       if (uitAdres) kop.className += ' kal-dagtitel-gekozen';
+      if (banner) gebied.appendChild(banner);
       gebied.appendChild(kop);
       if (!lijst.length) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + ' op deze dag.' : 'Niets op deze dag.' }));
       lijst.forEach(function (e) {
@@ -464,6 +507,18 @@ import {
     root.appendChild(frag);
     scrollNaarDag();
     stuurHoogte();
+    toonDagbanner();
+  }
+
+  /* De dagbanner van de gekozen dag staat er (of er is er geen): het dagblok eenmaal in beeld brengen, ook in de pagina eromheen. */
+  function toonDagbanner() {
+    if (!s.wacht || s.wacht !== s.gekozen || !Object.prototype.hasOwnProperty.call(s.banners, s.wacht)) return;
+    var breed = root.classList.contains('kal-breed');
+    var blok = breed ? root.querySelector('.kal-daglijst') : (root.querySelector('.kal-lijst .kal-dagbanner') || root.querySelector('.kal-lijst [data-dag="' + s.wacht + '"]'));
+    if (!blok) return;
+    s.wacht = null;
+    dagNr += 1;
+    meldDag(blok, !breed || blok.getBoundingClientRect().bottom > window.innerHeight);
   }
 
   /** Telefoon: zet de gevraagde dag (of de eerstvolgende dag met items) bovenaan in de eigen pagina. Alleen scroll binnen dit document, nooit de bovenliggende pagina. */
@@ -499,14 +554,15 @@ import {
     var y = Math.max(0, Math.round(el.getBoundingClientRect().top + window.pageYOffset));
     if (scrollen) scrolNaar(el);
     laatsteDagY = y;
-    try { window.parent.postMessage({ type: 'kalender-dag', y: y }, '*'); } catch (e) { /* werkt ook zonder */ }
+    try { window.parent.postMessage({ type: 'kalender-dag', y: y, nr: dagNr }, '*'); } catch (e) { /* werkt ook zonder */ }
   }
 
   /* De pagina eromheen luistert soms pas na onze eerste berichten: op haar vraag sturen we hoogte en plek van de dag nog eens. */
   var laatsteDagY = null;
+  var dagNr = 0; /* telt de dagkeuzes met dagbanner, zodat de pagina eromheen per keuze eenmaal scrolt */
   window.addEventListener('message', function (ev) {
     if (ev.source !== window.parent || window.parent === window || !ev.data || ev.data.type !== 'kalender-vraag') return;
-    if (laatsteDagY !== null) window.parent.postMessage({ type: 'kalender-dag', y: laatsteDagY }, '*');
+    if (laatsteDagY !== null) window.parent.postMessage({ type: 'kalender-dag', y: laatsteDagY, nr: dagNr }, '*');
     laatsteHoogte = 0;
     stuurHoogte();
   });

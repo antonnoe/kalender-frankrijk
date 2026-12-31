@@ -155,3 +155,10 @@ a.kal-actie:hover { background: #244f2e; }
 #kalender:not(.kal-breed) .kal-schakel-knop, #kalender:not(.kal-breed) .kal-vandaag, #kalender:not(.kal-breed) .kal-chip,
 #kalender:not(.kal-breed) .kal-opnieuw, #kalender:not(.kal-breed) a.kal-actie, #kalender:not(.kal-breed) .kal-detail-sluit { min-height: calc(48px * var(--kal-s)); }
 #kalender:not(.kal-breed) .kal-pijl { width: calc(48px * var(--kal-s)); height: calc(48px * var(--kal-s)); }
+
+/* Dagbanner van Nederlanders.fr bovenaan het blok van de gekozen dag (alleen als die pagina hem stuurt). Nooit bijsnijden. */
+.kal-dagbanner { margin: 0 0 calc(12px * var(--kal-s, 1)); }
+.kal-dagbanner img { display: block; width: 100%; height: auto; aspect-ratio: 904 / 200; object-fit: contain; }
+.kal-dagbanner figcaption span { display: block; }
+.kal-dagbanner-regel { margin-top: calc(6px * var(--kal-s, 1)); font-size: calc(17px * var(--kal-s, 1)); line-height: 1.45; }
+.kal-dagbanner-naam { margin-top: calc(2px * var(--kal-s, 1)); font-size: calc(13px * var(--kal-s, 1)); color: #5f5752; }

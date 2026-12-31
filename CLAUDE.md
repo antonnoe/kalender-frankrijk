@@ -68,6 +68,7 @@ Bronnen: README.md en REGIE.md.
 - Tien jaar vooruit (`JAREN_VOORUIT`, `lib/berekend.js`): de Franse feestdagen worden aangevuld na de laatste dag uit de officiële bron; vanaf 2027 (lopend jaar min een, en later) worden soldes (vaste regel, service-public F24037), Fête des mères en de Hemelvaartbrug berekend. Vaste dagen (Valentijn, paasdag, pinksterdag, kerstavond, tweede kerstdag NL, oudejaar, Koningsdag, Moederdag, Vaderdag, speelse dagen) zijn eigen items met een regel in `data/rubrieken/`; Google is alleen aanvulling. Regel "jaarlijks DD-MM, niet op zondag" schuift naar de zaterdag (Koningsdag).
 - Bron en handwerk gaan voor: een eigen item met hetzelfde id (of dezelfde titel op dezelfde dag) vervangt het berekende. Een eenmalige afwijking van de soldesregel (verlenging per arrêté) is altijd handwerk.
 - Tests mogen nooit op de dagelijks ververste `data/bron` leunen: gebruik `test/fixtures/` en `laadAlles(root, {bron, vandaag})` met `test/fixtures/echt/bron`. De controle van de echte data doet `npm run controleer`.
+- Dagbanner van Nederlanders.fr in /kalender (31-12-2026, akkoord eigenaar): alleen op bericht `nlfr-dagbanner` van www.nederlanders.fr of nlfr-v2.vercel.app, bovenaan het blok van de gekozen dag; zonder bericht verandert er niets. Geen inhoud van de kalender.
 
 ## Laatst nagelopen
 

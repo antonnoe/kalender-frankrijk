@@ -88,6 +88,10 @@ p { margin: 0; }
 .kal-punt { display: inline-block; flex: none; width: calc(10px * var(--kal-s)); height: calc(10px * var(--kal-s)); border-radius: 50%; margin-top: calc(4px * var(--kal-s)); background-color: var(--kal-punt, #800000); }
 .kal-leeg { padding: calc(14px * var(--kal-s)) 0; color: #666666; }
 
+.kal-groep { margin: 0 0 calc(8px * var(--kal-s)); font-size: calc(16px * var(--kal-s)); color: #333333; }
+.kal-loopt { margin: 0 0 calc(8px * var(--kal-s)); }
+.kal-loopt-kop { min-height: calc(48px * var(--kal-s)); padding: calc(12px * var(--kal-s)) calc(4px * var(--kal-s)); font-size: calc(17px * var(--kal-s)); font-weight: 700; color: #800000; cursor: pointer; }
+
 /* detail */
 .kal-detail { background: #faf5f5; border: calc(1px * var(--kal-s)) solid #ecd9d9; border-radius: calc(8px * var(--kal-s)); padding: calc(14px * var(--kal-s)) calc(16px * var(--kal-s)); margin: 0 0 calc(12px * var(--kal-s)); font-size: calc(16px * var(--kal-s)); line-height: 1.6; }
 .kal-detail-kop { display: flex; align-items: flex-start; justify-content: space-between; gap: calc(10px * var(--kal-s)); margin: 0 0 calc(6px * var(--kal-s)); }
@@ -132,7 +136,8 @@ a.kal-actie:hover { background: #244f2e; }
 .kal-breed .kal-cel.kal-buiten { background: #f5f5f5; color: #9a9a9a; }
 .kal-breed .kal-cel.kal-nu { border-color: #800000; }
 .kal-breed .kal-cel.kal-gekozen { border-color: #2f6b3d; border-width: 2px; }
-.kal-breed .kal-celkop { display: flex; justify-content: space-between; font-size: calc(13px * var(--kal-s)); font-weight: 700; color: #333333; }
+.kal-breed .kal-celkop { display: flex; justify-content: space-between; width: 100%; min-height: calc(24px * var(--kal-s)); margin: 0; padding: 0; border: 0; background: transparent; font-family: inherit; font-size: calc(13px * var(--kal-s)); font-weight: 700; color: #333333; text-align: left; cursor: pointer; }
+.kal-celkop:focus-visible, .kal-mini:focus-visible, summary:focus-visible { outline: calc(3px * var(--kal-s)) solid #333333; outline-offset: calc(2px * var(--kal-s)); }
 .kal-breed .kal-cel.kal-buiten .kal-celkop { color: #9a9a9a; }
 .kal-breed .kal-celdagnaam { font-size: calc(11px * var(--kal-s)); font-weight: 700; letter-spacing: .06em; color: #666666; }
 .kal-breed .kal-celitems { display: flex; flex-direction: column; gap: calc(3px * var(--kal-s)); }
@@ -142,10 +147,19 @@ a.kal-actie:hover { background: #244f2e; }
 }
 .kal-breed .kal-mini:hover, .kal-breed .kal-mini-open { background: #f3e0e0; }
 .kal-breed .kal-mini-titel { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kal-breed .kal-mini:focus-visible .kal-mini-titel { overflow: visible; white-space: normal; overflow-wrap: anywhere; }
 .kal-breed .kal-meer { font-size: calc(11px * var(--kal-s)); color: #800000; padding: calc(2px * var(--kal-s)) calc(4px * var(--kal-s)); }
 
 /* weekweergave: hogere cellen, zodat er meer items per dag passen */
 .kal-breed .kal-rooster-week .kal-cel { min-height: calc(220px * var(--kal-s)); }
+
+.kal-breed .kal-buiten .kal-celkop { color: #9a9a9a; }
+
+/* weergave Lijst (alleen als knop op breed): de lijst per dag met volledige titels in plaats van het raster */
+#kalender:not(.kal-breed) .kal-schakel-lijst { display: none; }
+.kal-breed.kal-als-lijst .kal-lijst { display: block; }
+.kal-breed.kal-als-lijst .kal-rijtitel { font-size: calc(17px * var(--kal-s)); }
+.kal-breed.kal-als-lijst .kal-rijmeta, .kal-breed.kal-als-lijst .kal-dagtitel { font-size: calc(16px * var(--kal-s)); }
 
 /* heel smal (klasse kal-eng, effectieve breedte tot calc(420px * var(--kal-s))) */
 .kal-eng .kal-titel { font-size: calc(19px * var(--kal-s)); }

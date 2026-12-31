@@ -127,6 +127,33 @@ export function dagenMetItems(datums, perDag, rubriek, filter = filterPerRubriek
   return datums.filter((d) => filter((perDag && perDag[d]) || [], rubriek).length > 0);
 }
 
+/** Volgorde binnen een dag: tijd, dan titel. */
+export function vergelijk(a, b) {
+  const ta = a.item.tijd || ''; const tb = b.item.tijd || '';
+  if (ta !== tb) return ta < tb ? -1 : 1;
+  return String(a.item.titel).localeCompare(String(b.item.titel), 'nl');
+}
+
+/**
+ * Het dagblok van één dag: `vandaag` is wat die dag begint (of erop valt), `looptOok` zijn perioden die al liepen en die dag
+ * nog lopen. Elk onderwerp één keer (zelfde item, of zelfde titel, tijd en gebied); wat vandaag begint gaat voor.
+ */
+export function dagInhoud(items, dag) {
+  const begint = []; const loopt = [];
+  items.forEach((item) => (item.voorkomens || []).forEach((vk) => {
+    if (vk.van === dag) begint.push({ item, vk });
+    else if (vk.van < dag && vk.tot >= dag) loopt.push({ item, vk, loopt: true });
+  }));
+  const gezien = new Set();
+  const eenKeer = (e) => {
+    const sleutels = ['id:' + e.item.id, 'titel:' + [e.item.titel, e.item.tijd || '', e.item.gebied || ''].join('|').toLowerCase()];
+    if (sleutels.some((k) => gezien.has(k))) return false;
+    sleutels.forEach((k) => gezien.add(k));
+    return true;
+  };
+  return { vandaag: begint.sort(vergelijk).filter(eenKeer), looptOok: loopt.sort(vergelijk).filter(eenKeer) };
+}
+
 // Linktekst voor "Lees meer": nooit een vercel.app-adres als tekst (besluit 16-11-2026).
 export const VERCEL_NAMEN = {
   'moestuin-fr.vercel.app': 'de moestuintool',

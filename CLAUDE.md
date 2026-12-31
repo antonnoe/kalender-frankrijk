@@ -78,3 +78,4 @@ Laatst nagelopen: 2 december 2026
 - Eigenaar 31-12-2026: aan de werking van de kalender nooit zomaar iets wijzigen. Alleen doen wat gevraagd is; een nieuwe regel of automatisme eerst voorleggen.
 
 - Berichten aan de pagina eromheen (31-12-2026, akkoord eigenaar, alleen weergave): `/kalender` stuurt bij een dagkeuze `{type: 'kalender-gekozen', datum}` (Nederlanders.fr wisselt dan de dagbanner) en herhaalt hoogte en dagplek op `{type: 'kalender-vraag'}`; bij `?dag=` meldt het op breed de plek van de daglijst.
+- Daglijst en bediening (31-12-2026, akkoord eigenaar op auditpunten 2, 4 en 5): het dagblok toont wat die dag begint en ingeklapt "Loopt ook" (open als er verder niets is); één gekozen datum voor markering, weergaven, `?dag=` en het bericht aan de pagina eromheen; datum en afspraak zijn losse knoppen; op breed ook de weergave Lijst. Schermtests in `test/kalender-dom.test.js` draaien alleen met jsdom (`npm install`), niet in de controle-workflow (`--omit=dev`).

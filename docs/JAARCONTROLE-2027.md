@@ -123,29 +123,48 @@ Gemaakt op 2026-12-31 met `node scripts/jaarcontrole.js 2027 --banners ...`. All
 - Alleen met het werkgebied van de vereniging (geen plek van de activiteit): 46.
 - Met een precieze plek (coördinaten) voor een echte afstand: 0. De bron levert die niet.
 
+## Banner kondigt iets aan dat de dag erna anders heet (met de hand nakijken)
+
+- 2027-01-25: banner zegt Nog een week (2027-02-01), maar de banner van 2027-02-01 gaat over "Heb je nog eieren in huis?"
+- 2027-02-01: banner zegt Morgen (2027-02-02), maar de banner van 2027-02-02 gaat over "Chandeleur (Maria-Lichtmis)"
+- 2027-02-05: banner zegt Morgen (2027-02-06), maar de banner van 2027-02-06 gaat over "Wintervakantie in zone C"
+- 2027-02-19: banner zegt Morgen (2027-02-20), maar de banner van 2027-02-20 gaat over "Nu is ook zone B vrij"
+- 2027-03-04: banner zegt Nog een week (2027-03-11), maar de banner van 2027-03-11 gaat over "Laatste dag voor je studiewensen"
+- 2027-03-06: banner zegt Morgen (2027-03-07), maar de banner van 2027-03-07 gaat over "Fête des grands-mères"
+- 2027-03-19: banner zegt Morgen (2027-03-20), maar de banner van 2027-03-20 gaat over "De lente begint"
+- 2027-03-21: banner zegt Nog een week (2027-03-28), maar de banner van 2027-03-28 gaat over "Vrolijk Pasen"
+- 2027-03-27: banner zegt Morgen (2027-03-28), maar de banner van 2027-03-28 gaat over "Vrolijk Pasen"
+- 2027-04-02: banner zegt Morgen (2027-04-03), maar de banner van 2027-04-03 gaat over "Voorjaarsvakantie in zone C"
+- 2027-04-16: banner zegt Morgen (2027-04-17), maar de banner van 2027-04-17 gaat over "Zeehonden kijken"
+- 2027-04-26: banner zegt Morgen (2027-04-27), maar de banner van 2027-04-27 gaat over "Koningsdag"
+- 2027-05-29: banner zegt Morgen (2027-05-30), maar de banner van 2027-05-30 gaat over "Fête des mères"
+- 2027-06-16: banner zegt Morgen (2027-06-17), maar de banner van 2027-06-17 gaat over "Armada de Rouen"
+- 2027-07-13: banner zegt Morgen (2027-07-14), maar de banner van 2027-07-14 gaat over "Quatorze juillet"
+- 2027-08-14: banner zegt Morgen (2027-08-15), maar de banner van 2027-08-15 gaat over "Maria-Hemelvaart (Assomption)"
+- 2027-09-01: banner zegt Morgen (2027-09-02), maar de banner van 2027-09-02 gaat over "Eerste schooldag"
+- 2027-09-08: banner zegt Nog een week (2027-09-15), maar de banner van 2027-09-15 gaat over "Saldo inkomstenbelasting"
+- 2027-09-20: banner zegt Morgen (2027-09-21), maar de banner van 2027-09-21 gaat over "Prinsjesdag"
+- 2027-10-14: banner zegt Morgen (2027-10-15), maar de banner van 2027-10-15 gaat over "Taxe foncière betalen"
+- 2027-10-24: banner zegt Nog een week (2027-10-31), maar de banner van 2027-10-31 gaat over "Halloween"
+- 2027-11-10: banner zegt Morgen (2027-11-11), maar de banner van 2027-11-11 gaat over "Wapenstilstand"
+- 2027-11-17: banner zegt Morgen (2027-11-18), maar de banner van 2027-11-18 gaat over "Beaujolais nouveau"
+- 2027-11-23: banner zegt Nog een week (2027-11-30), maar de banner van 2027-11-30 gaat over "Taxe d’habitation automatisch?"
+- 2027-12-04: banner zegt Morgen (2027-12-05), maar de banner van 2027-12-05 gaat over "Pakjesavond"
+
 ## Dagen met tegenstrijdigheden
 
 - 2027-01-01: controle-technique: datum nog niet bevestigd; pensioen-revalorisatie-2027-01: datum nog niet bevestigd; assurance-habitation-opzeggen: datum nog niet bevestigd; cak-bijdrage-2027: datum nog niet bevestigd
 - 2027-01-04: bronheffing-tarief-aanpassen: datum nog niet bevestigd
-- 2027-01-05: banner zegt Morgen (2027-01-06), maar de banner van 2027-01-06 gaat over "Driekoningen (Épiphanie)"; verenigingen-nieuwjaarsborrel: datum nog niet bevestigd
+- 2027-01-05: verenigingen-nieuwjaarsborrel: datum nog niet bevestigd
 - 2027-01-15: avance-credit-impot-2027: datum nog niet bevestigd
-- 2027-01-25: banner zegt Nog een week (2027-02-01), maar de banner van 2027-02-01 gaat over "Heb je nog eieren in huis?"
-- 2027-01-29: banner zegt Morgen (2027-01-30), maar de banner van 2027-01-30 gaat over "Saint-Vincent Tournante"
 - 2027-02-01: jaaropgaven-nl-2027: datum nog niet bevestigd; agirc-arrco-2027-02: datum nog niet bevestigd
-- 2027-02-05: banner zegt Morgen (2027-02-06), maar de banner van 2027-02-06 gaat over "Wintervakantie in zone C"
 - 2027-02-10: briefstem-2027: datum nog niet bevestigd
-- 2027-02-19: banner zegt Morgen (2027-02-20), maar de banner van 2027-02-20 gaat over "Nu is ook zone B vrij"
 - 2027-03-01: pollenseizoen: datum nog niet bevestigd; brulage-verboden: datum nog niet bevestigd; nl-aangifte-ib-open-2027: datum nog niet bevestigd; agirc-arrco-2027-03: datum nog niet bevestigd; mars-bleu: datum nog niet bevestigd
 - 2027-03-08: presidentielle-2027-procuration: datum nog niet bevestigd
 - 2027-03-13: ouverture-peche-2027: datum nog niet bevestigd
 - 2027-03-17: kiescollege-niet-ingezetenen-2027: datum nog niet bevestigd
-- 2027-03-19: banner zegt Morgen (2027-03-20), maar de banner van 2027-03-20 gaat over "De lente begint"
-- 2027-03-21: banner zegt Nog een week (2027-03-28), maar de banner van 2027-03-28 gaat over "Vrolijk Pasen"
-- 2027-03-27: banner zegt Morgen (2027-03-28), maar de banner van 2027-03-28 gaat over "Vrolijk Pasen"
 - 2027-04-01: fr-aangifte-niet-wachten-2027: datum nog niet bevestigd; agirc-arrco-2027-04: datum nog niet bevestigd; cheque-energie-2027: datum nog niet bevestigd; debroussaillement: datum nog niet bevestigd; cak-jaarafrekening: datum nog niet bevestigd
-- 2027-04-02: banner zegt Morgen (2027-04-03), maar de banner van 2027-04-03 gaat over "Voorjaarsvakantie in zone C"
 - 2027-04-15: fr-aangifte-ib-2027: datum nog niet bevestigd; formulier-3916-2027: datum nog niet bevestigd
-- 2027-04-16: banner zegt Morgen (2027-04-17), maar de banner van 2027-04-17 gaat over "Zeehonden kijken"
 - 2027-04-20: verenigingen-koningsdag: datum nog niet bevestigd
 - 2027-05-03: agirc-arrco-2027-05: datum nog niet bevestigd
 - 2027-05-13: feria-de-pentecote-nimes-2027: datum nog niet bevestigd
@@ -159,7 +178,6 @@ Gemaakt op 2026-12-31 met `node scripts/jaarcontrole.js 2027 --banners ...`. All
 - 2027-07-22: festival-de-cornouaille-2027: datum nog niet bevestigd
 - 2027-07-24: avis-impot-2027: datum nog niet bevestigd
 - 2027-08-02: agirc-arrco-2027-08: datum nog niet bevestigd
-- 2027-08-14: banner zegt Morgen (2027-08-15), maar de banner van 2027-08-15 gaat over "Maria-Hemelvaart (Assomption)"
 - 2027-08-18: allocation-rentree-2027: datum nog niet bevestigd
 - 2027-08-25: taxe-fonciere-online: datum nog niet bevestigd
 - 2027-09-01: rentree-2027: datum nog niet bevestigd; agirc-arrco-2027-09: datum nog niet bevestigd; ramonage-najaar: datum nog niet bevestigd; ketel-onderhoud: datum nog niet bevestigd
@@ -169,7 +187,6 @@ Gemaakt op 2026-12-31 met `node scripts/jaarcontrole.js 2027 --banners ...`. All
 - 2027-10-01: agirc-arrco-2027-10: datum nog niet bevestigd; octobre-rose: datum nog niet bevestigd
 - 2027-10-06: vendanges-montmartre-2027: datum nog niet bevestigd
 - 2027-10-15: jacht-zondag-tip: datum nog niet bevestigd
-- 2027-10-24: banner zegt Nog een week (2027-10-31), maar de banner van 2027-10-31 gaat over "Halloween"
 - 2027-11-01: calendrier-pompiers: datum nog niet bevestigd; treve-energie: datum nog niet bevestigd; s1-pensionering: datum nog niet bevestigd; mois-sans-tabac: datum nog niet bevestigd
 - 2027-11-02: agirc-arrco-2027-11: datum nog niet bevestigd
 - 2027-11-15: vorst-leidingen: datum nog niet bevestigd; mutuelle-opzeggen: datum nog niet bevestigd
@@ -178,5 +195,4 @@ Gemaakt op 2026-12-31 met `node scripts/jaarcontrole.js 2027 --banners ...`. All
 - 2027-12-01: agirc-arrco-2027-12: datum nog niet bevestigd
 - 2027-12-04: fete-des-lumieres-2027: datum nog niet bevestigd
 - 2027-12-14: saint-sylvestre-reserveren: datum nog niet bevestigd
-- 2027-12-17: banner zegt Morgen (2027-12-18), maar de banner van 2027-12-18 gaat over "Kerstvakantie in Frankrijk"
 

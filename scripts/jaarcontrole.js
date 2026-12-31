@@ -46,7 +46,7 @@ for (let d = van; d <= tot; d = plusDagen(d, 1)) {
   const b = begint[d] ?? []; const l = loopt[d] ?? [];
   const banner = banners[d] ?? null;
   const v = verhalenVoorDag(verhalen, d, { concept: true });
-  const ontbrekend = []; const tegenstrijdig = [];
+  const ontbrekend = []; const tegenstrijdig = []; const naTeKijken = [];
   if (!v.primair) ontbrekend.push('geen dagverhaal');
   else if (v.primair.status !== 'gecontroleerd') ontbrekend.push(`dagverhaal ${v.primair.id} staat op ${v.primair.status}`);
   if (v.primair?.status === 'gecontroleerd') tel.metVerhaal++; else if (v.primair) tel.metVerhaalConcept++;
@@ -62,7 +62,8 @@ for (let d = van; d <= tot; d = plusDagen(d, 1)) {
     const kandidaten = [...(begint[doelDag] ?? []), ...(loopt[doelDag] ?? []), ...(begint[d] ?? [])];
     const raak = kandidaten.some((i) => woorden.some((w) => String(i.titel + ' ' + i.tekst).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').includes(w)));
     if (!raak && !v.primair) { tel.bannerZonderKoppeling++; ontbrekend.push('dagbanner sluit niet aan op een kalenderitem of dagverhaal'); }
-    if (stap && banners[doelDag] && banners[doelDag].beeld !== banner.beeld) tegenstrijdig.push(`banner zegt ${banner.label} (${doelDag}), maar de banner van ${doelDag} gaat over "${banners[doelDag].titel}"`);
+    const woordenVan = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z]{5,}/g) ?? [];
+    if (stap && banners[doelDag] && !woordenVan(banners[doelDag].titel).some((w) => woorden.includes(w))) naTeKijken.push(`banner zegt ${banner.label} (${doelDag}), maar de banner van ${doelDag} gaat over "${banners[doelDag].titel}"`);
   } else if (bannerPad) ontbrekend.push('geen dagbanner');
   for (const i of b) {
     if (i.datum_zeker === false || i.status === 'te_verifieren') tegenstrijdig.push(`${i.id}: datum nog niet bevestigd`);
@@ -77,7 +78,7 @@ for (let d = van; d <= tot; d = plusDagen(d, 1)) {
     bronnen: [...new Set([...b, ...l].map((i) => i.bron?.url).filter(Boolean))],
     dagverhaal: v.primair ? { id: v.primair.id, kop: v.primair.kop, status: v.primair.status, bronnen: v.primair.bronnen.map((x) => x.url) } : null,
     extra_verhalen: v.ook.map((x) => x.id),
-    ontbrekend, tegenstrijdig,
+    ontbrekend, tegenstrijdig, na_te_kijken: naTeKijken,
   });
 }
 
@@ -129,6 +130,7 @@ r.push('## Nog niet bevestigde datums', '', ...onzeker.map((i) => `- ${voorkomen
 r.push('## Bron ouder dan een jaar niet nagekeken', '', oudeBron.length ? oudeBron.map((i) => `- ${i.id}: laatst gecontroleerd ${i.bron.gecontroleerd}`).join('\n') : '- Geen.', '');
 r.push('## Bronnen (laatste geslaagde ophaling)', '', ...bronStatus.map((b) => `- ${b.bron}: ${b.laatst_geslaagd ?? 'nooit'}${b.melding ? `, ${b.melding}` : ''}`), '');
 r.push('## Verenigingsactiviteiten en locatie', '', `- In ${jaar}: ${zonderPlek.length} activiteiten van verenigingen (stand van de laatste kopie).`, `- Met een departement uit de postcode in de bron: ${metPlek.length}.`, `- Alleen met het werkgebied van de vereniging (geen plek van de activiteit): ${metWerkgebied.length}.`, `- Met een precieze plek (coördinaten) voor een echte afstand: 0. De bron levert die niet.`, '');
+r.push('## Banner kondigt iets aan dat de dag erna anders heet (met de hand nakijken)', '', ...dagen.filter((d) => d.na_te_kijken.length).map((d) => `- ${d.datum}: ${d.na_te_kijken.join('; ')}`), '');
 r.push('## Dagen met tegenstrijdigheden', '', ...dagen.filter((d) => d.tegenstrijdig.length).slice(0, 200).map((d) => `- ${d.datum}: ${d.tegenstrijdig.join('; ')}`), '');
 writeFileSync(join(uit, `JAARCONTROLE-${jaar}.md`), r.join('\n') + '\n');
 console.log(`Inventaris en jaarcontrole ${jaar} geschreven in ${uit}. Echt lege dagen: ${tel.leeg}. Onvolledige reeksen: ${reeksen.filter((x) => !x.ok).map((x) => x.naam).join(', ') || 'geen'}.`);

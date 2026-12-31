@@ -348,16 +348,13 @@ import {
    * ook vandaan komen. Alle tekst gaat als tekst in de pagina. Zonder bericht verandert er niets (InfoPoche, Infofrankrijk).
    */
   var BANNER_HERKOMST = ['https://www.nederlanders.fr', 'https://nlfr-v2.vercel.app'];
-  /* Testversies van nlfr-v2 (alleen voor het eigen Vercel-team, achter de inlog van Vercel) mogen de dagbanner ook sturen. */
-  var PROEF_HERKOMST = /^https:\/\/nlfr-v2-[a-z0-9-]+-anton-noes-projects\.vercel\.app$/;
-  function bannerHerkomst(o) { return BANNER_HERKOMST.indexOf(o) >= 0 || PROEF_HERKOMST.test(o); }
   function bannerUrl(u) {
     if (typeof u !== 'string') return null;
-    try { var url = new URL(u); return bannerHerkomst(url.origin) ? url.href : null; } catch (e) { return null; }
+    try { var url = new URL(u); return BANNER_HERKOMST.indexOf(url.origin) >= 0 ? url.href : null; } catch (e) { return null; }
   }
   window.addEventListener('message', function (ev) {
     var d = ev.data;
-    if (window.parent === window || ev.source !== window.parent || !bannerHerkomst(ev.origin)) return;
+    if (window.parent === window || ev.source !== window.parent || BANNER_HERKOMST.indexOf(ev.origin) < 0) return;
     if (!d || d.type !== 'nlfr-dagbanner' || !/^\d{4}-\d{2}-\d{2}$/.test(d.dag || '')) return;
     var src = d.geen ? null : bannerUrl(d.src);
     /* doel: de dag van de aangekondigde gebeurtenis (label Morgen of Nog een week), alleen een echte dag kort erna */

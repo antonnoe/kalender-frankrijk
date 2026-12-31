@@ -73,4 +73,5 @@ Bronnen: README.md en REGIE.md.
 
 Laatst nagelopen: 2 december 2026
 - Café Jeudi op een andere dag (30-12-2026): staat de banner van nlfr-menu op een andere weekdag dan donderdag (Café Jeudi du Matin, vrijdag 1 januari), dan is dat een eigen item voor die ene datum (`cafeJeudiBijzonder`); het weekritme blijft donderdag 18.00 tot 19.30. De nieuwsbriefregel zegt vanochtend, vanmiddag of vanavond naar de begintijd en gebruikt de titel van de banner.
-- Café Jeudi vervalt op donderdag (31-12-2026): staat het café die week op een andere dag of staat de datum in `overslaan` van de banner, dan is die donderdag uitgezonderd (`cafeJeudiVervallen` in lib/bronnen.js), ook in de iCal. `CAFE_JEUDI_VERVALLEN` houdt 31-12-2026 vast.
+- Café Jeudi van 31-12-2026 gaat niet door (eigenaar): losse datum in `CAFE_JEUDI_VERVALLEN` (lib/bronnen.js). Een donderdag vervalt nooit vanzelf.
+- Eigenaar 31-12-2026: aan de werking van de kalender nooit zomaar iets wijzigen. Alleen doen wat gevraagd is; een nieuwe regel of automatisme eerst voorleggen.

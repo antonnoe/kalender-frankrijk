@@ -191,3 +191,14 @@ a.kal-actie:hover { background: #244f2e; }
 .kal-verhaal-opening, .kal-verhaal-alinea { margin: 0 0 calc(8px * var(--kal-s)); font-size: calc(17px * var(--kal-s)); line-height: 1.8; color: #333333; }
 .kal-verhaal-verder { min-height: calc(44px * var(--kal-s)); display: flex; align-items: center; font-size: calc(16px * var(--kal-s)); font-weight: 700; color: #800000; cursor: pointer; }
 .kal-dagbanner-sprong { display: inline-flex; align-items: center; margin-top: calc(8px * var(--kal-s)); min-height: calc(44px * var(--kal-s)); font-size: calc(16px * var(--kal-s)); }
+
+/* Mijn omgeving */
+.kal-omg { margin: 0 0 calc(12px * var(--kal-s)); padding: calc(10px * var(--kal-s)) calc(12px * var(--kal-s)); background: #faf5f5; border: calc(1px * var(--kal-s)) solid #ecd9d9; border-radius: calc(8px * var(--kal-s)); }
+.kal-omg-kop { margin: 0 0 calc(6px * var(--kal-s)); font-family: Poppins, 'Segoe UI', Arial, sans-serif; font-weight: 600; font-size: calc(16px * var(--kal-s)); color: #800000; }
+.kal-omg-rij { display: flex; gap: calc(8px * var(--kal-s)); align-items: stretch; }
+.kal-omg-veld { flex: 1 1 auto; min-width: 0; min-height: calc(44px * var(--kal-s)); padding: 0 calc(10px * var(--kal-s)); border: calc(1px * var(--kal-s)) solid #ccbcbc; border-radius: calc(4px * var(--kal-s)); font: inherit; font-size: calc(16px * var(--kal-s)); background: #ffffff; color: #333333; }
+.kal-omg-rij .kal-opnieuw { min-height: calc(44px * var(--kal-s)); font-size: calc(16px * var(--kal-s)); }
+.kal-omg-plaats { margin: 0 0 calc(8px * var(--kal-s)); font-size: calc(17px * var(--kal-s)); font-weight: 700; color: #333333; }
+.kal-omg-uitleg, .kal-omg-melding { margin: calc(8px * var(--kal-s)) 0 0; font-size: calc(15px * var(--kal-s)); line-height: 1.6; color: #5c5c5c; }
+.kal-omg-melding { color: #800000; }
+.kal-omg .kal-chips { margin: 0; }

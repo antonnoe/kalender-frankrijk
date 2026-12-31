@@ -9,6 +9,7 @@ import {
   lees, plus, weekStart, weekEind, maandStart, maandEind, verschuifMaand, vandaagParijs,
   maandDagen, weekDagen, filterPerRubriek, dagenMetItems, rubriekenMetItems,
   schakelRubriek, bepaalWeergave, paneelNaIndex, leesMeerTekst, leesDagParam, dagInhoud, vergelijk,
+  STRALEN, regioOordeel, gemeenteKeuze, omgevingVraag,
 } from './kalender-weergave.js';
 
 (function () {
@@ -94,7 +95,12 @@ import {
     banners: {}, /* per datum: de dagbanner van Nederlanders.fr, of null. Leeg zolang die pagina niets stuurt. */
     wacht: gevraagd, /* de gekozen dag die nog in beeld gebracht moet worden */
     verhalen: {}, /* per maand (JJJJ-MM): {dagen} uit /api/verhalen, 'bezig' of 'mis' */
+    /* Mijn omgeving: alleen in het geheugen van deze pagina, geen cookie of opslag */
+    omg: { invoer: '', status: null, keuzes: [], keuze: null, straal: 50 },
+    centra: null,
   };
+  var GEO = 'https://geo.api.gouv.fr/communes';
+  var GEO_VELDEN = 'fields=nom,code,codeDepartement,departement,region,centre&format=json';
 
   function zetItems(lijst) {
     (lijst || []).forEach(function (i) {
@@ -205,6 +211,64 @@ import {
   function rubriekVolgorde(id) { for (var i = 0; i < s.rubrieken.length; i++) if (s.rubrieken[i].id === id) return i; return 99; }
 
   /** Alles wat in de periode p begint, per dag, zonder filter. */
+  function omgevingKeuze() {
+    var k = s.omg.keuze;
+    return k ? { dep: k.dep, centrum: k.centrum, straal: s.omg.straal } : null;
+  }
+  /** Filtert entries {item, vk} op de gekozen omgeving en zet het label erbij. */
+  function filterOmgeving(entries) {
+    var k = omgevingKeuze();
+    if (!k) return entries;
+    var uit = [];
+    entries.forEach(function (e) {
+      var o = regioOordeel(e.item, k, s.centra || {});
+      if (o.toon) uit.push(o.label ? Object.assign({}, e, { regioLabel: o.label }) : e);
+    });
+    return uit;
+  }
+
+  function omgevingZoek() {
+    var vraag = omgevingVraag(s.omg.invoer);
+    if (!vraag) { s.omg.status = 'ongeldig'; teken(); return; }
+    s.omg.status = 'zoek'; s.omg.keuzes = []; teken();
+    var url = GEO + (vraag.soort === 'postcode' ? '?codePostal=' + vraag.waarde : '?nom=' + encodeURIComponent(vraag.waarde) + '&boost=population&limit=6') + '&' + GEO_VELDEN;
+    if (!s.centra) haalJson(API + '/api/departementen').then(function (j) { s.centra = j && j.centra || {}; teken(); }, function () { s.centra = {}; });
+    haalJson(url).then(function (lijst) {
+      var keuzes = (Array.isArray(lijst) ? lijst : []).map(function (g) { return gemeenteKeuze(g, vraag.soort === 'postcode' ? vraag.waarde : null); }).filter(Boolean);
+      if (!keuzes.length) { s.omg.status = 'leeg'; teken(); return; }
+      if (keuzes.length === 1) { kiesGemeente(keuzes[0]); return; }
+      s.omg.keuzes = keuzes; s.omg.status = 'kies'; teken();
+    }, function () { s.omg.status = 'fout'; teken(); });
+  }
+  function kiesGemeente(g) { s.omg.keuze = g; s.omg.keuzes = []; s.omg.status = null; s.omg.straal = 50; teken(); }
+  function wisOmgeving() { s.omg = { invoer: '', status: null, keuzes: [], keuze: null, straal: 50 }; teken(); }
+
+  function omgevingBlok() {
+    var o = s.omg; var kids = [h('p', { klas: 'kal-omg-kop', tekst: 'Mijn omgeving' })];
+    if (o.keuze) {
+      var g = o.keuze;
+      kids.push(h('p', { klas: 'kal-omg-plaats', tekst: g.naam + (g.postcode ? ' (' + g.postcode + ')' : '') + ', ' + (g.depNaam || 'departement') + ' (' + g.dep + ')' + (g.regio ? ', ' + g.regio : '') }));
+      kids.push(h('div', { klas: 'kal-chips', role: 'group', 'aria-label': 'Afstand voor uitjes' }, STRALEN.map(function (km) {
+        return kn('kal-chip', 'circa ' + km + ' km', { 'aria-pressed': o.straal === km ? 'true' : 'false', 'data-focus': 'straal:' + km, onclick: function () { s.omg.straal = km; teken(); } });
+      }).concat([kn('kal-chip', 'Heel Frankrijk', { 'data-focus': 'heel-frankrijk', onclick: wisOmgeving })])));
+      kids.push(h('p', { klas: 'kal-omg-uitleg', tekst: 'Afstand hemelsbreed vanaf het centrum van ' + g.naam + ', geen rijafstand. Alleen uitjes met een bekende plek worden gefilterd; belastingen, uitkeringen, feestdagen en andere verplichtingen blijven altijd staan. Een postcode zegt niets over je fiscale woonplaats.' }));
+      return h('div', { klas: 'kal-omg' }, kids);
+    }
+    var veld = h('input', { klas: 'kal-omg-veld', type: 'text', inputmode: 'text', autocomplete: 'off', 'aria-label': 'Franse postcode of plaatsnaam', placeholder: 'Postcode of plaats, bijvoorbeeld 24200', value: o.invoer, 'data-focus': 'omg-veld',
+      oninput: function (ev) { s.omg.invoer = ev.target.value; },
+      onkeydown: function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); omgevingZoek(); } } });
+    kids.push(h('div', { klas: 'kal-omg-rij' }, [veld, kn('kal-opnieuw', o.status === 'zoek' ? 'Zoeken...' : 'Zoek', { 'data-focus': 'omg-zoek', onclick: omgevingZoek })]));
+    var melding = { ongeldig: 'Typ een Franse postcode van vijf cijfers of een plaatsnaam.', leeg: 'Deze plaats of postcode vonden we niet in Frankrijk. Controleer de spelling of probeer de postcode.', fout: 'De gemeentegegevens zijn nu niet bereikbaar. De kalender werkt gewoon; probeer het later opnieuw.' }[o.status];
+    if (melding) kids.push(h('p', { klas: 'kal-omg-melding', role: 'status', tekst: melding }));
+    if (o.status === 'kies') {
+      kids.push(h('p', { klas: 'kal-omg-uitleg', tekst: 'Bij deze invoer horen meer gemeenten. Kies de jouwe:' }));
+      kids.push(h('div', { klas: 'kal-chips', role: 'group', 'aria-label': 'Kies je gemeente' }, o.keuzes.map(function (g) {
+        return kn('kal-chip', g.naam + ' (' + g.dep + ')', { 'data-focus': 'gemeente:' + g.insee, onclick: function () { kiesGemeente(g); } });
+      })));
+    } else if (!melding) kids.push(h('p', { klas: 'kal-omg-uitleg', tekst: 'Niet verplicht. Zonder keuze zie je heel Frankrijk. Je keuze blijft alleen op deze pagina en wordt nergens bewaard.' }));
+    return h('div', { klas: 'kal-omg' }, kids);
+  }
+
   function verzamelPerDag(p) {
     var perDag = {};
     Object.keys(s.items).forEach(function (id) {
@@ -214,7 +278,7 @@ import {
         else if (vk.van < p.start && vk.tot >= p.start) (perDag[p.start] = perDag[p.start] || []).push({ item: item, vk: vk, loopt: true });
       });
     });
-    Object.keys(perDag).forEach(function (d) { perDag[d].sort(vergelijk); });
+    Object.keys(perDag).forEach(function (d) { perDag[d] = filterOmgeving(perDag[d]).sort(vergelijk); });
     return perDag;
   }
   /* ---------- opbouw van het scherm ---------- */
@@ -413,7 +477,8 @@ import {
   function metaRegel(e) {
     var delen = [rubriekNaam(e.item.rubriek)];
     if (e.item.tijd) delen.push(e.item.tijd);
-    if (!isHeelFrankrijk(e.item.gebied)) delen.push(gebiedTekst(e.item.gebied));
+    if (e.regioLabel) delen.push(e.regioLabel);
+    else if (!isHeelFrankrijk(e.item.gebied)) delen.push(gebiedTekst(e.item.gebied));
     return delen.join(' · ');
   }
 
@@ -476,7 +541,7 @@ import {
 
   function inhoudVan(dag) {
     var alles = dagInhoud(Object.keys(s.items).map(function (id) { return s.items[id]; }), dag);
-    return { vandaag: filterPerRubriek(alles.vandaag, s.aan), looptOok: filterPerRubriek(alles.looptOok, s.aan) };
+    return { vandaag: filterOmgeving(filterPerRubriek(alles.vandaag, s.aan)), looptOok: filterOmgeving(filterPerRubriek(alles.looptOok, s.aan)) };
   }
 
   /** De items van één dagblok: eerst wat die dag begint, dan ingeklapt wat al liep (open als er verder niets is). */
@@ -629,6 +694,7 @@ import {
       var p = periode();
       var perDag = verzamelPerDag(p);
       delen.push(schakelaar());
+      if (s.klaar) delen.push(omgevingBlok());
       if (s.klaar) delen.push(filterRij(perDag));
       delen.push(navigatie(p));
       if (!gedekt(p.start, p.eind)) {

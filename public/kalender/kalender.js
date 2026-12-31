@@ -217,7 +217,13 @@ import {
     /* bladeren kiest geen dag: geen detailpaneel tot de gebruiker een dag aanklikt */
     s.anker = nieuw; s.gekozen = null; s.open = null; teken(); zorg();
   }
-  function kies(iso) { s.anker = iso; s.gekozen = iso; s.open = null; teken(); zorg(); }
+  function kies(iso) { s.anker = iso; s.gekozen = iso; s.open = null; teken(); zorg(); meldGekozen(iso); }
+
+  /* Aan de pagina eromheen (alleen als die er is): deze dag is gekozen. Niets anders dan de datum. */
+  function meldGekozen(iso) {
+    if (window.parent === window) return;
+    try { window.parent.postMessage({ type: 'kalender-gekozen', datum: iso }, '*'); } catch (e) { /* werkt ook zonder */ }
+  }
 
   function toetsDag(ev, iso) {
     if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); kies(iso); return; }
@@ -257,7 +263,7 @@ import {
     return h('button', {
       type: 'button', klas: 'kal-mini' + (s.open === sleutel ? ' kal-mini-open' : ''),
       'aria-pressed': s.open === sleutel ? 'true' : 'false',
-      onclick: function (ev) { ev.stopPropagation(); s.gekozen = dag; s.open = s.open === sleutel ? null : sleutel; teken(); },
+      onclick: function (ev) { ev.stopPropagation(); s.gekozen = dag; s.open = s.open === sleutel ? null : sleutel; teken(); meldGekozen(dag); },
     }, [puntjeVoor(e), h('span', { klas: 'kal-mini-titel', tekst: schoon(e.item.titel) })]);
   }
 
@@ -333,11 +339,11 @@ import {
     return h('div', { klas: 'kal-detail', role: 'region', 'aria-label': 'Detail' }, delen);
   }
 
-  function itemRij(e) {
+  function itemRij(e, dag) {
     var sleutel = e.item.id + '|' + e.vk.van;
     return kn('kal-rij', null, {
       'aria-pressed': s.open === sleutel ? 'true' : 'false',
-      onclick: function () { s.open = s.open === sleutel ? null : sleutel; teken(); },
+      onclick: function () { s.open = s.open === sleutel ? null : sleutel; teken(); meldGekozen(dag); },
     }, [puntjeVoor(e), h('span', { klas: 'kal-rijtekst' }, [
       h('span', { klas: 'kal-rijtitel', tekst: schoon(e.item.titel) }),
       h('span', { klas: 'kal-rijmeta', tekst: metaRegel(e) }),
@@ -351,7 +357,7 @@ import {
     gebied.appendChild(h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(s.gekozen) }));
     if (!lijst.length) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + ' op deze dag.' : 'Niets op deze dag.' }));
     else lijst.forEach(function (e) {
-      gebied.appendChild(itemRij(e));
+      gebied.appendChild(itemRij(e, s.gekozen));
       if (s.open === e.item.id + '|' + e.vk.van) {
         var det = detailPaneel();
         if (det) { det.className += ' kal-detail-inline'; gebied.appendChild(det); }
@@ -373,13 +379,13 @@ import {
       var uitAdres = d === gevraagd && d === s.gekozen; /* de dag uit ?dag= staat er ook als er niets op valt */
       if (!lijst.length && !uitAdres) return;
       getoond += lijst.length;
-      var kop = h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(d), 'data-dag': d });
+      var kop = h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(d), 'data-dag': d, onclick: function () { meldGekozen(d); } });
       if (d === vandaag) kop.className += ' kal-dagtitel-nu';
       if (uitAdres) kop.className += ' kal-dagtitel-gekozen';
       gebied.appendChild(kop);
       if (!lijst.length) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + ' op deze dag.' : 'Niets op deze dag.' }));
       lijst.forEach(function (e) {
-        gebied.appendChild(itemRij(e));
+        gebied.appendChild(itemRij(e, d));
         if (s.open === e.item.id + '|' + e.vk.van) {
           var det = detailPaneel();
           if (det) { det.className += ' kal-detail-inline'; gebied.appendChild(det); }
@@ -467,8 +473,8 @@ import {
     if (!root.querySelector('.kal-lijst')) return; /* de maand is nog niet opgehaald: straks opnieuw */
     s.scrollNaar = null;
     if (root.classList.contains('kal-breed')) {
-      var cel = wens === gevraagd && root.querySelector('.kal-cel.kal-gekozen');
-      if (cel) meldDag(cel, cel.getBoundingClientRect().bottom > window.innerHeight);
+      var blok = wens === gevraagd && root.querySelector('.kal-daglijst');
+      if (blok) meldDag(blok, blok.getBoundingClientRect().bottom > window.innerHeight);
       return;
     }
     var koppen = root.querySelectorAll('.kal-lijst [data-dag]');
@@ -492,8 +498,18 @@ import {
   function meldDag(el, scrollen) {
     var y = Math.max(0, Math.round(el.getBoundingClientRect().top + window.pageYOffset));
     if (scrollen) scrolNaar(el);
+    laatsteDagY = y;
     try { window.parent.postMessage({ type: 'kalender-dag', y: y }, '*'); } catch (e) { /* werkt ook zonder */ }
   }
+
+  /* De pagina eromheen luistert soms pas na onze eerste berichten: op haar vraag sturen we hoogte en plek van de dag nog eens. */
+  var laatsteDagY = null;
+  window.addEventListener('message', function (ev) {
+    if (ev.source !== window.parent || window.parent === window || !ev.data || ev.data.type !== 'kalender-vraag') return;
+    if (laatsteDagY !== null) window.parent.postMessage({ type: 'kalender-dag', y: laatsteDagY }, '*');
+    laatsteHoogte = 0;
+    stuurHoogte();
+  });
 
   /* ---------- hoogte naar de bovenliggende pagina ---------- */
 

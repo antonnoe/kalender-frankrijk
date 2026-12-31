@@ -65,7 +65,7 @@ import {
       var ac = typeof AbortController === 'function' ? new AbortController() : null;
       var klaar = false;
       var timer = setTimeout(function () { if (!klaar) { klaar = true; if (ac) ac.abort(); mis(new Error('time-out')); } }, TIMEOUT_MS);
-      fetch(url, { credentials: 'omit', signal: ac ? ac.signal : undefined })
+      fetch(url, { credentials: 'same-origin', signal: ac ? ac.signal : undefined })
         .then(function (r) { if (!r.ok) throw new Error('status ' + r.status); return r.json(); })
         .then(function (j) { if (!klaar) { klaar = true; clearTimeout(timer); ok(j); } })
         .catch(function (e) { if (!klaar) { klaar = true; clearTimeout(timer); mis(e); } });

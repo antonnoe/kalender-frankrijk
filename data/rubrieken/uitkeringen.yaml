@@ -1,230 +1,230 @@
-# Uitkeringen en pensioen. AOW-betaaldagen staan al in de fiscale feed "nederland" en horen hier niet.
+# Uitkeringen en pensioen. AOW-betaaldagen horen in de fiscale feed "nederland"; voor 2027 staan ze onderaan als aanvulling (aanvulling: ja).
 # Eigen jaarkalender van Kalender Frankrijk, november 2026 tot en met december 2027.
 # Eén blok per datum. status te_verifieren komt wel op de pagina (met label), nooit in de nieuwsbrief.
 
 - id: basispensioen-2026-11
-  titel: "Basispensioen Assurance retraite over oktober op de rekening"
+  titel: "Basispensioen Assurance retraite over oktober overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2026-11-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over oktober uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over oktober over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2026-12
-  titel: "Basispensioen Assurance retraite over november op de rekening"
+  titel: "Basispensioen Assurance retraite over november overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2026-12-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over november uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over november over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-01
-  titel: "Basispensioen Assurance retraite over december 2026 op de rekening"
+  titel: "Basispensioen Assurance retraite over december 2026 overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-01-08}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over december 2026 uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over december 2026 over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-02
-  titel: "Basispensioen Assurance retraite over januari op de rekening"
+  titel: "Basispensioen Assurance retraite over januari overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-02-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over januari uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over januari over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-03
-  titel: "Basispensioen Assurance retraite over februari op de rekening"
+  titel: "Basispensioen Assurance retraite over februari overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-03-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over februari uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over februari over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-04
-  titel: "Basispensioen Assurance retraite over maart op de rekening"
+  titel: "Basispensioen Assurance retraite over maart overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-04-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over maart uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over maart over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-05
-  titel: "Basispensioen Assurance retraite over april op de rekening"
+  titel: "Basispensioen Assurance retraite over april overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-05-07}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over april uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over april over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-06
-  titel: "Basispensioen Assurance retraite over mei op de rekening"
+  titel: "Basispensioen Assurance retraite over mei overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-06-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over mei uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over mei over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-07
-  titel: "Basispensioen Assurance retraite over juni op de rekening"
+  titel: "Basispensioen Assurance retraite over juni overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-07-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over juni uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over juni over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-08
-  titel: "Basispensioen Assurance retraite over juli op de rekening"
+  titel: "Basispensioen Assurance retraite over juli overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-08-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over juli uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over juli over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-09
-  titel: "Basispensioen Assurance retraite over augustus op de rekening"
+  titel: "Basispensioen Assurance retraite over augustus overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-09-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over augustus uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over augustus over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-10
-  titel: "Basispensioen Assurance retraite over september op de rekening"
+  titel: "Basispensioen Assurance retraite over september overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-10-08}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over september uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over september over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-11
-  titel: "Basispensioen Assurance retraite over oktober op de rekening"
+  titel: "Basispensioen Assurance retraite over oktober overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-11-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over oktober uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over oktober over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: basispensioen-2027-12
-  titel: "Basispensioen Assurance retraite over november op de rekening"
+  titel: "Basispensioen Assurance retraite over november overgemaakt (buiten Elzas-Moezel)"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [gepensioneerde]
   wanneer: {datum: 2027-12-09}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De Assurance retraite (CNAV) betaalt het basispensioen over november uit; buiten Elzas-Moezel staat het rond deze dag op de rekening."
-  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-11-02}
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over november over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: basispensioen-cnav
   gesprek: nee
-  opmerking: "Elzas-Moezel (Carsat) betaalt eerder, rond de eerste werkdag van de maand; zie de bron."
+  opmerking: "Wie onder de Carsat Alsace-Moselle valt, krijgt het pensioen op de eerste werkdag van de maand zelf: zie de aparte reeks."
 
 - id: agirc-arrco-revalorisatie-2026
   titel: "Aanvullend pensioen Agirc-Arrco verhoogd per 1 november"
@@ -264,12 +264,12 @@
   aftellen: [1]
   gebied: "heel Frankrijk"
   tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
-  bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
-  status: te_verifieren
+  bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-12-31}
+  status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
-  opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
+  opmerking: "Agirc-Arrco meldde op 31-12-2026: 1 januari is een feestdag, het pensioen wordt maandag 4 januari 2027 betaald en staat volgens de bank tussen 5 en 7 januari op de rekening."
 
 - id: agirc-arrco-2027-02
   titel: "Aanvullend pensioen Agirc-Arrco op de rekening"
@@ -279,12 +279,13 @@
   wanneer: {datum: 2027-02-01}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: agirc-arrco-2027-03
@@ -295,12 +296,13 @@
   wanneer: {datum: 2027-03-01}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: agirc-arrco-2027-04
@@ -311,12 +313,13 @@
   wanneer: {datum: 2027-04-01}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: agirc-arrco-2027-05
@@ -327,12 +330,13 @@
   wanneer: {datum: 2027-05-03}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: agirc-arrco-2027-06
@@ -343,12 +347,13 @@
   wanneer: {datum: 2027-06-01}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: agirc-arrco-2027-07
@@ -359,12 +364,13 @@
   wanneer: {datum: 2027-07-01}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: agirc-arrco-2027-08
@@ -375,12 +381,13 @@
   wanneer: {datum: 2027-08-02}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: agirc-arrco-2027-09
@@ -391,12 +398,13 @@
   wanneer: {datum: 2027-09-01}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: agirc-arrco-2027-10
@@ -407,12 +415,13 @@
   wanneer: {datum: 2027-10-01}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: agirc-arrco-2027-11
@@ -423,12 +432,13 @@
   wanneer: {datum: 2027-11-02}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: agirc-arrco-2027-12
@@ -439,12 +449,13 @@
   wanneer: {datum: 2027-12-01}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Agirc-Arrco betaalt het aanvullend pensioen vooraf, aan het begin van de maand waarover het gaat."
+  tekst: "Verwachte datum: Agirc-Arrco betaalt het aanvullend pensioen in de regel op de eerste werkdag van de maand. Een kalender voor 2027 is nog niet gepubliceerd."
   bron: {url: https://www.agirc-arrco.fr/particuliers/ma-retraite/vivre-ma-retraite/pension-de-retraite-calendrier-des-paiements/, gecontroleerd: 2026-11-02}
   status: te_verifieren
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: agirc-arrco
   gesprek: nee
+  datum_zeker: nee
   opmerking: "Agirc-Arrco noemt voor 2026 de regel eerste werkdag van de maand; een kalender 2027 staat er nog niet. Datum is volgens die regel berekend."
 
 - id: france-travail-actualisatie-2026-11
@@ -477,51 +488,590 @@
   groep: france-travail
   gesprek: nee
 
-- id: france-travail-actualisatie-2026-12
-  titel: "Actualisatie France Travail over december"
+- id: france-travail-2026-12-opening
+  titel: "France Travail: actualisatie over december 2026 open"
   rubriek: uitkeringen
-  soort: periode
+  soort: datum
   doelgroepen: [particulier]
-  wanneer: {van: 2026-12-28, tot: 2027-01-15}
-  aftellen: [1]
+  wanneer: {datum: 2026-12-28}
+  aftellen: []
   gebied: "heel Frankrijk"
-  tekst: "De actualisatie over december loopt van 28 december tot 15 januari; de betaling volgt vanaf 4 januari."
-  bron: {url: https://www.service-public.gouv.fr/particuliers/actualites/A15359, gecontroleerd: 2026-11-02}
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over december 2026 doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
-  toon_in: [nieuwsbrief, pagina, infopoche]
+  toon_in: [pagina, infopoche]
   groep: france-travail
   gesprek: nee
 
-- id: france-travail-betaling-2027-01-04
-  titel: "Uitkering France Travail over december"
+- id: france-travail-2026-12-betaling
+  titel: "France Travail: eerste betalingen over december 2026"
   rubriek: uitkeringen
   soort: datum
   doelgroepen: [particulier]
   wanneer: {datum: 2027-01-04}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "Bij een tijdige actualisatie betaalt France Travail de uitkering over december vanaf 4 januari."
-  bron: {url: https://www.service-public.gouv.fr/particuliers/actualites/A15359, gecontroleerd: 2026-11-02}
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over december 2026 naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2026-12-sluiting
+  titel: "France Travail: laatste dag actualisatie over december 2026"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-01-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over december 2026 door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
   status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: france-travail
   gesprek: nee
 
-- id: france-travail-kalender-2027
-  titel: "Actualisatie France Travail, ritme in 2027"
+- id: france-travail-2027-01-opening
+  titel: "France Travail: actualisatie over januari open"
   rubriek: uitkeringen
-  soort: periode
+  soort: datum
   doelgroepen: [particulier]
-  wanneer: {van: 2027-01-28, tot: 2027-02-15}
+  wanneer: {datum: 2027-01-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over januari doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-01-betaling
+  titel: "France Travail: eerste betalingen over januari"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-02-01}
   aftellen: [1]
   gebied: "heel Frankrijk"
-  tekst: "De actualisatie opent in de regel op de 28e van de maand en sluit op de 15e van de volgende maand."
-  bron: {url: https://www.service-public.gouv.fr/particuliers/actualites/A15359, gecontroleerd: 2026-11-02}
-  status: te_verifieren
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over januari naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-01-sluiting
+  titel: "France Travail: laatste dag actualisatie over januari"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-02-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over januari door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
   toon_in: [nieuwsbrief, pagina, infopoche]
   groep: france-travail
   gesprek: nee
-  opmerking: "Kalender 2027 van France Travail verschijnt meestal half december op Service-Public; daarna per maand invullen."
+
+- id: france-travail-2027-02-opening
+  titel: "France Travail: actualisatie over februari open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-02-26}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over februari doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-02-betaling
+  titel: "France Travail: eerste betalingen over februari"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-03-02}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over februari naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-02-sluiting
+  titel: "France Travail: laatste dag actualisatie over februari"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-03-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over februari door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-03-opening
+  titel: "France Travail: actualisatie over maart open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-03-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over maart doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-03-betaling
+  titel: "France Travail: eerste betalingen over maart"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-04-01}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over maart naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-03-sluiting
+  titel: "France Travail: laatste dag actualisatie over maart"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-04-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over maart door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-04-opening
+  titel: "France Travail: actualisatie over april open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-04-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over april doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-04-betaling
+  titel: "France Travail: eerste betalingen over april"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-05-03}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over april naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-04-sluiting
+  titel: "France Travail: laatste dag actualisatie over april"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-05-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over april door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-05-opening
+  titel: "France Travail: actualisatie over mei open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-05-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over mei doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-05-betaling
+  titel: "France Travail: eerste betalingen over mei"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-06-01}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over mei naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-05-sluiting
+  titel: "France Travail: laatste dag actualisatie over mei"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-06-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over mei door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-06-opening
+  titel: "France Travail: actualisatie over juni open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-06-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over juni doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-06-betaling
+  titel: "France Travail: eerste betalingen over juni"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-07-01}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over juni naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-06-sluiting
+  titel: "France Travail: laatste dag actualisatie over juni"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-07-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over juni door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-07-opening
+  titel: "France Travail: actualisatie over juli open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-07-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over juli doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-07-betaling
+  titel: "France Travail: eerste betalingen over juli"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-08-02}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over juli naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-07-sluiting
+  titel: "France Travail: laatste dag actualisatie over juli"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-08-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over juli door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-08-opening
+  titel: "France Travail: actualisatie over augustus open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-08-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over augustus doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-08-betaling
+  titel: "France Travail: eerste betalingen over augustus"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-09-01}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over augustus naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-08-sluiting
+  titel: "France Travail: laatste dag actualisatie over augustus"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-09-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over augustus door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-09-opening
+  titel: "France Travail: actualisatie over september open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-09-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over september doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-09-betaling
+  titel: "France Travail: eerste betalingen over september"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-10-01}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over september naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-09-sluiting
+  titel: "France Travail: laatste dag actualisatie over september"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-10-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over september door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-10-opening
+  titel: "France Travail: actualisatie over oktober open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-10-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over oktober doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-10-betaling
+  titel: "France Travail: eerste betalingen over oktober"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-11-02}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over oktober naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-10-sluiting
+  titel: "France Travail: laatste dag actualisatie over oktober"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-11-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over oktober door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-11-opening
+  titel: "France Travail: actualisatie over november open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-11-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over november doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-11-betaling
+  titel: "France Travail: eerste betalingen over november"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-12-01}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over november naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-11-sluiting
+  titel: "France Travail: laatste dag actualisatie over november"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-12-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over november door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-12-opening
+  titel: "France Travail: actualisatie over december 2027 open"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2027-12-28}
+  aftellen: []
+  gebied: "heel Frankrijk"
+  tekst: "Sta je ingeschreven bij France Travail? Vanaf vandaag kun je je situatie over december 2027 doorgeven (actualisation) op francetravail.fr. Wie vroeg actualiseert, krijgt eerder betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-12-betaling
+  titel: "France Travail: eerste betalingen over december 2027"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2028-01-03}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "France Travail stuurt vandaag de eerste uitkeringen over december 2027 naar de bank, voor wie direct bij de opening actualiseerde. Het geld staat er een paar dagen later; wie later actualiseert, wordt gemiddeld 3 werkdagen daarna betaald."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
+
+- id: france-travail-2027-12-sluiting
+  titel: "France Travail: laatste dag actualisatie over december 2027"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [particulier]
+  wanneer: {datum: 2028-01-15}
+  aftellen: [3, 1]
+  gebied: "heel Frankrijk"
+  tekst: "Laatste dag (tot middernacht) om je situatie over december 2027 door te geven bij France Travail. Zonder actualisatie geen betaling."
+  bron: {url: https://www.francetravail.fr/candidat/vos-droits-et-demarches/vos-demarches-aupres-de-FT/le-calendrier-des-paiements.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: france-travail
+  gesprek: nee
 
 - id: pensioen-revalorisatie-2027-01
   titel: "Basispensioenen opnieuw vastgesteld per 1 januari 2027"
@@ -552,3 +1102,411 @@
   toon_in: [nieuwsbrief, pagina, infopoche]
   gesprek: nee
   opmerking: "Datum 2027 volgt in de CAF-kalender; 18 augustus is een schatting."
+
+# Laatste betaling van de 2027-kalender van de Assurance retraite (december 2027, betaald in januari 2028).
+- id: basispensioen-2028-01
+  titel: "Basispensioen Assurance retraite over december 2027 overgemaakt (buiten Elzas-Moezel)"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2028-01-07}
+  aftellen: [1]
+  gebied: "heel Frankrijk"
+  tekst: "Geldt als de Assurance retraite (CNAV of een Carsat buiten Elzas-Moezel) je basispensioen betaalt. Vandaag maakt zij het pensioen over december 2027 over naar je bank; wanneer het op je rekening staat, hangt van je bank af."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-cnav
+  gesprek: nee
+
+# Carsat Alsace-Moselle (Moselle, Bas-Rhin, Haut-Rhin) betaalt op de eerste werkdag van de maand waarover het gaat.
+- id: basispensioen-carsat-am-2027-01
+  titel: "Basispensioen Carsat Alsace-Moselle over januari overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-01-04}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over januari naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-02
+  titel: "Basispensioen Carsat Alsace-Moselle over februari overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-02-01}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over februari naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-03
+  titel: "Basispensioen Carsat Alsace-Moselle over maart overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-03-01}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over maart naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-04
+  titel: "Basispensioen Carsat Alsace-Moselle over april overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-04-01}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over april naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-05
+  titel: "Basispensioen Carsat Alsace-Moselle over mei overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-05-03}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over mei naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-06
+  titel: "Basispensioen Carsat Alsace-Moselle over juni overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-06-01}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over juni naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-07
+  titel: "Basispensioen Carsat Alsace-Moselle over juli overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-07-01}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over juli naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-08
+  titel: "Basispensioen Carsat Alsace-Moselle over augustus overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-08-02}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over augustus naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-09
+  titel: "Basispensioen Carsat Alsace-Moselle over september overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-09-01}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over september naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-10
+  titel: "Basispensioen Carsat Alsace-Moselle over oktober overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-10-01}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over oktober naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-11
+  titel: "Basispensioen Carsat Alsace-Moselle over november overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-11-02}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over november naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+- id: basispensioen-carsat-am-2027-12
+  titel: "Basispensioen Carsat Alsace-Moselle over december overgemaakt"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-12-01}
+  aftellen: [1]
+  gebied: "Elzas-Moezel"
+  tekst: "Alleen als de Carsat Alsace-Moselle je basispensioen betaalt: vandaag gaat het pensioen over december naar je bank. Elders in Frankrijk betaalt de Assurance retraite later, rond de 9e van de volgende maand."
+  bron: {url: https://www.lassuranceretraite.fr/portail-info/home/retraite/paiements-retraite/calendrier-paiement-retraite.html, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: basispensioen-carsat-am
+  gesprek: nee
+
+# AOW-betaaldagen 2027 (SVB). Aanvulling: de fiscale feed "nederland" van Infofrankrijk hoort ze te leveren, maar miste
+# ze op 31-12-2026. Met aanvulling: ja wijkt dit item voor dezelfde titel op dezelfde dag uit de feed (zie lib/ontdubbel.js).
+# Staat de feed weer compleet, dan verdwijnen deze dubbel getoonde items vanzelf; scripts/jaarcontrole.js meldt verschillen.
+- id: aow-2027-01
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-01-21}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over januari over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-02
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-02-23}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over februari over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-03
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-03-23}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over maart over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-04
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-04-22}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over april over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-05
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-05-24}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over mei over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-06
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-06-23}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over juni over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-07
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-07-22}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over juli over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-08
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-08-23}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over augustus over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-09
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-09-23}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over september over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-10
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-10-21}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over oktober over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-11
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-11-23}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over november over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-2027-12
+  titel: "AOW wordt uitbetaald"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-12-22}
+  aftellen: [1]
+  gebied: Nederland
+  tekst: "De SVB maakt vandaag de AOW over december over. Op een buitenlandse rekening in Frankrijk kan het een of twee dagen later binnenkomen; dat hangt af van je bank."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja
+
+- id: aow-vakantiegeld-2027-05
+  titel: "Vakantiegeld AOW"
+  rubriek: uitkeringen
+  soort: datum
+  doelgroepen: [gepensioneerde]
+  wanneer: {datum: 2027-05-24}
+  aftellen: [7, 1]
+  gebied: Nederland
+  tekst: "De SVB betaalt het opgebouwde vakantiegeld samen met de AOW van mei uit."
+  bron: {url: https://www.svb.nl/nl/aow/betaling-aow, gecontroleerd: 2026-12-31}
+  status: vastgesteld
+  toon_in: [nieuwsbrief, pagina, infopoche]
+  groep: aow-2027
+  gesprek: nee
+  aanvulling: ja

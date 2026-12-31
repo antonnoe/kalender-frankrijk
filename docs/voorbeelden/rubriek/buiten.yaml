@@ -1,0 +1,16 @@
+# VOORBEELD, ALLEEN VOOR DE OPMAAK. NOOIT IN data/rubrieken ZETTEN: dit is geen echte activiteit.
+# Een bezoekbare activiteit is een gewoon kalenderitem (zelfde formaat als data/rubrieken/*.yaml). Alleen zo'n item
+# krijgt de knop Zet in mijn agenda. Status te_verifieren en datum_zeker: nee houden het voorlopig (TENTATIVE).
+- id: test-voorbeeld-activiteit
+  titel: "TEST Tentoonstelling bij het luchtvaartmuseum (waarschijnlijke datum)"
+  rubriek: buiten
+  doelgroepen: [iedereen]
+  wanneer: {van: 2027-05-21, tot: 2027-05-23}
+  tijd: "10:00-18:00"
+  gebied: [93]
+  tekst: "TEST Voorbeeld van een activiteit met plaats, tijd en een officiële pagina van de organisator."
+  link: https://voorbeeld.invalid/activiteit
+  bron: {url: https://voorbeeld.invalid/activiteit, gecontroleerd: 2026-12-31}
+  status: te_verifieren
+  datum_zeker: nee
+  toon_in: [pagina]

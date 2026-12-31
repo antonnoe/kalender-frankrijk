@@ -1,0 +1,27 @@
+# VOORBEELDBESTAND, ALLEEN VOOR DE OPMAAK. NOOIT IN data/verhalen ZETTEN.
+# De teksten zijn TESTGEGEVENS: de inhoud is niet tegen een bron gecontroleerd. Daarom staat elk verhaal op
+# status concept en begint elke kop met "TEST". Een concept komt nooit op de openbare kalender.
+# Controleren: node scripts/controleer-verhalen.js docs/voorbeelden/2027-12.yaml
+#
+# Vijf soorten: historische gebeurtenis, geboortedag, streektraditie, bezoekbare activiteit, nationale herdenking.
+# Een bezoekbare activiteit met een agenda-afspraak bestaat altijd uit TWEE delen: het verhaal hieronder (geen afspraak)
+# en een gewoon item in data/rubrieken (wel een afspraak, met Zet in mijn agenda). Zie docs/voorbeelden/rubriek/buiten.yaml.
+
+- id: verhaal-2027-12-08-lumignons-lyon
+  datum: 2027-12-08
+  categorie: streektraditie
+  kop: "TEST Lichtjes in de vensters van Lyon"
+  opening: "TEST Een streektraditie hoort bij een plaats: geef gebied en plaats op, dan kan Mijn omgeving het vinden."
+  tekst: |
+    TEST Dit voorbeeld heeft een plaats met een INSEE-gemeentecode en coördinaten van het gemeentecentrum. Daarmee kan
+    de kalender de afstand tot de bezoeker schatten. Het gebied is hier het departement (69, Rhône), zodat het verhaal
+    in de streek extra opvalt; landelijk blijft het gewoon zichtbaar.
+
+    Noem in een echt verhaal sinds wanneer de traditie bestaat, wat je ziet en waar je het officiële programma vindt.
+  primair: ja
+  gebied: [69]
+  plaats: {naam: "Lyon", insee: "69123", lat: 45.7578, lon: 4.832}
+  vervolg: {tekst: "TEST Officieel programma", url: "https://voorbeeld.invalid/lyon-programma"}
+  bronnen:
+    - {houder: "TEST bronhouder", url: "https://voorbeeld.invalid/lyon", geraadpleegd: 2026-12-31}
+  status: concept

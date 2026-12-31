@@ -1,0 +1,27 @@
+# VOORBEELDBESTAND, ALLEEN VOOR DE OPMAAK. NOOIT IN data/verhalen ZETTEN.
+# De teksten zijn TESTGEGEVENS: de inhoud is niet tegen een bron gecontroleerd. Daarom staat elk verhaal op
+# status concept en begint elke kop met "TEST". Een concept komt nooit op de openbare kalender.
+# Controleren: node scripts/controleer-verhalen.js docs/voorbeelden/2027-11.yaml
+#
+# Vijf soorten: historische gebeurtenis, geboortedag, streektraditie, bezoekbare activiteit, nationale herdenking.
+# Een bezoekbare activiteit met een agenda-afspraak bestaat altijd uit TWEE delen: het verhaal hieronder (geen afspraak)
+# en een gewoon item in data/rubrieken (wel een afspraak, met Zet in mijn agenda). Zie docs/voorbeelden/rubriek/buiten.yaml.
+
+- id: verhaal-2027-11-11-wapenstilstand
+  datum: 2027-11-11
+  categorie: herdenking
+  kop: "TEST De klokken van 11 november"
+  opening: "TEST Een herdenking schrijf je ingetogen: onderscheid de historische datum en de officiële herdenkingsdag."
+  tekst: |
+    TEST Dit voorbeeld hoort bij een nationale herdenking. Vertel wat er herdacht wordt, hoe de dag in Frankrijk wordt
+    gehouden (bijvoorbeeld bij het monument aux morts in elk dorp) en wat dat voor een Nederlander in Frankrijk betekent.
+
+    Geen opgewekte toon en geen uitroeptekens bij menselijke tragedies. De feestdag zelf staat al als kalenderitem;
+    koppel hem met items als je wilt dat ze samen verschijnen.
+  primair: ja
+  banner: wapenstilstand
+  gebied: heel Frankrijk
+  jaartal: 1918
+  bronnen:
+    - {houder: "TEST bronhouder", url: "https://voorbeeld.invalid/11-novembre", geraadpleegd: 2026-12-31}
+  status: concept

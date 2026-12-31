@@ -1,0 +1,27 @@
+# VOORBEELDBESTAND, ALLEEN VOOR DE OPMAAK. NOOIT IN data/verhalen ZETTEN.
+# De teksten zijn TESTGEGEVENS: de inhoud is niet tegen een bron gecontroleerd. Daarom staat elk verhaal op
+# status concept en begint elke kop met "TEST". Een concept komt nooit op de openbare kalender.
+# Controleren: node scripts/controleer-verhalen.js docs/voorbeelden/2027-07.yaml
+#
+# Vijf soorten: historische gebeurtenis, geboortedag, streektraditie, bezoekbare activiteit, nationale herdenking.
+# Een bezoekbare activiteit met een agenda-afspraak bestaat altijd uit TWEE delen: het verhaal hieronder (geen afspraak)
+# en een gewoon item in data/rubrieken (wel een afspraak, met Zet in mijn agenda). Zie docs/voorbeelden/rubriek/buiten.yaml.
+
+- id: verhaal-2027-07-14-bestorming-bastille
+  datum: 2027-07-14
+  categorie: revolutie
+  kop: "TEST Waarom 14 juli twee betekenissen heeft"
+  opening: "TEST De Fransen vieren op 14 juli niet alleen de bestorming van de Bastille, maar ook het verbroederingsfeest van een jaar later."
+  tekst: |
+    TEST Dit is een testtekst om de opmaak te zien. Een echt verhaal vertelt hier in 80 tot 150 woorden wat er gebeurde,
+    waarom het ertoe doet en waar je het vandaag nog terugziet, bijvoorbeeld in een straatnaam of een gebouw.
+
+    Een witregel maakt een nieuwe alinea. Gebruik gewone tekst, geen opmaak, geen links in de tekst zelf: een link
+    hoort bij vervolg of bij de bronnen. Schrijf in de je-vorm en leg een Franse term kort uit.
+  primair: ja
+  banner: quatorze-juillet
+  gebied: heel Frankrijk
+  jaartal: 1789
+  bronnen:
+    - {houder: "TEST bronhouder", url: "https://voorbeeld.invalid/bastille", geraadpleegd: 2026-12-31}
+  status: concept

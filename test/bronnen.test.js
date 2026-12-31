@@ -157,3 +157,13 @@ test('Café Jeudi: een eenmalige vrijdagochtend verandert het weekritme niet en 
   assert.equal(cafeJeudiBijzonder({ ...banner, wekelijks: { weekdag: 4, begin: '18:00', eind: '19:30' }, datum: '2027-01-07' }, 'x'), null);
   assert.equal(cafeJeudiVandaag(banner, '2027-01-01').titel, 'Café Jeudi du Matin');
 });
+
+test('Café Jeudi: de donderdag vervalt als het café die week op een andere dag is (31-12-2026)', async () => {
+  const { voorkomens } = await import('../lib/model.js');
+  const { cafeJeudiVervallen } = await import('../lib/bronnen.js');
+  const banner = { aan: true, datum: '2027-02-12', wekelijks: { weekdag: 5, begin: '10:00', eind: '11:00' }, overslaan: ['2027-03-04'] };
+  assert.deepEqual(cafeJeudiVervallen(banner), ['2026-12-31', '2027-02-11', '2027-03-04']);
+  // ook als de banner alweer op donderdag staat, blijft 31 december weg
+  const gewoon = cafeJeudiItem({ aan: true, datum: '2027-01-07', wekelijks: { weekdag: 4, begin: '18:00', eind: '19:30' }, overslaan: [] }, 'x');
+  assert.deepEqual(voorkomens(gewoon.wanneer, '2026-12-24', '2027-01-07').map((o) => o.start), ['2026-12-24', '2027-01-07']);
+});

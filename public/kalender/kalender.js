@@ -95,6 +95,8 @@ import {
     banners: {}, /* per datum: de dagbanner van Nederlanders.fr, of null. Leeg zolang die pagina niets stuurt. */
     wacht: gevraagd, /* de gekozen dag die nog in beeld gebracht moet worden */
     verhalen: {}, /* per maand (JJJJ-MM): {dagen} uit /api/verhalen, 'bezig' of 'mis' */
+    proefMaand: {}, /* per maand: besloten proefverhalen van een testversie van nlfr-v2 (gaan voor de API) */
+    gesprekken: {}, /* per onderwerp (items van een verhaal): lijst gesprekken van het forum, of 'bezig' */
     /* Mijn omgeving: alleen in het geheugen van deze pagina, geen cookie of opslag */
     omg: { invoer: '', status: null, keuzes: [], keuze: null, straal: 50 },
     centra: null,
@@ -141,10 +143,12 @@ import {
     var m = dag.slice(0, 7);
     if (s.verhalen[m]) return;
     s.verhalen[m] = 'bezig';
+    if (window.parent !== window) { try { window.parent.postMessage({ type: 'kalender-verhalen-vraag', maand: m }, '*'); } catch (e) { /* werkt ook zonder */ } }
     haalJson(API + '/api/verhalen?maand=' + m).then(function (j) {
+      if (s.proefMaand[m]) return;
       s.verhalen[m] = j && j.dagen && typeof j.dagen === 'object' ? j.dagen : {};
       teken();
-    }, function () { s.verhalen[m] = 'mis'; });
+    }, function () { if (!s.proefMaand[m]) s.verhalen[m] = 'mis'; });
   }
 
   function verhaalVan(dag) {
@@ -159,9 +163,12 @@ import {
     function een(v, hoofd) {
       if (!v || !v.kop) return null;
       var binnen = [];
-      String(v.tekst || '').split(/\n\s*\n/).forEach(function (al) { if (al.trim()) binnen.push(h('p', { klas: 'kal-verhaal-alinea', tekst: al.replace(/\s+/g, ' ').trim() })); });
-      var vervolg = v.vervolg && veiligeUrl(v.vervolg.url);
-      if (vervolg) binnen.push(h('p', {}, [externeLink(vervolg, schoon(v.vervolg.tekst) + ' ↗', 'kal-link')]));
+      var metGesprek = hoofd && dag === s.gekozen && heeftGesprek(v);
+      var alineas = alineasVan(v.tekst);
+      if (metGesprek) alineas = alineas.slice(0, -1); /* de slotvraag staat in het gespreksblok onder de dag, niet nog eens hier */
+      alineas.forEach(function (al) { binnen.push(h('p', { klas: 'kal-verhaal-alinea', tekst: al })); });
+      var vervolg = !metGesprek && v.vervolg && veiligeUrl(v.vervolg.url);
+      if (vervolg) binnen.push(h('p', {}, [h('a', { klas: 'kal-link', href: nieuwUrl(v, dag), target: '_top', tekst: schoon(v.vervolg.tekst) })]));
       var bronnen = (v.bronnen || []).filter(function (b) { return veiligeUrl(b.url); });
       if (bronnen.length) binnen.push(h('p', { klas: 'kal-detail-bron' }, ['Bron: '].concat(bronnen.map(function (b, i) {
         return h('span', {}, [i ? ', ' : '', externeLink(b.url, schoon(b.houder) + ' ↗', 'kal-link')]);
@@ -342,6 +349,83 @@ import {
     } catch (e) { /* werkt ook zonder */ }
   }
   function kies(iso) { s.wacht = iso; zetKeuze(iso); teken(); zorg(); meldGekozen(iso); }
+
+  /*
+   * Proefmaand "van kalender naar forum" (akkoord eigenaar 1-1-2027, issue 19). Onder de gekozen dag: de slotvraag van het dagverhaal
+   * en één actie van 48 px naar het forum, in hetzelfde venster (buiten dit kader). Leden beginnen zelf een gesprek; zodra er een
+   * goedgekeurd bericht over hetzelfde onderwerp (kalenderitem) is, wordt "Praat mee" de hoofdactie. Nooit een archiefselectie:
+   * de pagina eromheen geeft alleen berichten die een lid zelf aan dit item koppelde.
+   */
+  var ouderHerkomst = null;
+  function alineasVan(t) { return String(t || '').split(/\n\s*\n/).map(function (a) { return a.replace(/\s+/g, ' ').trim(); }).filter(Boolean); }
+  function heeftGesprek(v) { return !!(v && v.vervolg && veiligeUrl(v.vervolg.url) && alineasVan(v.tekst).length > 1); }
+  function forumUrl(u) {
+    var url = new URL(u);
+    /* in een testversie van nlfr-v2 blijft de bezoeker in die testversie */
+    if (url.origin === 'https://www.nederlanders.fr' && ouderHerkomst && PROEF_HERKOMST.test(ouderHerkomst)) url = new URL(url.pathname + url.search, ouderHerkomst);
+    return url;
+  }
+  function nieuwUrl(v, dag) {
+    try {
+      var url = forumUrl(v.vervolg.url);
+      if (url.pathname === '/nieuw') {
+        url.searchParams.set('dag', dag);
+        var item = (v.items || []).filter(function (i) { return typeof i === 'string' && /^[a-z0-9][a-z0-9-]{2,99}$/.test(i); })[0];
+        if (item) url.searchParams.set('item', item);
+      }
+      return url.href;
+    } catch (e) { return v.vervolg.url; }
+  }
+  function onderwerpSleutel(v) { return (v.items || []).slice(0, 5).join('|'); }
+  function vraagGesprekken(v) {
+    var k = onderwerpSleutel(v);
+    if (!k || window.parent === window || s.gesprekken[k]) return;
+    s.gesprekken[k] = 'bezig';
+    try { window.parent.postMessage({ type: 'kalender-gesprekken-vraag', sleutel: k, items: (v.items || []).slice(0, 5) }, '*'); } catch (e) { /* werkt ook zonder */ }
+  }
+  function gesprekBlok(dag) {
+    var d = verhaalVan(dag);
+    var v = d && d.primair;
+    if (!heeftGesprek(v)) return null;
+    vraagGesprekken(v);
+    var alineas = alineasVan(v.tekst);
+    var lijst = s.gesprekken[onderwerpSleutel(v)];
+    lijst = Array.isArray(lijst) ? lijst : [];
+    var kids = [
+      h('p', { klas: 'kal-gesprek-label', tekst: 'Praat mee op het forum' }),
+      h('p', { klas: 'kal-gesprek-vraag', tekst: alineas[alineas.length - 1] }),
+    ];
+    if (lijst.length) {
+      var g = lijst[0];
+      kids.push(h('a', { klas: 'kal-gesprek-knop', href: g.url, target: '_top', tekst: 'Praat mee: ' + g.titel }));
+      kids.push(h('p', { klas: 'kal-gesprek-meta', tekst: g.reacties === 1 ? '1 reactie' : g.reacties + ' reacties' }));
+      lijst.slice(1).forEach(function (x) { kids.push(h('p', {}, [h('a', { klas: 'kal-link', href: x.url, target: '_top', tekst: x.titel })])); });
+      kids.push(h('p', {}, [h('a', { klas: 'kal-link', href: nieuwUrl(v, dag), target: '_top', tekst: 'Of begin een nieuw gesprek' })]));
+    } else {
+      kids.push(h('a', { klas: 'kal-gesprek-knop', href: nieuwUrl(v, dag), target: '_top', tekst: schoon(v.vervolg.tekst) }));
+    }
+    return h('section', { klas: 'kal-gesprek', 'aria-label': 'Praat mee op het forum' }, kids);
+  }
+  window.addEventListener('message', function (ev) {
+    var d = ev.data;
+    if (window.parent === window || ev.source !== window.parent || !bannerHerkomst(ev.origin) || !d) return;
+    ouderHerkomst = ev.origin;
+    if (d.type === 'nlfr-gesprekken' && typeof d.sleutel === 'string') {
+      var lijst = d.mis || !Array.isArray(d.gesprekken) ? [] : d.gesprekken.filter(function (g) {
+        return g && typeof g.titel === 'string' && typeof g.url === 'string' && /^\/bericht\/[A-Za-z0-9-]{1,120}$/.test(g.url);
+      }).slice(0, 3).map(function (g) {
+        return { titel: schoon(g.titel).slice(0, 140), url: ev.origin + g.url, reacties: typeof g.reacties === 'number' && g.reacties >= 0 ? Math.floor(g.reacties) : 0 };
+      });
+      s.gesprekken[d.sleutel] = lijst;
+      if (s.klaar) teken();
+    }
+    /* besloten proefverhalen: alleen van een testversie van nlfr-v2 (achter de inlog van Vercel), nooit van de echte site */
+    if (d.type === 'nlfr-verhalen' && PROEF_HERKOMST.test(ev.origin) && typeof d.maand === 'string' && /^\d{4}-\d{2}$/.test(d.maand) && d.dagen && typeof d.dagen === 'object') {
+      s.proefMaand[d.maand] = true;
+      s.verhalen[d.maand] = d.dagen;
+      if (s.klaar) teken();
+    }
+  });
 
   /*
    * Dagbanner van Nederlanders.fr. Alleen de pagina eromheen, op een van deze adressen, mag hem sturen; het plaatje moet daar
@@ -592,6 +676,8 @@ import {
     var verhaal = verhaalBlok(s.gekozen);
     if (verhaal) gebied.appendChild(verhaal);
     vulDagblok(gebied, s.gekozen, inhoudVan(s.gekozen), 'dag');
+    var gesprek = gesprekBlok(s.gekozen);
+    if (gesprek) gebied.appendChild(gesprek);
     return gebied;
   }
 
@@ -609,6 +695,8 @@ import {
       var vb = verhaalBlok(d);
       if (vb) gebied.appendChild(vb);
       vulDagblok(gebied, d, inhoud, 'lijst');
+      var gb = d === s.gekozen ? gesprekBlok(d) : null;
+      if (gb) gebied.appendChild(gb);
     }
     if (!gebied.firstChild) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + (p.soort === 'maand' ? ' in deze maand.' : ' op deze dagen.') : (p.soort === 'maand' ? 'Niets in deze maand.' : 'Niets op deze dagen.') }));
     return gebied;

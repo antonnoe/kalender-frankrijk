@@ -9,7 +9,7 @@ import {
   lees, plus, weekStart, weekEind, maandStart, maandEind, verschuifMaand, vandaagParijs,
   maandDagen, weekDagen, filterPerRubriek, dagenMetItems, rubriekenMetItems,
   schakelRubriek, bepaalWeergave, paneelNaIndex, leesMeerTekst, leesDagParam, dagInhoud, vergelijk,
-  STRALEN, regioOordeel, gemeenteKeuze, omgevingVraag,
+  STRALEN, regioOordeel, gemeenteKeuze, omgevingVraag, gebiedWeergave,
 } from './kalender-weergave.js';
 
 (function () {
@@ -36,7 +36,7 @@ import {
   function schoon(t) { return String(t == null ? '' : t); }
   function veiligeUrl(u) { return typeof u === 'string' && /^https:\/\/[^\s]+$/i.test(u) ? u : null; }
   function isHeelFrankrijk(g) { var t = Array.isArray(g) ? g.join(', ') : g; return (t || 'heel Frankrijk').toLowerCase() === 'heel frankrijk'; }
-  function gebiedTekst(g) { var t = Array.isArray(g) ? g.join(', ') : g; return t || 'heel Frankrijk'; }
+  function gebiedTekst(g) { return gebiedWeergave(g); }
 
   function h(tag, p, kids) {
     var e = document.createElement(tag);

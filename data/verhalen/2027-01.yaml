@@ -1,0 +1,944 @@
+# Januari 2027 | redactionele versie 2 | openbaar gemaakt op 1-1-2027 op besluit van de eigenaar (issue 19).
+# De lezer start zelf een bericht. Alleen de drie bijdragen over Volnay geven de streek mee.
+- id: verhaal-2027-01-01-republikeinse-kalender
+  datum: "2027-01-01"
+  categorie: revolutie
+  primair: ja
+  banner: nieuwjaar
+  items: ["feestdag-2027-01-01-1er-janvier"]
+  kop: "Het jaar dat in september begon"
+  opening: "Bonne année! Vandaag mag er een nieuwe kalender aan de muur."
+  tekst: |
+    Stel je even voor dat je ook de lengte van de week mocht veranderen. Hoeveel dagen zou je kiezen?
+
+    De Franse revolutionairen kozen voor tien dagen. Drie van die décades vormden een maand, twaalf maanden maakten samen 360 dagen. De vijf dagen die overbleven kregen een feestelijk tintje. In een schrikkeljaar kwam er nog eentje bij.
+
+    Het eerste jaar van de Republiek lieten ze op 22 september 1792 beginnen. Bekijk eens de oude kalender in de Franse museumcollectie. In plaats van heiligennamen vind je planten, dieren en gereedschap.
+
+    Hoe wensen buren elkaar bij jou gelukkig nieuwjaar? Deel een plaatselijke uitdrukking met de vertaling.
+  bronnen:
+    - houder: "Ministère de la Culture · POP"
+      titel: "De republikeinse kalender"
+      url: "https://pop.culture.gouv.fr/notice/joconde/04000013467"
+      geraadpleegd: "2027-01-01"
+      gewijzigd: "2024-05-28"
+  vervolg:
+    tekst: "Deel een nieuwjaarswens op het forum"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Controleer de bijzondere nieuwjaarsbijeenkomst afzonderlijk bij de beheerder."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-02-bison-fute
+  datum: "2027-01-02"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: weg
+  items: ["bison-fute-kerst-2026"]
+  kop: "Op de A6 maakt de rijrichting het verschil"
+  opening: "Zaterdagmiddag, terug uit de Alpen. Hoe laat ben je bij Beaune?"
+  tekst: |
+    Je rijdt via Parijs naar Nederland en kijkt naar de drukte bij Lyon. Voor de rest van de reis zijn ook de uren ten noorden van Lyon belangrijk.
+
+    Bison Futé raadt voor deze zaterdag aan om op de terugweg het stuk van Lyon naar Beaune tussen vier en zeven uur ’s middags te vermijden. Verder naar het noorden, tussen Beaune en Auxerre, loopt het verwachte drukke tijdvak al van één tot acht uur.
+
+    Pak de derde pagina van het verkeersbericht erbij. Onder ‘retours’ staan de trajecten per rijrichting. Vergelijk je verwachte doorkomsttijd met die tabel en kijk vlak voor vertrek naar het actuele verkeer.
+
+    Waar stop jij graag tussen Lyon en Parijs? Noem de afrit, de rijrichting en wat de omweg waard maakt.
+  bronnen:
+    - houder: "Bison Futé"
+      titel: "Verkeersverwachting 31 december t/m 3 januari, blz. 3"
+      url: "https://www.bison-fute.gouv.fr/IMG/pdf/Previsions_du_31_decembre_2026_au_3_janvier_2027.pdf#page=1"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Tip een fijne stop langs de A6"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-03-kerstvakantie
+  datum: "2027-01-03"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: school
+  items: ["nl-kerstvakantie-2026", "school-vacances-de-noel-2026-12-19-abc"]
+  kop: "Dezelfde vakantie, twee verschillende einddatums"
+  opening: "Op de Nederlandse schoolkalender staat zondag 3 januari."
+  tekst: |
+    Op de Franse zie je maandag 4 januari. Heeft je kleinkind in Frankrijk nu een dag langer vrij?
+
+    De verwarring zit in één woordje. De Rijksoverheid vermeldt de vakantie tot en met de laatste vrije dag. In het Franse overzicht staat bij de tweede datum ‘reprise’, de dag waarop de lessen weer beginnen.
+
+    Voor de drie Nederlandse schoolregio’s en de Franse zones A, B en C is vandaag dus de laatste vrije dag. Handig om ook later in het jaar te weten, voordat je voor de terugreis een kaartje voor de maandag koopt.
+
+    Hoe plannen jullie familiebezoek met twee schoolkalenders? Deel één afspraak die bij jullie goed werkt.
+  bronnen:
+    - houder: "Rijksoverheid"
+      titel: "Kerstvakantie 2026–2027"
+      url: "https://www.rijksoverheid.nl/themas/onderwijs/schoolvakanties/kerstvakantie/kerstvakantie-2026"
+      geraadpleegd: "2027-01-01"
+    - houder: "Éducation nationale"
+      titel: "Schoolkalender 2026–2027"
+      url: "https://www.education.gouv.fr/calendrier-scolaire-toutes-les-dates-des-cours-et-des-vacances-100148?annee=58&zone=0"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel je planningstip op het forum"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-04-schoolzones
+  datum: "2027-01-04"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: school
+  items: ["school-vacances-de-noel-2026-12-19-abc"]
+  kop: "Als de ene kleindochter alweer naar school gaat"
+  opening: "De Franse schoolzones A, B en C beginnen vandaag tegelijk."
+  tekst: |
+    Vandaag is de kerstvakantie voor alle drie de zones voorbij. Probeer je voor februari een logeerweek met twee gezinnen af te spreken, dan wordt het puzzelen.
+
+    Op maandag 22 februari zit zone C alweer in de klas. Voor zone B is dat juist de eerste maandag van de wintervakantie. De kinderen uit zone A zitten er dan precies tussenin. Zij hervatten de lessen op 1 maart, die uit zone B op 8 maart.
+
+    Vraag dus eerst aan beide gezinnen in welke zone de school valt. Kijk daarna pas naar de treinkaartjes.
+
+    Plan je familiebezoek in de wintervakantie? Vraag op het forum hoe andere gezinnen omgaan met verschillende schoolzones. Laat namen van kinderen en scholen achterwege.
+  bronnen:
+    - houder: "Éducation nationale"
+      titel: "Schoolkalender 2026–2027"
+      url: "https://www.education.gouv.fr/calendrier-scolaire-toutes-les-dates-des-cours-et-des-vacances-100148?annee=58&zone=0"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Stel een vraag over schoolvakanties"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-05-tirer-les-rois
+  datum: "2027-01-05"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: galette
+  items: ["driekoningen"]
+  kop: "Wie mag morgen de kroon op?"
+  opening: "Hoe bestel je voor morgen iets waar iedereen evenveel kans maakt om koning te worden?"
+  tekst: |
+    Vraag bij de bakker om een galette des rois en vertel met hoeveel mensen je bent. ‘Une galette pour six personnes, s’il vous plaît.’
+
+    De Fransen hebben een mooie uitdrukking voor wat er vervolgens aan tafel gebeurt. Ze gaan ‘tirer les rois’, letterlijk de koningen loten. De galette wordt in gelijke punten gesneden. Wie de fève in zijn stukje vindt, mag de kroon op.
+
+    Morgen, op Driekoningen, nemen we een kijkje bij een heel bijzondere galette in Parijs. Daar heeft de bakker de uitslag al geregeld.
+
+    Bij welke bakker in jouw omgeving haal je een galette die je een ander zou aanraden? Vermeld ook de plaats.
+  bronnen:
+    - houder: "Ministère de l’Agriculture"
+      titel: "Geschiedenis en streekvarianten van de galette"
+      url: "https://agriculture.gouv.fr/apres-les-fetes-place-la-galette"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Tip een bakker in jouw buurt"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-06-galette-republicaine
+  datum: "2027-01-06"
+  categorie: streektraditie
+  primair: ja
+  banner: driekoningen
+  items: ["driekoningen"]
+  plaats:
+    naam: Parijs
+  kop: "Waarom de president geen koning kan worden"
+  opening: "Stel je voor dat de Franse president op Driekoningen een kroon opkrijgt."
+  tekst: |
+    Het protocol van het Élysée voorkomt die ongemakkelijke foto met een eenvoudige ingreep in het recept.
+
+    Bij bepaalde officiële plechtigheden op het presidentieel paleis laat de bakker de fève weg. Zonder die kleine verrassing kan niemand zich tot koning of koningin van de dag laten uitroepen. Het gebak heet er dan ook galette républicaine.
+
+    En toch kondigde het Maison Élysée voor zijn eigen galette van 2027 zes verschillende verzamelfiguurtjes aan. Daar zitten onder meer Marianne en de Franse haan bij. Zelfs binnen de Republiek verschilt het dus per taart.
+
+    Heb je een bijzondere fève bewaard? Laat op het forum zien wat er in jouw stukje verstopt zat.
+  bronnen:
+    - houder: "Maison Élysée"
+      titel: "De galette républicaine van 2027"
+      url: "https://www.elysee.fr/maison-elysee/2026/12/13/pas-de-galette-des-rois-pour-lepiphanie-2027-mais-une-exceptionnellle-galette-republicaine-de-chef-realisee-dans-les-cuisines-du-palais-de-lelysee"
+      geraadpleegd: "2027-01-01"
+    - houder: "Ministère de l’Agriculture"
+      titel: "Geschiedenis en streekvarianten van de galette"
+      url: "https://agriculture.gouv.fr/apres-les-fetes-place-la-galette"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Vertel over je mooiste vondst"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-07-cabaret
+  datum: "2027-01-07"
+  categorie: nederlandse-sporen
+  primair: ja
+  banner: cafejeudi
+  items: ["cafe-jeudi"]
+  kop: "Een Frans woord dat via Nederland thuiskwam"
+  opening: "Welk Nederlands woord heb je in Frankrijk leren kennen?"
+  tekst: |
+    Denk voor Café Jeudi eens aan het woord ‘cabaret’.
+
+    Het verhaal begint bij een kamertje. In het oude Picardisch heette dat een camberete. Het woord stak de taalgrens over en veranderde onderweg van vorm en betekenis. In het Middelnederlands kon je voor een eenvoudige maaltijd of een overnachting terecht in een cabaret.
+
+    In die betekenis reisde het woord weer terug naar Frankrijk, zo beschrijft de Académie française. En ‘bar’ dan? Dat kwam langs een andere weg het Frans binnen, via het Engelse bar-room. Twee buren in dezelfde straat, met elk hun eigen reisverhaal.
+
+    Welk Frans woord klonk jou verrassend Nederlands in de oren? In welke situatie hoorde je het?
+  bronnen:
+    - houder: "Académie française"
+      titel: "De herkomst van cabaret"
+      url: "https://www.academie-francaise.fr/violette-g-france"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel je Franse taalvondst"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Gespreksthema. Neem tijd en doorgang van Café Jeudi alleen uit de actuele verenigings- of forumagenda over."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-08-vijf-weken-soldes
+  datum: "2027-01-08"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: soldes
+  items: ["soldes-hiver-2027"]
+  kop: "Hoe de uitverkoop er een week bij kreeg"
+  opening: "Staat er bij jou nog 2 februari in de agenda als laatste dag van de soldes?"
+  tekst: |
+    Dan had je keurig vier weken geteld vanaf woensdag 6 januari. Alleen kwam er vlak voor kerst een besluit tussen.
+
+    Op 22 december werd de winteruitverkoop van 2027 bij uitzondering met een week verlengd. De landelijke periode loopt daardoor tot en met dinsdag 9 februari.
+
+    Woon je in Meurthe-et-Moselle, Meuse, Moselle of de Vosges, dan heb je de eerste koopjes misschien al op 2 januari gezien. Die vier departementen begonnen eerder. Raadpleeg voor de afwijkende perioden het overzicht per departement.
+
+    Merk je in jouw grensstreek dat de soldes eerder beginnen? Welke winkelplaats bezoeken je buren dan?
+  bronnen:
+    - houder: "Service Public"
+      titel: "Wintersolden 2027"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A17952"
+      geraadpleegd: "2027-01-01"
+      gewijzigd: "2026-12-23"
+    - houder: "Direction générale des Entreprises"
+      titel: "Afwijkende perioden per departement"
+      url: "https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-soldes"
+      geraadpleegd: "2027-01-01"
+      gewijzigd: "2026-12-23"
+  vervolg:
+    tekst: "Geef een winkeltip uit jouw streek"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-09-kortingsprijs
+  datum: "2027-01-09"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: soldes
+  items: ["soldes-hiver-2027"]
+  kop: "Die jas van honderd euro was gisteren nog tachtig"
+  opening: "Een jas kost normaal honderd euro."
+  tekst: |
+    Vorige week hing hij voor tachtig in de winkel. Nu staat er zestig op het kaartje. Hoe groot is de korting bij deze eerste afprijzing werkelijk?
+
+    Bij het aankondigen van een prijsverlaging moet de Franse winkelier uitgaan van de laagste prijs die hij in de voorafgaande dertig dagen voor het artikel rekende. In dit voorbeeld is dat tachtig euro. Je bespaart twintig euro, een kwart van de prijs.
+
+    Een bruikbare vraag tijdens het eerste weekend van de soldes is dus ‘Quel était le prix le plus bas ces trente derniers jours ?’ Zeker als het grootste getal in de etalage een percentage is.
+
+    Hoe houd jij bij wat iets vóór de soldes kostte? Deel een tip die je een miskoop heeft bespaard.
+  bronnen:
+    - houder: "Ministère de l’Économie"
+      titel: "Consumentenrechten tijdens de soldes"
+      url: "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/soldes-consommateurs-quels-sont-vos-droits"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel je tip voor prijsvergelijking"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-10-brioche
+  datum: "2027-01-10"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  banner: galette
+  items: ["galette-des-rois"]
+  kop: "Waar is het bladerdeeg gebleven?"
+  opening: "Je hebt Franse vrienden uit het zuiden uitgenodigd en vraagt wie de galette meebrengt."
+  tekst: |
+    Op tafel verschijnt een briochekrans met gekonfijt fruit. Is dat óók een galette?
+
+    In Noord-Frankrijk krijg je vaak de ronde bladerdeegtaart met frangipane. In het zuiden kan de bakker je een brioche in de vorm van een kroon meegeven, de gâteau des rois. En rond Besançon heeft de galette comtoise haar eigen plaats in de vitrine.
+
+    Vraag eens aan tafel hoe het gebak er bij iedereen thuis uitzag. De kans is groot dat je aan het einde van de koffie precies weet bij welke bakker je volgende zondag wilt zijn.
+
+    Bak je zelf een galette of een brioche? Welk detail uit je recept maakt het verschil?
+  bronnen:
+    - houder: "Ministère de l’Agriculture"
+      titel: "Geschiedenis en streekvarianten van de galette"
+      url: "https://agriculture.gouv.fr/apres-les-fetes-place-la-galette"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel je recept op het forum"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-11-sla
+  datum: "2027-01-11"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: moestuin
+  items: ["moestuin-januari"]
+  kop: "Waarom je sla soms een paddenvel krijgt"
+  opening: "Je tilt in januari het plastic van de koude tunnel op en ziet dat het blad van de sla dof is geworden."
+  tekst: |
+    Van dichtbij lijkt het wel of er kleine blaasjes op zitten. Franse tuinbouwkundigen hebben er een beeldende naam voor. Ze spreken van ‘peau de crapaud’, paddenvel.
+
+    Het Franse landbouwinstituut INRAE beschrijft hoe lage temperaturen en koud condenswater op het blad samen dat gebobbelde oppervlak kunnen veroorzaken. Deze specifieke verschijnselen doen doorgaans weinig kwaad.
+
+    Op de website staan ook foto’s van ernstiger vorstschade. Vergelijk de kleur en het oppervlak van je eigen sla eens met die voorbeelden.
+
+    Wat groeit er in januari nog in je moestuin? Vermeld je departement en eventueel de hoogte van je tuin. Dan kunnen anderen hun eigen oogst ermee vergelijken.
+  bronnen:
+    - houder: "INRAE · Ephytia"
+      titel: "Vorstschade en condens op sla"
+      url: "https://ephytia.inrae.fr/fr/C/5951/Salades-Degats-dus-au-gel"
+      geraadpleegd: "2027-01-01"
+      gewijzigd: "2013-06-10"
+  vervolg:
+    tekst: "Vertel wat er in jouw tuin groeit"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Het zaaiadvies in de bestaande banner is regionaal te grof. Het verhaal beperkt zich tot de vastgestelde effecten van koud condenswater."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-12-leifruit
+  datum: "2027-01-12"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: moestuin
+  items: ["moestuin-januari"]
+  kop: "Een kandelaar waar peren aan kunnen groeien"
+  opening: "Er is één voordeel aan een kale fruitboom."
+  tekst: |
+    Je kunt in januari precies zien wat de tuinier de afgelopen jaren voor ogen had.
+
+    Kijk eens naar de foto’s van de Murs à pêches in Montreuil. Bij een leiboom leidt de tuinier de takken langs een muur of een raamwerk. Door telkens opnieuw te kiezen welke scheut mag blijven, ontstaat een vorm die soms meer aan een meubelstuk doet denken dan aan een boom.
+
+    Langs de Garonne en in Île-de-France kom je kandelaars tegen. In het Rhônedal kregen sommige bomen de vorm van een lier of zelfs van een boot.
+
+    Weet je waar je in jouw omgeving leifruit kunt leren snoeien? Een plaatsnaam en een link naar de organiserende vereniging helpen anderen op weg.
+  bronnen:
+    - houder: "Ministère de la Culture"
+      titel: "De Franse leifruittraditie"
+      url: "https://www.culture.gouv.fr/thematiques/patrimoine-culturel-immateriel/vivre-le-patrimoine-culturel-immateriel/reportages/l-art-de-l-espalier-sculpter-les-arbres-pour-reveler-les-fruits"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Tip een snoeicursus in jouw streek"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Bepaal snoeimoment per soort en situatie. Geen algemene snoeikalender uit deze bijdrage afleiden."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-13-winterbanden
+  datum: "2027-01-13"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: sneeuwketting
+  items: ["loi-montagne"]
+  gebied: bergdepartementen
+  kop: "Het bergje op de zijkant van je band"
+  opening: "Staat er ‘All Season’ op je autoband?"
+  tekst: |
+    Loop dan nog even om de auto heen. Voor een winterrit door de Franse bergen is vooral het kleine symbool met drie bergtoppen en een sneeuwvlok van belang. De officiële afkorting is 3PMSF.
+
+    Tot en met 31 maart 2027 geldt in aangewezen berggemeenten voor een gewone personenauto een keuze. Je rijdt op vier geschikte winterbanden met dat symbool, of je hebt sneeuwkettingen of sneeuwsokken bij je voor minstens twee aangedreven wielen.
+
+    Alleen de aanduiding ‘vierseizoenenband’ vertelt je dus te weinig. Kijk op de band zelf en controleer ook de route naar je bestemming.
+
+    Welke vraag stelde je aan de Franse garage om de juiste banden te krijgen? Deel de Franse woorden die je hielpen.
+  bronnen:
+    - houder: "Service Public"
+      titel: "Winteruitrusting 2026–2027"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A14389"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel je ervaring bij de garage"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-14-sartre
+  datum: "2027-01-14"
+  categorie: literatuur
+  primair: ja
+  banner: cafejeudi
+  items: ["cafe-jeudi"]
+  plaats:
+    naam: Parijs
+  kop: "Een schrijftafel met verwarming in Parijs"
+  opening: "Wat heb je nodig om een boek te schrijven?"
+  tekst: |
+    In het Parijs van de oorlogsjaren was een verwarmde zaal al een uitstekend begin.
+
+    De Bibliothèque nationale de France beschrijft hoe de cafés van Saint-Germain-des-Prés een plek boden waar je kon werken en elkaar ontmoeten terwijl het binnen warm was. Jean-Paul Sartre voelde zich er zo thuis dat hij Montparnasse verruilde voor deze buurt. Café de Flore en Les Deux Magots kregen er hun plaats in de literatuurgeschiedenis.
+
+    Ook tijdens Café Jeudi kun je adressen uitwisselen.
+
+    In welk café in jouw buurt kun je gemakkelijk kennismaken met andere dorpsgenoten? Noem de plaats en het beste moment om aan te schuiven.
+  bronnen:
+    - houder: "Bibliothèque nationale de France"
+      titel: "Sartre in Saint-Germain-des-Prés"
+      url: "https://expositions.bnf.fr/sartre/arret/1945.htm"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Tip een café in je buurt"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Gespreksthema. Neem tijd en doorgang van Café Jeudi alleen uit de actuele verenigings- of forumagenda over."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-15-acompte
+  datum: "2027-01-15"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: belasting
+  items: ["fc-par-2027-01-15-1e-maandafschrijving-voo-e012cd30"]
+  kop: "De vijftiende op je Franse bankafschrift"
+  opening: "Bij ‘prélèvement à la source’ denk je misschien aan belasting die al van een salaris is afgehouden."
+  tekst: |
+    Maar wie bijvoorbeeld huurinkomsten heeft, kan de Franse inkomstenbelasting ook als een aparte afschrijving op de bankrekening tegenkomen.
+
+    De fiscus noemt zo’n voorschot een acompte. Bij maandbetaling beginnen de afschrijvingen op 15 januari. Wie voor betaling per kwartaal heeft gekozen, ziet de eerste termijn vanaf 15 februari verschijnen.
+
+    Verwacht je vandaag een afschrijving en zie je niets? Kijk dan in je Franse belastingaccount eerst naar het gekozen betaalritme en het rekeningnummer. De kwartaalkeuze blijft ook in een volgend jaar gelden zolang je haar niet verandert.
+
+    Waar vond jij het betaalschema in je Franse belastingaccount? Deel alleen de menunamen. Houd persoonlijke gegevens en schermafbeeldingen voor jezelf.
+  bronnen:
+    - houder: "Service Public"
+      titel: "Maandelijkse en driemaandelijkse belastingvoorschotten"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F3120"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel de stappen op het forum"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Gebruik voor een eventueel uitbetaald belastingvoorschot afzonderlijk bewijs voor 2027. Hier is alleen de incasso toegelicht."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-16-truffe-noire
+  datum: "2027-01-16"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  banner: truffel
+  items: ["truffel"]
+  kop: "Een truffel uit de Périgord, geoogst in Australië?"
+  opening: "Het klinkt als een handigheidje van een marktkoopman."
+  tekst: |
+    Toch kan een truffe noire du Périgord werkelijk van de andere kant van de wereld komen.
+
+    In deze naam vertelt ‘Périgord’ je welke soort truffel je voor je hebt. Dezelfde soort groeit ook in Spanje, Italië en zelfs Australië. En binnen Frankrijk komt een groot deel van de oogst uit het zuidoosten, een flink eind van de Dordogne vandaan.
+
+    Wil je op de markt een truffel uit de omgeving kopen? Vraag dan eens ‘Où a-t-elle été récoltée ?’ Met een beetje geluk krijg je bij het antwoord meteen een lesje plaatselijke aardrijkskunde.
+
+    Op welke markt vertelde een teler je over de herkomst van de truffels? Geef de plaats en een tip voor een eerste bezoek.
+  bronnen:
+    - houder: "Ministère de l’Agriculture"
+      titel: "De zwarte truffel en het cavage"
+      url: "https://agriculture.gouv.fr/la-truffe-noire-dite-du-perigord"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Tip een truffelmarkt"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Volgens het ministerie valt het hoogseizoen in december tot en met februari. 16 januari is geen vaste seizoensstart."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-17-koningen-en-revolutie
+  datum: "2027-01-17"
+  categorie: revolutie
+  primair: ja
+  banner: galette
+  items: ["galette-des-rois"]
+  kop: "Toen zelfs de bakker met de koning zat"
+  opening: "Mag je in een republiek een koning bakken?"
+  tekst: |
+    Tijdens de Franse Revolutie werd dat een serieuze kwestie. Alleen al de naam gâteau des rois bracht de herinnering aan het koningschap terug op tafel.
+
+    Onder het ancien régime viel de tijd van de koningstaart samen met het seizoen waarin de boeren hun afdrachten aan de landheer verschuldigd waren. Het was gebruikelijk om hem dan zo’n taart aan te bieden.
+
+    De revolutionaire poging om het gebak te laten verdwijnen strandde. Wie deze zondag bij de bakker in de rij staat voor een galette, kan dus met enig recht zeggen dat hij een politieke overlever komt ophalen.
+
+    Wie verdeelt bij jullie de stukken, en wie mag de kroon op? Vertel welke gewoonte je uit je Franse omgeving hebt overgenomen.
+  bronnen:
+    - houder: "Ministère de l’Agriculture"
+      titel: "Geschiedenis en streekvarianten van de galette"
+      url: "https://agriculture.gouv.fr/apres-les-fetes-place-la-galette"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Vertel over jouw tafeltraditie"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Geen uniforme laatste verkoopdatum voor galettes aannemen."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-18-parcoursup
+  datum: "2027-01-18"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: studie
+  items: ["parcoursup-voeux-2027"]
+  kop: "Drie datums op een briefje naast de computer"
+  opening: "‘Ik heb me al ingeschreven.’"
+  tekst: |
+    Als je kind dat vanavond over Parcoursup zegt, is er nog één nuttige vervolgvraag. Zijn de opleidingen ook al gekozen?
+
+    Vanaf vandaag kunnen kandidaten zich op het Franse platform aanmelden en hun studiewensen doorgeven. Voor de gewone aanmeldronde is donderdag 11 maart de laatste dag om die wensen op te geven. Daarna volgt nog een afzonderlijke stap. Uiterlijk donderdag 1 april moet het dossier compleet zijn en moeten de keuzes bevestigd zijn.
+
+    Schrijf de drie werkwoorden eens onder elkaar. S’inscrire, formuler, confirmer. Elk hoort bij een andere stap op weg naar de vervolgopleiding.
+
+    Welke stap in Parcoursup roept bij jou vragen op? Stel je vraag zonder de naam of het dossier van een leerling te delen.
+  bronnen:
+    - houder: "Service Public"
+      titel: "Parcoursup 2026–2027"
+      url: "https://www.service-public.gouv.fr/simulateur/calcul/CalendrierParcoursup"
+      geraadpleegd: "2027-01-01"
+    - houder: "Onisep"
+      titel: "Studiewensen en deelkeuzes in 2027"
+      url: "https://www.onisep.fr/orientation/l-enseignement-superieur/parcoursup-2027/parcoursup-2027-calendrier-et-etapes-de-la-procedure"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Stel je vraag over Parcoursup"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-19-sous-voeux
+  datum: "2027-01-19"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: studie
+  items: ["parcoursup-voeux-2027"]
+  kop: "Drie scholen op het oog, hoeveel wensen kost dat?"
+  opening: "Je dochter wil een bepaalde BTS-opleiding volgen."
+  tekst: |
+    Ze heeft drie scholen gevonden. Eentje ligt op fietsafstand, voor de tweede moet ze met de trein en bij de derde zou ze op kamers gaan. Hoeveel van haar tien studiewensen zijn daarmee verbruikt?
+
+    Bij opleidingen die onder de categorie vœux multiples vallen, kan dezelfde specialisatie op verschillende scholen als één wens tellen. De afzonderlijke schoolkeuzes heten dan sous-vœux.
+
+    Kijk samen hoe Parcoursup de gekozen opleiding indeelt. Over de volgorde hoef je bij het indienen nog geen familieraad te beleggen. In deze fase geef je de wensen zonder rangorde op.
+
+    Welke vraag leverde op een open dag de nuttigste informatie op over reizen, huisvesting of de opleiding zelf?
+  bronnen:
+    - houder: "Onisep"
+      titel: "Studiewensen en deelkeuzes in 2027"
+      url: "https://www.onisep.fr/orientation/l-enseignement-superieur/parcoursup-2027/parcoursup-2027-calendrier-et-etapes-de-la-procedure"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel je tip voor een open dag"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-20-garantie
+  datum: "2027-01-20"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: soldes
+  items: ["soldes-hiver-2027"]
+  kop: "‘Ni repris, ni échangé’ en een kapotte rits"
+  opening: "Je koopt een jas tijdens de soldes."
+  tekst: |
+    Thuis vindt iedereen de kleur afschuwelijk. Een andere mogelijkheid is dat je bij het uitpakken ontdekt dat de rits al stuk was. Voor de winkelier zijn dat twee heel verschillende verhalen.
+
+    Bij een gewone winkelaankoop mag de verkoper zelf bepalen of je de jas vanwege de kleur mag ruilen. Een toegezegde ruilmogelijkheid moet hij wel nakomen. Kijk dus wat er op de kassabon of bij de kassa staat.
+
+    Een gebrek aan de jas is een andere zaak. Ook op afgeprijsde artikelen blijven de wettelijke garanties gelden. Neem de bon mee en laat de winkelier zien wat er precies mis is.
+
+    Met welke Franse zin lukte het jou om een probleem aan de kassa duidelijk uit te leggen?
+  bronnen:
+    - houder: "Ministère de l’Économie"
+      titel: "Consumentenrechten tijdens de soldes"
+      url: "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/soldes-consommateurs-quels-sont-vos-droits"
+      geraadpleegd: "2027-01-01"
+    - houder: "Service Public"
+      titel: "Wintersolden 2027"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A17952"
+      geraadpleegd: "2027-01-01"
+      gewijzigd: "2026-12-23"
+  vervolg:
+    tekst: "Deel je Franse voorbeeldzin"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-21-place-de-la-revolution
+  datum: "2027-01-21"
+  categorie: revolutie
+  primair: ja
+  banner: cafejeudi
+  items: ["cafe-jeudi"]
+  plaats:
+    naam: Parijs
+  kop: "Het plein dat twee namen draagt"
+  opening: "Een plein in Parijs brengt ons vandaag terug naar de Franse Revolutie."
+  tekst: |
+    Wie in Parijs afspreekt op de Place de la Concorde, staat op een plein dat in januari 1793 een heel andere naam droeg. Hier, op de Place de la Révolution, werd op 21 januari van dat jaar Lodewijk XVI terechtgesteld.
+
+    In de collectie van het Musée Carnavalet kun je een prent van die gebeurtenis bekijken, naar een tekening van Charles Monnet. Kijk ook naar het jaartal in de catalogus. De prent dateert uit 1794, een jaar na de executie.
+
+    Een onderwerp voor Café Jeudi, dit keer dichter bij huis.
+
+    Is er in jouw plaats een plein of straat met een bijzondere vroegere naam? Vertel waar je die naam terugvond.
+  bronnen:
+    - houder: "Paris Musées · Musée Carnavalet"
+      titel: "Prent naar Charles Monnet, 1794"
+      url: "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/tableau-no-8-des-principales-journees-de-la-revolution-l-execution-de-0"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Vertel het verhaal van jouw straat"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Gespreksthema. Neem tijd en doorgang van Café Jeudi alleen uit de actuele verenigings- of forumagenda over."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-22-elysee-verdrag
+  datum: "2027-01-22"
+  categorie: geschiedenis
+  primair: ja
+  banner: fransduits
+  items: ["frans-duitse-dag"]
+  kop: "De verjaardag die pas op zijn veertigste begon"
+  opening: "Op een Franse school kun je vandaag zomaar een affiche tegenkomen met ‘Journée franco-allemande’."
+  tekst: |
+    Bij welke gebeurtenis hoort die datum eigenlijk?
+
+    Op 22 januari 1963 ondertekenden Charles de Gaulle en Konrad Adenauer het Élysée-verdrag. Na drie oorlogen tussen hun landen in minder dan een eeuw kozen Frankrijk en West-Duitsland voor nauwere samenwerking.
+
+    De dag die scholieren laat kennismaken met de taal en cultuur van het buurland kwam er pas veertig jaar later. Jacques Chirac en Gerhard Schröder namen daartoe in 2003 het initiatief. Zo verwijst één datum op de schoolkalender naar twee ontmoetingen tussen Frankrijk en Duitsland.
+
+    Heeft jouw gemeente een Duitse partnerplaats? Hoe kunnen nieuwe inwoners aan de uitwisseling meedoen?
+  bronnen:
+    - houder: "Éduscol"
+      titel: "Ontstaan van de Frans-Duitse dag"
+      url: "https://eduscol.education.gouv.fr/5184/journee-franco-allemande"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Tip een uitwisseling bij jou in de buurt"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-23-cavage
+  datum: "2027-01-23"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  banner: truffel
+  items: ["truffel"]
+  kop: "Wat een vlieg de truffelzoeker kan vertellen"
+  opening: "Een hond die met zijn neus langs de grond gaat, kun je je nog wel voorstellen."
+  tekst: |
+    Maar hoe zoek je in vredesnaam een truffel met een vlieg?
+
+    Bij het cavage, het opsporen en uitgraven van truffels, letten sommige zoekers op een wel heel kleine aanwijzing. Truffelvliegen leggen hun eitjes boven de plek waar de truffel onder de grond zit. Wie weet waar hij op moet letten, heeft dus een aanknopingspunt.
+
+    Dan komt het moeilijkste deel. Een te vroeg uitgegraven truffel mist nog haar geur en smaak. Vraag de verkoper op de markt eens hoe hij heeft leren herkennen wanneer het zover is.
+
+    Heb je een demonstratie van het truffelzoeken bijgewoond? Waar was dat en hoe vond je de organisator?
+  bronnen:
+    - houder: "Ministère de l’Agriculture"
+      titel: "De zwarte truffel en het cavage"
+      url: "https://agriculture.gouv.fr/la-truffe-noire-dite-du-perigord"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Tip een truffelzoektocht"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Geen plaatselijke marktdatum overnemen zonder actueel programma."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-24-winterroute
+  datum: "2027-01-24"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: sneeuwketting
+  items: ["loi-montagne"]
+  gebied: bergdepartementen
+  kop: "In welk deel van je route heb je kettingen nodig?"
+  opening: "Je overnacht in het dal en rijdt de volgende ochtend via een bergpas naar vrienden."
+  tekst: |
+    Welke postcode zou je invullen om te weten of je winteruitrusting nodig hebt?
+
+    Aan alleen het adres van je vrienden heb je weinig. In 34 Franse departementen wijzen prefecten de gemeenten aan waar de winterregels gelden. Je kunt onderweg door zo’n gemeente rijden, ook als je eindbestemming erbuiten ligt.
+
+    Bekijk vóór vertrek de gemeentelijst waar Service Public naar verwijst en loop je route na. Rijd je zonder de vier vereiste winterbanden, controleer dan of je kettingen of sneeuwsokken voor minstens twee aangedreven wielen bij je hebt.
+
+    Ken je langs jouw bergroute een veilige, gemarkeerde plek om kettingen te monteren? Vermeld de weg en rijrichting.
+  bronnen:
+    - houder: "Service Public"
+      titel: "Winteruitrusting 2026–2027"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A14389"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel een tip voor je bergroute"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-25-nederlandse-btw
+  datum: "2027-01-25"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: belasting
+  items: ["fc-ned-2027-01-31-btw-aangifte-en-betaling-86328a2c"]
+  kop: "Nederlandse btw vanuit Frankrijk. Welke datum geldt voor jou?"
+  opening: "Twee ondernemers wonen in dezelfde Franse straat."
+  tekst: |
+    Ze doen allebei in Nederland btw-aangifte over het vierde kwartaal van 2026. Toch kan de uiterste betaaldatum een maand verschillen.
+
+    Voor een in Nederland gevestigde onderneming vermeldt de Belastingdienst 31 januari 2027. Voor buiten Nederland gevestigde ondernemers die in Nederland goederen of diensten leveren en onder de betreffende kwartaaltabel vallen, is het 28 februari 2027.
+
+    Kijk dus eerst welke tabel bij jouw onderneming en aangiftetijdvak hoort. Let ook op het woord ‘binnen’. Uiterlijk op de genoemde datum moeten zowel de aangifte als een eventueel verschuldigde betaling door de Belastingdienst zijn ontvangen.
+
+    Hoe houd jij de verschillende btw-termijnen uit elkaar? Deel je werkwijze zonder bedragen of belastingnummers. Controleer je eigen deadline altijd bij de Belastingdienst.
+  bronnen:
+    - houder: "Belastingdienst"
+      titel: "Btw voor in Nederland gevestigde ondernemers"
+      url: "https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-aangifte-en-betaaldatums"
+      geraadpleegd: "2027-01-01"
+    - houder: "Belastingdienst"
+      titel: "Btw voor buiten Nederland gevestigde ondernemers"
+      url: "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/internationaal/btw_voor_buitenlandse_ondernemers/btw_aangifte_doen_en_betalen/uiterste_ontvangstdatum_aangifte_en_betaling_btw_aangifte"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel je praktische btw-tip"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "De banner noemt 31 januari zonder vestigingsvoorwaarde. Vermeld het onderscheid tussen de Nederlandse en de buitenlandse kwartaaltabel. Geen algemene deadline publiceren."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-26-voorraad
+  datum: "2027-01-26"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: soldes
+  items: ["soldes-hiver-2027"]
+  kop: "Waarom maat 42 misschien niet terugkomt"
+  opening: "Er staat nog één paar schoenen in de etalage."
+  tekst: |
+    Precies het model dat je zocht, helaas twee maten te klein. ‘Komt maat 42 nog binnen?’ is tijdens de soldes een interessante vraag.
+
+    Voor de Franse soldes moet de winkelier de artikelen al minstens een maand vóór de start hebben betaald en te koop hebben aangeboden. De winkel mag de partij tijdens de uitverkoop niet aanvullen met nieuwe inkoop.
+
+    Vraag daarom eens of een ander filiaal nog een paar heeft liggen. Er zijn nog twee weken tot het landelijke einde op 9 februari. Voor die ene schoenmaat kan dat een eeuwigheid zijn.
+
+    Welke winkel in jouw omgeving hielp je tijdens de soldes nog aan een ontbrekende maat?
+  bronnen:
+    - houder: "Ministère de l’Économie"
+      titel: "Consumentenrechten tijdens de soldes"
+      url: "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/soldes-consommateurs-quels-sont-vos-droits"
+      geraadpleegd: "2027-01-01"
+    - houder: "Service Public"
+      titel: "Wintersolden 2027"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A17952"
+      geraadpleegd: "2027-01-01"
+      gewijzigd: "2026-12-23"
+  vervolg:
+    tekst: "Geef een winkeltip op het forum"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-27-auschwitz
+  datum: "2027-01-27"
+  categorie: herdenking
+  primair: ja
+  banner: herdenking
+  items: ["holocaust-herdenkingsdag"]
+  kop: "Wat een tekenaar in Auschwitz vastlegde"
+  opening: "Op 27 januari 1945 bereikten Sovjettroepen het kampcomplex Auschwitz-Birkenau."
+  tekst: |
+    Sinds de zomer van 1944 hadden de nazi’s al tienduizenden gevangenen uit het complex weggevoerd om elders dwangarbeid te verrichten.
+
+    Bij de herdenking van de Holocaust biedt de Franse onderwijsdienst éduscol een bijzondere manier om stil te staan bij de bevrijding. Tussen de historische documenten staat een verwijzing naar het werk van Zinovii Tolkatchev, kunstenaar bij het Rode Leger.
+
+    Zijn tekeningen van Majdanek en Auschwitz zijn bijeengebracht in een tentoonstelling van Yad Vashem. Op de Franse pagina vind je die onder de titel ‘Le soldat Tolkatchev aux portes de l’enfer’.
+
+    Ken je een plaatselijke herdenking of een openbaar archief over de vervolging van Joden in jouw omgeving? Wie dat wil, kan de plaats en een bron delen.
+  bronnen:
+    - houder: "Éduscol"
+      titel: "De bevrijding van Auschwitz en het werk van Tolkatchev"
+      url: "https://eduscol.education.gouv.fr/6540/il-y-80-ans-la-liberation-du-camp-d-auschwitz"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel een lokale herdenking of bron"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-28-stamcafe
+  datum: "2027-01-28"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: cafejeudi
+  items: ["cafe-jeudi"]
+  kop: "Waar ga je zitten als je niemand kent?"
+  opening: "Op het terras is nog een tafeltje vrij."
+  tekst: |
+    Binnen staan twee mensen aan de toog. Waar zou je gaan zitten als je pas in dit dorp bent komen wonen?
+
+    De Franse inventaris van immaterieel cultureel erfgoed wijdt een heel dossier aan wat er in cafés en bistro’s tussen mensen gebeurt. Het terras, de toog en de zaal krijgen er elk een rol in de ontmoetingen tussen personeel, vaste gasten en toevallige bezoekers.
+
+    Een vraag voor Café Jeudi en voor iedereen die pas in Frankrijk woont.
+
+    Wat hielp jou over de drempel toen je nog niemand kende? Eén kleine tip kan een nieuwkomer al op weg helpen.
+  bronnen:
+    - houder: "Ministère de la Culture"
+      titel: "Cafés en bistro’s als ontmoetingsplaats"
+      url: "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/les-pratiques-sociales-et-culturelles-dans-les-bistrots-et-cafes-en-france#page=1"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel je tip voor nieuwkomers"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Gespreksthema. Neem tijd en doorgang van Café Jeudi alleen uit de actuele verenigings- of forumagenda over."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-29-volnay
+  datum: "2027-01-29"
+  categorie: uitstapje
+  primair: ja
+  banner: bourgogne
+  items: ["saint-vincent-tournante-2027"]
+  gebied: ["21"]
+  plaats:
+    naam: Volnay
+  kop: "Wat neem je mee naar een wijnfeest in januari?"
+  opening: "Een houder voor een wijnglas lijkt een merkwaardig accessoire voor een winterwandeling."
+  tekst: |
+    Morgen in Volnay wordt het nut ervan snel duidelijk.
+
+    Dit weekend strijkt de Saint-Vincent Tournante neer in dit wijndorp ten zuiden van Beaune. Voor wie wil proeven vermeldt het regionale toerismebureau een pakket met een gegraveerd glas, een glashouder, een polsbandje, een plattegrond en een boekje voor de zeven thematische proefkelders.
+
+    Bekijk voor vertrek de praktische informatie van Bourgogne Tourisme via de bron onder dit verhaal. Spreek ook af wie er terugrijdt. En laat dat eigen wijnglas maar thuis, dan heb je onderweg naar Volnay je handen vrij.
+
+    Ga je op 30 of 31 januari naar het wijnfeest in Volnay en wil je samen reizen? Noem de dag en je vertrekplaats. Spreek de details privé af.
+  bronnen:
+    - houder: "Bourgogne Tourisme"
+      titel: "Volnay 2027 en praktische informatie"
+      url: "https://www.bourgogne-tourisme.com/agenda/saint-vincent-tournante-de-volnay"
+      geraadpleegd: "2027-01-01"
+    - houder: "Bourgogne Tourisme"
+      titel: "De traditie van Saint-Vincent Tournante"
+      url: "https://www.bourgogne-tourisme.com/decouvrir/la-bourgogne-des-vignes-et-vignobles/top-10-des-fetes-viticoles-en-bourgogne/une-journee-a-la-saint-vincent-tournante/"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Vraag wie er wil meerijden"
+    url: "https://www.nederlanders.fr/nieuw?regio=bourgogne"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-30-wijnbroederschappen
+  datum: "2027-01-30"
+  categorie: streektraditie
+  primair: ja
+  banner: wijn
+  items: ["saint-vincent-tournante-2027"]
+  gebied: ["21"]
+  plaats:
+    naam: Volnay
+  kop: "Waarom het feest elk jaar verhuist"
+  opening: "Waarom gaat het wijnfeest volgend jaar naar een ander dorp?"
+  tekst: |
+    Wie volgend jaar naar dezelfde plek terugrijdt om opnieuw de Saint-Vincent Tournante mee te maken, kan weleens in een heel rustig dorp aankomen.
+
+    De naam verklapt het al. Tournante betekent hier dat de eer om het feest te organiseren van dorp naar dorp gaat. Die Bourgondische traditie bestaat sinds 1938. De wijnbouwers vieren hun patroonheilige Vincent, midden in de winter wanneer de wijnstokken in rust zijn.
+
+    Vandaag en morgen is Volnay aan de beurt. Let tussen de proefkelders door eens op de confréries, de broederschappen die voor dit feest bijeenkomen. Hoeveel verschillende dorpen kun je aan hun namen herkennen?
+
+    Ben je vandaag in Volnay en wil je andere leden ontmoeten? Stel op het forum een herkenbaar openbaar ontmoetingspunt voor. Deel geen telefoonnummers of privéadressen.
+  bronnen:
+    - houder: "Bourgogne Tourisme"
+      titel: "Volnay 2027 en praktische informatie"
+      url: "https://www.bourgogne-tourisme.com/agenda/saint-vincent-tournante-de-volnay"
+      geraadpleegd: "2027-01-01"
+    - houder: "Bourgogne Tourisme"
+      titel: "De traditie van Saint-Vincent Tournante"
+      url: "https://www.bourgogne-tourisme.com/decouvrir/la-bourgogne-des-vignes-et-vignobles/top-10-des-fetes-viticoles-en-bourgogne/une-journee-a-la-saint-vincent-tournante/"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Spreek af in Volnay"
+    url: "https://www.nederlanders.fr/nieuw?regio=bourgogne"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-01-31-climats
+  datum: "2027-01-31"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  banner: wijn
+  items: ["saint-vincent-tournante-2027"]
+  gebied: ["21"]
+  plaats:
+    naam: Volnay
+  kop: "Een klimaat waar je omheen kunt lopen"
+  opening: "Hoeveel climats passen er op één helling?"
+  tekst: |
+    Op de laatste dag van het wijnfeest in Volnay is dat een mooie vraag om aan een wijnbouwer te stellen.
+
+    Een climat is in de Bourgogne een nauwkeurig afgebakend stuk wijngaard. Op de hellingen van de Côte de Beaune en de Côte de Nuits verschillen de percelen onder meer in bodem en ligging ten opzichte van de zon. Ook het werk van generaties wijnbouwers heeft die verschillen vormgegeven.
+
+    Laat iemand je eens aanwijzen waar het ene perceel ophoudt en het volgende begint. Dan kijk je ineens heel anders naar die keurige rijen kale stokken.
+
+    Wat was je mooiste ontdekking in Volnay? Deel een wandel- of bezoektip voor leden die de streek op een rustigere dag willen verkennen.
+  bronnen:
+    - houder: "Bourgogne Tourisme"
+      titel: "Volnay 2027 en praktische informatie"
+      url: "https://www.bourgogne-tourisme.com/agenda/saint-vincent-tournante-de-volnay"
+      geraadpleegd: "2027-01-01"
+    - houder: "UNESCO"
+      titel: "De climats van de Bourgogne"
+      url: "https://whc.unesco.org/en/list/1425"
+      geraadpleegd: "2027-01-01"
+  vervolg:
+    tekst: "Deel een tip voor Volnay"
+    url: "https://www.nederlanders.fr/nieuw?regio=bourgogne"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-01"
+  gecontroleerd_door: eigenaar

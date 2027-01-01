@@ -488,7 +488,7 @@
   groep: france-travail
   gesprek: nee
 
-- id: france-travail-2026-12-opening
+- id: france-travail-actualisatie-2026-12
   titel: "France Travail: actualisatie over december 2026 open"
   rubriek: uitkeringen
   soort: datum
@@ -503,7 +503,7 @@
   groep: france-travail
   gesprek: nee
 
-- id: france-travail-2026-12-betaling
+- id: france-travail-betaling-2027-01-04
   titel: "France Travail: eerste betalingen over december 2026"
   rubriek: uitkeringen
   soort: datum
@@ -533,7 +533,7 @@
   groep: france-travail
   gesprek: nee
 
-- id: france-travail-2027-01-opening
+- id: france-travail-kalender-2027
   titel: "France Travail: actualisatie over januari open"
   rubriek: uitkeringen
   soort: datum

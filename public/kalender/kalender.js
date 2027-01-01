@@ -9,6 +9,7 @@ import {
   lees, plus, weekStart, weekEind, maandStart, maandEind, verschuifMaand, vandaagParijs,
   maandDagen, weekDagen, filterPerRubriek, dagenMetItems, rubriekenMetItems,
   schakelRubriek, bepaalWeergave, paneelNaIndex, leesMeerTekst, leesDagParam, dagInhoud, vergelijk,
+  STRALEN, regioOordeel, gemeenteKeuze, omgevingVraag,
 } from './kalender-weergave.js';
 
 (function () {
@@ -64,7 +65,7 @@ import {
       var ac = typeof AbortController === 'function' ? new AbortController() : null;
       var klaar = false;
       var timer = setTimeout(function () { if (!klaar) { klaar = true; if (ac) ac.abort(); mis(new Error('time-out')); } }, TIMEOUT_MS);
-      fetch(url, { credentials: 'omit', signal: ac ? ac.signal : undefined })
+      fetch(url, { credentials: 'same-origin', signal: ac ? ac.signal : undefined })
         .then(function (r) { if (!r.ok) throw new Error('status ' + r.status); return r.json(); })
         .then(function (j) { if (!klaar) { klaar = true; clearTimeout(timer); ok(j); } })
         .catch(function (e) { if (!klaar) { klaar = true; clearTimeout(timer); mis(e); } });
@@ -93,7 +94,15 @@ import {
     scrollNaar: null,
     banners: {}, /* per datum: de dagbanner van Nederlanders.fr, of null. Leeg zolang die pagina niets stuurt. */
     wacht: gevraagd, /* de gekozen dag die nog in beeld gebracht moet worden */
+    verhalen: {}, /* per maand (JJJJ-MM): {dagen} uit /api/verhalen, 'bezig' of 'mis' */
+    proefMaand: {}, /* per maand: besloten proefverhalen van een testversie van nlfr-v2 (gaan voor de API) */
+    gesprekken: {}, /* per onderwerp (items van een verhaal): lijst gesprekken van het forum, of 'bezig' */
+    /* Mijn omgeving: alleen in het geheugen van deze pagina, geen cookie of opslag */
+    omg: { invoer: '', status: null, keuzes: [], keuze: null, straal: 50 },
+    centra: null,
   };
+  var GEO = 'https://geo.api.gouv.fr/communes';
+  var GEO_VELDEN = 'fields=nom,code,codeDepartement,departement,region,centre&format=json';
 
   function zetItems(lijst) {
     (lijst || []).forEach(function (i) {
@@ -129,6 +138,53 @@ import {
     return { soort: 'maand', start: maandStart(s.anker), eind: maandEind(s.anker) };
   }
 
+  /** Dagverhalen per maand, alleen voor de maand die je bekijkt; een fout maakt de rest nooit onbruikbaar. */
+  function zorgVerhalen(dag) {
+    var m = dag.slice(0, 7);
+    if (s.verhalen[m]) return;
+    s.verhalen[m] = 'bezig';
+    if (window.parent !== window) { try { window.parent.postMessage({ type: 'kalender-verhalen-vraag', maand: m }, '*'); } catch (e) { /* werkt ook zonder */ } }
+    haalJson(API + '/api/verhalen?maand=' + m).then(function (j) {
+      if (s.proefMaand[m]) return;
+      s.verhalen[m] = j && j.dagen && typeof j.dagen === 'object' ? j.dagen : {};
+      teken();
+    }, function () { if (!s.proefMaand[m]) s.verhalen[m] = 'mis'; });
+  }
+
+  function verhaalVan(dag) {
+    var m = s.verhalen[dag.slice(0, 7)];
+    return m && typeof m === 'object' && m[dag] ? m[dag] : null;
+  }
+
+  /** "Vandaag in Frankrijk": kop en opening altijd zichtbaar, de rest achter Lees verder. */
+  function verhaalBlok(dag) {
+    var d = verhaalVan(dag);
+    if (!d || !d.primair) return null;
+    function een(v, hoofd) {
+      if (!v || !v.kop) return null;
+      var binnen = [];
+      var metGesprek = hoofd && dag === s.gekozen && heeftGesprek(v);
+      var alineas = alineasVan(v.tekst);
+      if (metGesprek) alineas = alineas.slice(0, -1); /* de slotvraag staat in het gespreksblok onder de dag, niet nog eens hier */
+      alineas.forEach(function (al) { binnen.push(h('p', { klas: 'kal-verhaal-alinea', tekst: al })); });
+      var vervolg = !metGesprek && v.vervolg && veiligeUrl(v.vervolg.url);
+      if (vervolg) binnen.push(h('p', {}, [h('a', { klas: 'kal-link', href: nieuwUrl(v, dag), target: '_top', tekst: schoon(v.vervolg.tekst) })]));
+      var bronnen = (v.bronnen || []).filter(function (b) { return veiligeUrl(b.url); });
+      if (bronnen.length) binnen.push(h('p', { klas: 'kal-detail-bron' }, ['Bron: '].concat(bronnen.map(function (b, i) {
+        return h('span', {}, [i ? ', ' : '', externeLink(b.url, schoon(b.houder) + ' ↗', 'kal-link')]);
+      }))));
+      return h(hoofd ? 'section' : 'div', { klas: 'kal-verhaal' + (hoofd ? '' : ' kal-verhaal-ook'), 'aria-label': hoofd ? 'Vandaag in Frankrijk' : null }, [
+        hoofd ? h('p', { klas: 'kal-verhaal-label', tekst: dag === vandaag ? 'Vandaag in Frankrijk' : 'Op deze dag in Frankrijk' }) : null,
+        h('h4', { klas: 'kal-verhaal-kop', tekst: schoon(v.kop) }),
+        h('p', { klas: 'kal-verhaal-opening', tekst: schoon(v.opening) }),
+        binnen.length ? h('details', { klas: 'kal-verhaal-meer' }, [h('summary', { klas: 'kal-verhaal-verder', tekst: 'Lees verder' })].concat(binnen)) : null,
+      ]);
+    }
+    var blok = een(d.primair, true);
+    (d.ook || []).forEach(function (v) { var x = een(v, false); if (x && blok) blok.appendChild(x); });
+    return blok;
+  }
+
   function zorg() {
     if (!s.klaar) return;
     var p = periode();
@@ -162,6 +218,64 @@ import {
   function rubriekVolgorde(id) { for (var i = 0; i < s.rubrieken.length; i++) if (s.rubrieken[i].id === id) return i; return 99; }
 
   /** Alles wat in de periode p begint, per dag, zonder filter. */
+  function omgevingKeuze() {
+    var k = s.omg.keuze;
+    return k ? { dep: k.dep, centrum: k.centrum, straal: s.omg.straal } : null;
+  }
+  /** Filtert entries {item, vk} op de gekozen omgeving en zet het label erbij. */
+  function filterOmgeving(entries) {
+    var k = omgevingKeuze();
+    if (!k) return entries;
+    var uit = [];
+    entries.forEach(function (e) {
+      var o = regioOordeel(e.item, k, s.centra || {});
+      if (o.toon) uit.push(o.label ? Object.assign({}, e, { regioLabel: o.label }) : e);
+    });
+    return uit;
+  }
+
+  function omgevingZoek() {
+    var vraag = omgevingVraag(s.omg.invoer);
+    if (!vraag) { s.omg.status = 'ongeldig'; teken(); return; }
+    s.omg.status = 'zoek'; s.omg.keuzes = []; teken();
+    var url = GEO + (vraag.soort === 'postcode' ? '?codePostal=' + vraag.waarde : '?nom=' + encodeURIComponent(vraag.waarde) + '&boost=population&limit=6') + '&' + GEO_VELDEN;
+    if (!s.centra) haalJson(API + '/api/departementen').then(function (j) { s.centra = j && j.centra || {}; teken(); }, function () { s.centra = {}; });
+    haalJson(url).then(function (lijst) {
+      var keuzes = (Array.isArray(lijst) ? lijst : []).map(function (g) { return gemeenteKeuze(g, vraag.soort === 'postcode' ? vraag.waarde : null); }).filter(Boolean);
+      if (!keuzes.length) { s.omg.status = 'leeg'; teken(); return; }
+      if (keuzes.length === 1) { kiesGemeente(keuzes[0]); return; }
+      s.omg.keuzes = keuzes; s.omg.status = 'kies'; teken();
+    }, function () { s.omg.status = 'fout'; teken(); });
+  }
+  function kiesGemeente(g) { s.omg.keuze = g; s.omg.keuzes = []; s.omg.status = null; s.omg.straal = 50; teken(); }
+  function wisOmgeving() { s.omg = { invoer: '', status: null, keuzes: [], keuze: null, straal: 50 }; teken(); }
+
+  function omgevingBlok() {
+    var o = s.omg; var kids = [h('p', { klas: 'kal-omg-kop', tekst: 'Mijn omgeving' })];
+    if (o.keuze) {
+      var g = o.keuze;
+      kids.push(h('p', { klas: 'kal-omg-plaats', tekst: g.naam + (g.postcode ? ' (' + g.postcode + ')' : '') + ', ' + (g.depNaam || 'departement') + ' (' + g.dep + ')' + (g.regio ? ', ' + g.regio : '') }));
+      kids.push(h('div', { klas: 'kal-chips', role: 'group', 'aria-label': 'Afstand voor uitjes' }, STRALEN.map(function (km) {
+        return kn('kal-chip', 'circa ' + km + ' km', { 'aria-pressed': o.straal === km ? 'true' : 'false', 'data-focus': 'straal:' + km, onclick: function () { s.omg.straal = km; teken(); } });
+      }).concat([kn('kal-chip', 'Heel Frankrijk', { 'data-focus': 'heel-frankrijk', onclick: wisOmgeving })])));
+      kids.push(h('p', { klas: 'kal-omg-uitleg', tekst: 'Afstand hemelsbreed vanaf het centrum van ' + g.naam + ', geen rijafstand. Alleen uitjes met een bekende plek worden gefilterd; belastingen, uitkeringen, feestdagen en andere verplichtingen blijven altijd staan. Een postcode zegt niets over je fiscale woonplaats.' }));
+      return h('div', { klas: 'kal-omg' }, kids);
+    }
+    var veld = h('input', { klas: 'kal-omg-veld', type: 'text', inputmode: 'text', autocomplete: 'off', 'aria-label': 'Franse postcode of plaatsnaam', placeholder: 'Postcode of plaats, bijvoorbeeld 24200', value: o.invoer, 'data-focus': 'omg-veld',
+      oninput: function (ev) { s.omg.invoer = ev.target.value; },
+      onkeydown: function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); omgevingZoek(); } } });
+    kids.push(h('div', { klas: 'kal-omg-rij' }, [veld, kn('kal-opnieuw', o.status === 'zoek' ? 'Zoeken...' : 'Zoek', { 'data-focus': 'omg-zoek', onclick: omgevingZoek })]));
+    var melding = { ongeldig: 'Typ een Franse postcode van vijf cijfers of een plaatsnaam.', leeg: 'Deze plaats of postcode vonden we niet in Frankrijk. Controleer de spelling of probeer de postcode.', fout: 'De gemeentegegevens zijn nu niet bereikbaar. De kalender werkt gewoon; probeer het later opnieuw.' }[o.status];
+    if (melding) kids.push(h('p', { klas: 'kal-omg-melding', role: 'status', tekst: melding }));
+    if (o.status === 'kies') {
+      kids.push(h('p', { klas: 'kal-omg-uitleg', tekst: 'Bij deze invoer horen meer gemeenten. Kies de jouwe:' }));
+      kids.push(h('div', { klas: 'kal-chips', role: 'group', 'aria-label': 'Kies je gemeente' }, o.keuzes.map(function (g) {
+        return kn('kal-chip', g.naam + ' (' + g.dep + ')', { 'data-focus': 'gemeente:' + g.insee, onclick: function () { kiesGemeente(g); } });
+      })));
+    } else if (!melding) kids.push(h('p', { klas: 'kal-omg-uitleg', tekst: 'Niet verplicht. Zonder keuze zie je heel Frankrijk. Je keuze blijft alleen op deze pagina en wordt nergens bewaard.' }));
+    return h('div', { klas: 'kal-omg' }, kids);
+  }
+
   function verzamelPerDag(p) {
     var perDag = {};
     Object.keys(s.items).forEach(function (id) {
@@ -171,7 +285,7 @@ import {
         else if (vk.van < p.start && vk.tot >= p.start) (perDag[p.start] = perDag[p.start] || []).push({ item: item, vk: vk, loopt: true });
       });
     });
-    Object.keys(perDag).forEach(function (d) { perDag[d].sort(vergelijk); });
+    Object.keys(perDag).forEach(function (d) { perDag[d] = filterOmgeving(perDag[d]).sort(vergelijk); });
     return perDag;
   }
   /* ---------- opbouw van het scherm ---------- */
@@ -237,20 +351,136 @@ import {
   function kies(iso) { s.wacht = iso; zetKeuze(iso); teken(); zorg(); meldGekozen(iso); }
 
   /*
+   * Proefmaand "van kalender naar forum" (akkoord eigenaar 1-1-2027, issue 19). Onder de gekozen dag: de slotvraag van het dagverhaal
+   * en één actie van 48 px naar het forum, in hetzelfde venster (buiten dit kader). Leden beginnen zelf een gesprek; zodra er een
+   * goedgekeurd bericht over hetzelfde onderwerp is, wordt "Praat mee" de hoofdactie. Het onderwerp is het dagverhaal zelf; alleen een
+   * uitdrukkelijk gedeelde editie (zoals Volnay 2027) deelt een gesprek over meer dagen. Dat beslist de pagina eromheen, niet dit kader.
+   * Vier toestanden: bezig, leeg (knop om te beginnen), gesprek (Praat mee) en fout ("Opnieuw proberen", geen startknop: zo ontstaan
+   * geen dubbele gesprekken als het forum even niet antwoordt). Alleen in Nederlanders.fr wordt naar gesprekken gevraagd; elders
+   * (InfoPoche, Infofrankrijk, los) is er geen forum om te vragen en staat gewoon de knop.
+   */
+  var ouderHerkomst = null;
+  var ouderRegio = null; /* regio van de pagina eromheen (bezoeker kwam van een regiopagina), gaat mee naar het formulier */
+  var WACHT_MS = 6000;
+  function alineasVan(t) { return String(t || '').split(/\n\s*\n/).map(function (a) { return a.replace(/\s+/g, ' ').trim(); }).filter(Boolean); }
+  function heeftGesprek(v) { return !!(v && v.vervolg && veiligeUrl(v.vervolg.url) && alineasVan(v.tekst).length > 1); }
+  function nlfrOuder() {
+    if (window.parent === window) return null;
+    if (ouderHerkomst) return ouderHerkomst;
+    var o = null;
+    try { if (location.ancestorOrigins && location.ancestorOrigins.length) o = location.ancestorOrigins[0]; } catch (e) { /* niet overal */ }
+    if (!o) { try { o = new URL(document.referrer).origin; } catch (e) { o = null; } }
+    return o && bannerHerkomst(o) ? o : null;
+  }
+  function forumUrl(u) {
+    var url = new URL(u);
+    var ouder = nlfrOuder();
+    /* in een testversie van nlfr-v2 blijft de bezoeker in die testversie */
+    if (url.origin === 'https://www.nederlanders.fr' && ouder && PROEF_HERKOMST.test(ouder)) url = new URL(url.pathname + url.search, ouder);
+    return url;
+  }
+  function geldigId(x) { return typeof x === 'string' && /^[a-z0-9][a-z0-9-]{2,99}$/.test(x); }
+  function nieuwUrl(v, dag) {
+    try {
+      var url = forumUrl(v.vervolg.url);
+      if (url.pathname === '/nieuw') {
+        url.searchParams.delete('item');
+        url.searchParams.set('dag', dag);
+        if (geldigId(v.id)) url.searchParams.set('verhaal', v.id);
+        if (ouderRegio && !url.searchParams.get('regio')) url.searchParams.set('regio', ouderRegio);
+      }
+      return url.href;
+    } catch (e) { return v.vervolg.url; }
+  }
+  function gesprekSleutel(v, dag) { return dag + '|' + (v.id || ''); }
+  function vraagGesprekken(v, dag, opnieuw) {
+    var k = gesprekSleutel(v, dag);
+    var ouder = nlfrOuder();
+    if (!ouder || !geldigId(v.id)) return;
+    var nu = s.gesprekken[k];
+    if (nu && !opnieuw) return;
+    s.gesprekken[k] = { stand: 'bezig' };
+    try { window.parent.postMessage({ type: 'kalender-gesprekken-vraag', sleutel: k, dag: dag, verhaal: v.id }, ouder); } catch (e) { s.gesprekken[k] = { stand: 'fout' }; return; }
+    setTimeout(function () {
+      var st = s.gesprekken[k];
+      if (st && st.stand === 'bezig') { s.gesprekken[k] = { stand: 'fout' }; if (s.klaar) teken(); }
+    }, WACHT_MS);
+  }
+  function gesprekBlok(dag) {
+    var d = verhaalVan(dag);
+    var v = d && d.primair;
+    if (!heeftGesprek(v)) return null;
+    vraagGesprekken(v, dag, false);
+    var alineas = alineasVan(v.tekst);
+    var st = nlfrOuder() && geldigId(v.id) ? (s.gesprekken[gesprekSleutel(v, dag)] || { stand: 'bezig' }) : { stand: 'leeg' };
+    var lijst = st.stand === 'klaar' ? st.lijst : [];
+    var kids = [];
+    if (lijst.length) kids.push(h('p', { klas: 'kal-gesprek-label', tekst: 'Praat mee op het forum' }));
+    kids.push(h('p', { klas: 'kal-gesprek-vraag', tekst: alineas[alineas.length - 1] }));
+    if (st.stand === 'bezig') {
+      kids.push(h('p', { klas: 'kal-gesprek-meta', role: 'status', tekst: 'Gesprekken op het forum worden opgehaald…' }));
+    } else if (st.stand === 'fout') {
+      kids.push(h('p', { klas: 'kal-gesprek-meta', role: 'status', tekst: 'We kunnen de gesprekken nu niet ophalen.' }));
+      var knop = h('button', { klas: 'kal-gesprek-knop', type: 'button', tekst: 'Opnieuw proberen' });
+      knop.addEventListener('click', function () { vraagGesprekken(v, dag, true); teken(); });
+      kids.push(knop);
+    } else if (lijst.length) {
+      var g = lijst[0];
+      kids.push(h('a', { klas: 'kal-gesprek-knop', href: g.url, target: '_top', tekst: 'Praat mee: ' + g.titel }));
+      kids.push(h('p', { klas: 'kal-gesprek-meta', tekst: g.reacties === 1 ? '1 reactie' : g.reacties + ' reacties' }));
+      lijst.slice(1).forEach(function (x) { kids.push(h('p', {}, [h('a', { klas: 'kal-link', href: x.url, target: '_top', tekst: x.titel })])); });
+      kids.push(h('p', {}, [h('a', { klas: 'kal-link kal-gesprek-ander', href: nieuwUrl(v, dag), target: '_top', tekst: 'Begin een ander gesprek' })]));
+    } else {
+      kids.push(h('a', { klas: 'kal-gesprek-knop', href: nieuwUrl(v, dag), target: '_top', tekst: schoon(v.vervolg.tekst) }));
+    }
+    return h('section', { klas: 'kal-gesprek', 'aria-label': 'Naar het forum' }, kids);
+  }
+  window.addEventListener('message', function (ev) {
+    var d = ev.data;
+    if (window.parent === window || ev.source !== window.parent || !bannerHerkomst(ev.origin) || !d) return;
+    ouderHerkomst = ev.origin;
+    if (d.type === 'nlfr-context') {
+      ouderRegio = typeof d.regio === 'string' && /^[a-z0-9-]{2,60}$/.test(d.regio) ? d.regio : null;
+      if (s.klaar) teken();
+    }
+    if (d.type === 'nlfr-gesprekken' && typeof d.sleutel === 'string' && s.gesprekken[d.sleutel]) {
+      if (d.mis || !Array.isArray(d.gesprekken)) { s.gesprekken[d.sleutel] = { stand: 'fout' }; if (s.klaar) teken(); return; }
+      var lijst = d.gesprekken.filter(function (g) {
+        return g && typeof g.titel === 'string' && typeof g.url === 'string' && /^\/bericht\/[A-Za-z0-9-]{1,120}$/.test(g.url);
+      }).slice(0, 3).map(function (g) {
+        return { titel: schoon(g.titel).slice(0, 140), url: ev.origin + g.url, reacties: typeof g.reacties === 'number' && g.reacties >= 0 ? Math.floor(g.reacties) : 0 };
+      });
+      s.gesprekken[d.sleutel] = { stand: 'klaar', lijst: lijst };
+      if (s.klaar) teken();
+    }
+    /* besloten proefverhalen: alleen van een testversie van nlfr-v2 (achter de inlog van Vercel), nooit van de echte site */
+    if (d.type === 'nlfr-verhalen' && PROEF_HERKOMST.test(ev.origin) && typeof d.maand === 'string' && /^\d{4}-\d{2}$/.test(d.maand) && d.dagen && typeof d.dagen === 'object') {
+      s.proefMaand[d.maand] = true;
+      s.verhalen[d.maand] = d.dagen;
+      if (s.klaar) teken();
+    }
+  });
+
+  /*
    * Dagbanner van Nederlanders.fr. Alleen de pagina eromheen, op een van deze adressen, mag hem sturen; het plaatje moet daar
    * ook vandaan komen. Alle tekst gaat als tekst in de pagina. Zonder bericht verandert er niets (InfoPoche, Infofrankrijk).
    */
   var BANNER_HERKOMST = ['https://www.nederlanders.fr', 'https://nlfr-v2.vercel.app'];
+  /* Testversies van nlfr-v2 (alleen voor het eigen Vercel-team, achter de inlog van Vercel) mogen de dagbanner ook sturen. */
+  var PROEF_HERKOMST = /^https:\/\/nlfr-v2-[a-z0-9-]+-anton-noes-projects\.vercel\.app$/;
+  function bannerHerkomst(o) { return BANNER_HERKOMST.indexOf(o) >= 0 || PROEF_HERKOMST.test(o); }
   function bannerUrl(u) {
     if (typeof u !== 'string') return null;
-    try { var url = new URL(u); return BANNER_HERKOMST.indexOf(url.origin) >= 0 ? url.href : null; } catch (e) { return null; }
+    try { var url = new URL(u); return bannerHerkomst(url.origin) ? url.href : null; } catch (e) { return null; }
   }
   window.addEventListener('message', function (ev) {
     var d = ev.data;
-    if (window.parent === window || ev.source !== window.parent || BANNER_HERKOMST.indexOf(ev.origin) < 0) return;
+    if (window.parent === window || ev.source !== window.parent || !bannerHerkomst(ev.origin)) return;
     if (!d || d.type !== 'nlfr-dagbanner' || !/^\d{4}-\d{2}-\d{2}$/.test(d.dag || '')) return;
     var src = d.geen ? null : bannerUrl(d.src);
-    var nieuw = src ? { src: src, alt: schoon(d.alt), regel: schoon(d.regel), naam: schoon(d.naam), noot: schoon(d.noot) } : null;
+    /* doel: de dag van de aangekondigde gebeurtenis (label Morgen of Nog een week), alleen een echte dag kort erna */
+    var doel = typeof d.doel === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d.doel) && d.doel > d.dag && d.doel <= plus(d.dag, 31) ? d.doel : null;
+    var nieuw = src ? { src: src, alt: schoon(d.alt), regel: schoon(d.regel), naam: schoon(d.naam), noot: schoon(d.noot), doel: doel } : null;
     if (Object.prototype.hasOwnProperty.call(s.banners, d.dag) && JSON.stringify(s.banners[d.dag]) === JSON.stringify(nieuw)) return;
     s.banners[d.dag] = nieuw;
     if (d.dag === s.gekozen && s.klaar) teken();
@@ -265,6 +495,9 @@ import {
         b.regel ? h('span', { klas: 'kal-dagbanner-regel', tekst: b.regel }) : null,
         b.naam ? h('span', { klas: 'kal-dagbanner-naam', tekst: b.naam + ' \u00b7 illustratie Communities Abroad' }) : null,
         b.noot ? h('span', { klas: 'kal-dagbanner-naam', tekst: b.noot }) : null,
+        b.doel ? kn('kal-opnieuw kal-dagbanner-sprong', 'Naar ' + dagNaam(b.doel) + ' ' + dagMaand(b.doel, b.doel.slice(0, 4) !== iso.slice(0, 4)) + ' ›', {
+          'data-focus': 'sprong:' + b.doel, onclick: function () { s.scrollNaar = b.doel; s.toonKeuze = true; kies(b.doel); },
+        }) : null,
       ]),
     ]);
   }
@@ -365,7 +598,8 @@ import {
   function metaRegel(e) {
     var delen = [rubriekNaam(e.item.rubriek)];
     if (e.item.tijd) delen.push(e.item.tijd);
-    if (!isHeelFrankrijk(e.item.gebied)) delen.push(gebiedTekst(e.item.gebied));
+    if (e.regioLabel) delen.push(e.regioLabel);
+    else if (!isHeelFrankrijk(e.item.gebied)) delen.push(gebiedTekst(e.item.gebied));
     return delen.join(' · ');
   }
 
@@ -399,6 +633,13 @@ import {
     }
     var link = veiligeUrl(item.link);
     if (link) delen.push(h('p', {}, [externeLink(link, leesMeerTekst(link), 'kal-actie')]));
+    if (item.soort !== 'banner' && item.soort !== 'mijlpaal') {
+      var voorlopig = item.status === 'te_verifieren' || item.datum_zeker === false;
+      var ics = API + '/api/afspraak?id=' + encodeURIComponent(item.id) + '&datum=' + gevonden.vk.van;
+      var knop = h('a', { klas: 'kal-actie kal-ics', href: ics, download: '', tekst: voorlopig ? 'Zet in mijn agenda (voorlopige datum)' : 'Zet in mijn agenda' });
+      delen.push(h('p', {}, [knop]));
+      delen.push(h('p', { klas: 'kal-ics-uitleg', tekst: 'Voegt deze ene afspraak eenmalig toe aan je agenda-app. Verandert de datum later, dan past je agenda zich niet vanzelf aan; met een abonnement (onderaan de kalender) wel.' }));
+    }
     return h('div', { klas: 'kal-detail', role: 'region', 'aria-label': 'Detail' }, delen);
   }
 
@@ -421,7 +662,7 @@ import {
 
   function inhoudVan(dag) {
     var alles = dagInhoud(Object.keys(s.items).map(function (id) { return s.items[id]; }), dag);
-    return { vandaag: filterPerRubriek(alles.vandaag, s.aan), looptOok: filterPerRubriek(alles.looptOok, s.aan) };
+    return { vandaag: filterOmgeving(filterPerRubriek(alles.vandaag, s.aan)), looptOok: filterOmgeving(filterPerRubriek(alles.looptOok, s.aan)) };
   }
 
   /** De items van één dagblok: eerst wat die dag begint, dan ingeklapt wat al liep (open als er verder niets is). */
@@ -435,7 +676,14 @@ import {
     }
     var vandaagLijst = inhoud.vandaag; var looptOok = inhoud.looptOok;
     if (!vandaagLijst.length && !looptOok.length) {
-      gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + ' op deze dag.' : 'Niets op deze dag.' }));
+      if (s.aan.length) {
+        gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: 'Niets in ' + aanNamen() + ' op deze dag.' }));
+        gebied.appendChild(kn('kal-opnieuw', 'Toon alle rubrieken', { 'data-focus': plek + ':alles:' + dag, onclick: function () { s.aan = []; teken(); } }));
+      } else if (maandMislukt(dag)) {
+        gebied.appendChild(melding('Deze dag kon niet worden geladen.'));
+      } else {
+        gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: 'Niets op deze dag.' }));
+      }
       return;
     }
     if (vandaagLijst.length && looptOok.length) gebied.appendChild(h('h4', { klas: 'kal-groep', tekst: dag === vandaag ? 'Vandaag' : 'Op deze dag' }));
@@ -458,7 +706,12 @@ import {
     var banner = dagBanner(s.gekozen);
     if (banner) gebied.appendChild(banner);
     gebied.appendChild(h('h3', { klas: 'kal-dagtitel', tekst: dagLabel(s.gekozen) }));
+    zorgVerhalen(s.gekozen);
+    var verhaal = verhaalBlok(s.gekozen);
+    if (verhaal) gebied.appendChild(verhaal);
     vulDagblok(gebied, s.gekozen, inhoudVan(s.gekozen), 'dag');
+    var gesprek = gesprekBlok(s.gekozen);
+    if (gesprek) gebied.appendChild(gesprek);
     return gebied;
   }
 
@@ -468,11 +721,16 @@ import {
     var gebied = h('div', { klas: 'kal-lijst' });
     for (var d = p.start; d <= p.eind; d = plus(d, 1)) {
       var inhoud = inhoudVan(d);
-      if (!inhoud.vandaag.length && d !== toch && !(d === p.start && inhoud.looptOok.length)) continue;
+      if (!inhoud.vandaag.length && d !== toch && !(d === p.start && inhoud.looptOok.length) && !(verhaalVan(d) && verhaalVan(d).primair)) continue;
       var banner = dagBanner(d);
       if (banner) gebied.appendChild(banner);
       gebied.appendChild(dagKop(d));
+      zorgVerhalen(d);
+      var vb = verhaalBlok(d);
+      if (vb) gebied.appendChild(vb);
       vulDagblok(gebied, d, inhoud, 'lijst');
+      var gb = d === s.gekozen ? gesprekBlok(d) : null;
+      if (gb) gebied.appendChild(gb);
     }
     if (!gebied.firstChild) gebied.appendChild(h('p', { klas: 'kal-leeg', tekst: s.aan.length ? 'Niets in ' + aanNamen() + (p.soort === 'maand' ? ' in deze maand.' : ' op deze dagen.') : (p.soort === 'maand' ? 'Niets in deze maand.' : 'Niets op deze dagen.') }));
     return gebied;
@@ -494,6 +752,12 @@ import {
     ]);
   }
 
+  /** Is het venster waarin deze dag valt niet geladen (fout) en ook door geen ander venster gedekt? */
+  function maandMislukt(dag) {
+    if (gedekt(dag, dag)) return false;
+    return Object.keys(s.fouten).some(function (k) { var d = k.split('|'); return s.fouten[k] && d[0] <= dag && d[1] >= dag; });
+  }
+
   function agendaRegel() {
     var regels = [h('li', {}, [externeLink(API + '/ical/alles.ics', 'Hele kalender', 'kal-link')])];
     s.rubrieken.forEach(function (r) {
@@ -501,9 +765,25 @@ import {
     });
     return h('div', { klas: 'kal-abo' }, [
       h('p', { klas: 'kal-abo-kop', tekst: 'Zet een rubriek in je eigen agenda' }),
-      h('p', { klas: 'kal-abo-uitleg', tekst: 'Klik op een rubriek en je agenda-app vraagt of je de kalender wilt toevoegen. De agenda werkt zichzelf daarna bij.' }),
+      h('p', { klas: 'kal-abo-uitleg', tekst: 'Abonneren: klik op een rubriek en je agenda-app vraagt of je de kalender wilt toevoegen. Een agenda-app die abonnementen ondersteunt, haalt wijzigingen daarna zelf op. Wil je één afspraak toevoegen, open die dan en kies Zet in mijn agenda.' }),
       h('ul', { klas: 'kal-abo-lijst' }, regels),
+      abonnementAdres(),
     ]);
+  }
+
+  /** Het abonnementsadres om te kopiëren, voor agenda-apps die een adres vragen (Google Agenda: Via URL). */
+  function abonnementAdres() {
+    var adres = (API || (window.location.protocol + '//' + window.location.host)) + '/ical/alles.ics';
+    var veld = h('input', { klas: 'kal-abo-adres', type: 'text', readonly: 'readonly', value: adres, 'aria-label': 'Abonnementsadres van de hele kalender', onfocus: function () { veld.select(); } });
+    var status = h('span', { klas: 'kal-abo-status', role: 'status' });
+    var knop = kn('kal-opnieuw', 'Kopieer adres', { onclick: function () {
+      function mis() { veld.focus(); veld.select(); status.textContent = 'Kopiëren lukte niet: het adres is geselecteerd, kopieer het zelf.'; }
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(adres).then(function () { status.textContent = 'Adres gekopieerd.'; }, mis);
+        else mis();
+      } catch (e) { mis(); }
+    } });
+    return h('div', { klas: 'kal-abo-kopie' }, [h('p', { klas: 'kal-abo-uitleg', tekst: 'Of kopieer het adres van de hele kalender:' }), veld, knop, status]);
   }
 
   var root = document.getElementById('kalender');
@@ -539,6 +819,7 @@ import {
       var p = periode();
       var perDag = verzamelPerDag(p);
       delen.push(schakelaar());
+      if (s.klaar) delen.push(omgevingBlok());
       if (s.klaar) delen.push(filterRij(perDag));
       delen.push(navigatie(p));
       if (!gedekt(p.start, p.eind)) {

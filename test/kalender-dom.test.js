@@ -21,7 +21,7 @@ let nr = 0;
 const wacht = () => new Promise((ok) => setImmediate(ok));
 async function uit() { for (let i = 0; i < 20; i++) await wacht(); }
 
-async function open({ adres = '/kalender', breedte = 1280, mislukt = () => false } = {}) {
+async function open({ adres = '/kalender', breedte = 1280, mislukt = () => false, verhalen = {}, geo = null, items = ITEMS } = {}) {
   mock.timers.reset();
   mock.timers.enable({ apis: ['Date'], now: Date.parse('2026-12-31T12:00:00Z') });
   const dom = new jsdom.JSDOM('<!doctype html><body><div id="kalender"></div></body>', { url: 'https://kalender.test' + adres });
@@ -34,7 +34,10 @@ async function open({ adres = '/kalender', breedte = 1280, mislukt = () => false
   globalThis.document = w.document;
   globalThis.fetch = async (url) => {
     if (mislukt(url)) return { ok: false, status: 500 };
-    return { ok: true, json: async () => (url.includes('rubrieken') ? [{ id: 'buiten', naam: 'Buiten', kleur: '#2f6b3d' }] : { items: structuredClone(ITEMS) }) };
+    if (url.includes('geo.api.gouv.fr')) { if (!geo) return { ok: false, status: 503 }; return { ok: true, json: async () => geo(url) }; }
+    if (url.includes('/api/departementen')) return { ok: true, json: async () => ({ centra: { 24: [44.95, 0.72], 47: [44.37, 0.46], 13: [43.54, 5.09] } }) };
+    if (url.includes('/api/verhalen')) { const m = /maand=(\d{4}-\d{2})/.exec(url)[1]; return { ok: true, json: async () => ({ maand: m, dagen: verhalen[m] ?? {} }) }; }
+    return { ok: true, json: async () => (url.includes('rubrieken') ? [{ id: 'buiten', naam: 'Buiten', kleur: '#2f6b3d' }] : { items: structuredClone(items) }) };
   };
   await import('../public/kalender/kalender.js?n=' + (nr += 1));
   await uit();
@@ -123,4 +126,102 @@ test('weergave Lijst: volledige lijst per dag zonder raster', { skip: overslaan 
   assert.ok(k.q('#kalender').classList.contains('kal-als-lijst'));
   assert.equal(k.q('.kal-rooster'), null);
   assert.ok(k.q('.kal-lijst .kal-rij'));
+});
+
+test('Zet in mijn agenda: de knop in het detail wijst naar precies dit voorkomen', { skip: overslaan }, async () => {
+  const k = await open({ adres: '/kalender?dag=2027-01-21', breedte: 390 });
+  const rij = k.alle('.kal-rij').find((r) => r.textContent.includes('Afspraak op de 21e'));
+  await k.klik(rij);
+  const a = k.q('a.kal-ics');
+  assert.ok(a, 'knop ontbreekt');
+  assert.equal(a.getAttribute('href'), '/api/afspraak?id=later&datum=2027-01-21');
+  assert.equal(a.textContent, 'Zet in mijn agenda');
+  assert.match(k.q('.kal-ics-uitleg').textContent, /eenmalig/);
+});
+
+test('abonnement: het adres staat in een kopieerbaar veld', { skip: overslaan }, async () => {
+  const k = await open({ adres: '/kalender', breedte: 1280 });
+  const veld = k.q('.kal-abo-adres');
+  assert.ok(veld);
+  assert.equal(veld.getAttribute('value'), 'https://kalender.test/ical/alles.ics');
+  assert.ok(k.knop('Kopieer adres'));
+});
+
+const VERHAAL = { primair: { id: 'verhaal-2027-01-06-driekoningen', kop: 'De galette des rois', opening: 'Wie de boon vindt, is koning.', tekst: 'Eerste alinea.\n\nTweede alinea.', bronnen: [{ houder: 'Testbron', url: 'https://voorbeeld.invalid/' }] }, ook: [] };
+for (const breedte of [1280, 390]) {
+  test(`Vandaag in Frankrijk: het dagverhaal staat in het dagblok, de rest achter Lees verder (${breedte})`, { skip: overslaan }, async () => {
+    const k = await open({ adres: '/kalender?dag=2027-01-06', breedte, verhalen: { '2027-01': { '2027-01-06': VERHAAL } } });
+    const vak = breedte > 700 ? '.kal-daglijst' : '.kal-lijst'; // beide worden gebouwd, CSS toont er één
+    const blok = k.q(vak + ' .kal-verhaal');
+    assert.ok(blok, 'geen verhaal');
+    assert.match(blok.textContent, /De galette des rois/);
+    assert.match(blok.textContent, /Wie de boon vindt/);
+    const meer = blok.querySelector('details');
+    assert.equal(meer.open, false);
+    assert.equal(meer.querySelectorAll('.kal-verhaal-alinea').length, 2);
+    assert.equal(k.alle(vak + ' .kal-verhaal').length, 1); // één keer in het zichtbare vak
+  });
+}
+test('zonder verhaal of bij een fout: geen leeg blok, de kalender werkt gewoon', { skip: overslaan }, async () => {
+  const k = await open({ adres: '/kalender?dag=2027-01-06', mislukt: (u) => u.includes('/api/verhalen') });
+  assert.equal(k.q('.kal-verhaal'), null);
+  assert.ok(k.q('.kal-daglijst'));
+});
+
+test('dagbanner met Morgen: knop naar de aangekondigde dag (5 januari leidt naar 6 januari)', { skip: overslaan }, async () => {
+  const k = await open({ adres: '/kalender?dag=2027-01-05', breedte: 1280 });
+  const stuur = async (data, origin = 'https://www.nederlanders.fr') => {
+    k.w.dispatchEvent(new k.w.MessageEvent('message', { data, origin, source: k.w.parent }));
+    await uit();
+  };
+  await stuur({ type: 'nlfr-dagbanner', dag: '2027-01-05', src: 'https://www.nederlanders.fr/dagbanners/driekoningen.svg', alt: 'Driekoningen', regel: 'Morgen · Driekoningen', naam: 'Driekoningen', doel: '2027-01-06' });
+  const knop = k.q('.kal-daglijst .kal-dagbanner-sprong');
+  assert.ok(knop, 'geen sprongknop');
+  assert.equal(knop.textContent, 'Naar woensdag 6 januari ›');
+  await k.klik(knop);
+  assert.ok(k.gekozen().includes('2027-01-06'));
+  assert.match(k.q('.kal-daglijst .kal-dagtitel').textContent, /6 januari/);
+  // een doel van buiten (andere herkomst) of ver weg wordt genegeerd
+  await stuur({ type: 'nlfr-dagbanner', dag: '2027-01-06', src: 'https://www.nederlanders.fr/dagbanners/x.svg', doel: '2027-05-01' });
+  assert.equal(k.q('.kal-daglijst .kal-dagbanner-sprong'), null);
+});
+
+const GEM = (nom, code, dep, lon, lat) => ({ nom, code, codeDepartement: dep, departement: { nom: dep }, region: { nom: 'Nouvelle-Aquitaine' }, centre: { type: 'Point', coordinates: [lon, lat] } });
+const REGIO_ITEMS = [
+  { id: 'belasting', titel: 'Belastingdag', rubriek: 'fiscaal', gebied: 'heel Frankrijk', voorkomens: [{ van: '2027-01-21', tot: '2027-01-21' }] },
+  { id: 'hier', titel: 'Boules in de Dordogne', rubriek: 'verenigingen', gebied: ['24'], voorkomens: [{ van: '2027-01-21', tot: '2027-01-21' }] },
+  { id: 'ver', titel: 'Feest in de Provence', rubriek: 'verenigingen', gebied: ['13'], voorkomens: [{ van: '2027-01-21', tot: '2027-01-21' }] },
+  { id: 'online', titel: 'Online praatje', rubriek: 'verenigingen', gebied: 'heel Frankrijk', link: 'https://meet.google.com/x', voorkomens: [{ van: '2027-01-21', tot: '2027-01-21' }] },
+  { id: 'onbekend', titel: 'Borrel ergens', rubriek: 'verenigingen', herkomst: 'verenigingen', gebied: 'heel Frankrijk', voorkomens: [{ van: '2027-01-21', tot: '2027-01-21' }] },
+];
+const titels = (k) => k.alle('.kal-daglijst .kal-rijtitel').map((e) => e.textContent).sort();
+
+test('Mijn omgeving: postcode met meer gemeenten, kiezen, straal, en terug naar Heel Frankrijk', { skip: overslaan }, async () => {
+  const k = await open({ adres: '/kalender?dag=2027-01-21', items: REGIO_ITEMS, geo: (url) => (url.includes('codePostal=24200') ? [GEM('Sarlat-la-Canéda', '24520', '24', 1.22, 44.89), GEM('Saint-André-d\u0027Allas', '24387', '24', 1.15, 44.86)] : []) });
+  assert.equal(titels(k).length, 5);
+  const veld = k.q('.kal-omg-veld');
+  veld.value = '24200'; veld.dispatchEvent(new k.w.Event('input', { bubbles: true }));
+  await k.klik(k.knop('Zoek'));
+  assert.match(k.q('.kal-omg').textContent, /Kies de jouwe/);
+  await k.klik(k.alle('.kal-omg .kal-chip').find((b) => b.textContent.startsWith('Sarlat')));
+  assert.match(k.q('.kal-omg-plaats').textContent, /Sarlat-la-Canéda \(24200\)/);
+  assert.deepEqual(titels(k), ['Belastingdag', 'Boules in de Dordogne', 'Online praatje']); // landelijk blijft, ver weg en onbekend vallen weg
+  assert.match(k.q('.kal-daglijst').textContent, /In jouw departement/);
+  await k.klik(k.knop('Heel Frankrijk'));
+  assert.equal(titels(k).length, 5);
+  assert.ok(k.q('.kal-omg-veld'));
+});
+test('Mijn omgeving: onbekende plaats en een uitgevallen gemeentedienst laten de kalender intact', { skip: overslaan }, async () => {
+  const k = await open({ adres: '/kalender?dag=2027-01-21', items: REGIO_ITEMS, geo: () => [] });
+  const veld = k.q('.kal-omg-veld');
+  veld.value = 'Nergensdorp'; veld.dispatchEvent(new k.w.Event('input', { bubbles: true }));
+  await k.klik(k.knop('Zoek'));
+  assert.match(k.q('.kal-omg-melding').textContent, /vonden we niet/);
+  assert.equal(titels(k).length, 5);
+  const k2 = await open({ adres: '/kalender?dag=2027-01-21', items: REGIO_ITEMS, geo: null });
+  const v2 = k2.q('.kal-omg-veld');
+  v2.value = '24200'; v2.dispatchEvent(new k2.w.Event('input', { bubbles: true }));
+  await k2.klik(k2.knop('Zoek'));
+  assert.match(k2.q('.kal-omg-melding').textContent, /niet bereikbaar/);
+  assert.equal(titels(k2).length, 5);
 });

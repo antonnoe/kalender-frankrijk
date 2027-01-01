@@ -1,0 +1,28 @@
+# VOORBEELDBESTAND, ALLEEN VOOR DE OPMAAK. NOOIT IN data/verhalen ZETTEN.
+# De teksten zijn TESTGEGEVENS: de inhoud is niet tegen een bron gecontroleerd. Daarom staat elk verhaal op
+# status concept en begint elke kop met "TEST". Een concept komt nooit op de openbare kalender.
+# Controleren: node scripts/controleer-verhalen.js docs/voorbeelden/2027-05.yaml
+#
+# Vijf soorten: historische gebeurtenis, geboortedag, streektraditie, bezoekbare activiteit, nationale herdenking.
+# Een bezoekbare activiteit met een agenda-afspraak bestaat altijd uit TWEE delen: het verhaal hieronder (geen afspraak)
+# en een gewoon item in data/rubrieken (wel een afspraak, met Zet in mijn agenda). Zie docs/voorbeelden/rubriek/buiten.yaml.
+
+- id: verhaal-2027-05-21-lindbergh-le-bourget
+  datum: 2027-05-21
+  categorie: uitstapje
+  kop: "TEST Honderd jaar na de landing op Le Bourget"
+  opening: "TEST Een verhaal over een plek die je kunt bezoeken, met een losse agenda-afspraak die apart in de rubrieken staat."
+  tekst: |
+    TEST Het verhaal vertelt de geschiedenis. De bezoekbare activiteit zelf (datum, tijd, plaats, kosten) staat als
+    gewoon kalenderitem in data/rubrieken, met een eigen bron van de organisator. Dat item krijgt de knop Zet in mijn
+    agenda; dit verhaal niet. Het veld items legt de koppeling, zodat de kalender beide samen toont.
+
+    Noem nooit een openingstijd of prijs uit je hoofd: verwijs met vervolg naar de officiële pagina.
+  primair: ja
+  items: [test-voorbeeld-activiteit]
+  gebied: heel Frankrijk
+  plaats: {naam: "Le Bourget", insee: "93013", lat: 48.9346, lon: 2.4256}
+  jaartal: 1927
+  bronnen:
+    - {houder: "TEST bronhouder", url: "https://voorbeeld.invalid/le-bourget", geraadpleegd: 2026-12-31}
+  status: concept

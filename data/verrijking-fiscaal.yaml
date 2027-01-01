@@ -122,7 +122,14 @@ regels:
     feed: nederland
     aftellen: [30, 14, 7, 1]
     toon_in: [nieuwsbrief, pagina, infopoche]
-    tekst: Laatste dag voor de Nederlandse aangifte inkomstenbelasting, tenzij je uitstel hebt aangevraagd.
+    tekst: "Alleen als je van de Belastingdienst een aangiftebrief kreeg, bijvoorbeeld omdat je in Frankrijk woont en inkomen uit Nederland hebt (aangifte als buitenlands belastingplichtige): je aangifte moet vóór 1 mei binnen zijn. Kreeg je geen brief, dan geldt deze datum niet; zelf een aangifte doen om geld terug te krijgen mag tot 5 jaar terug. Wie in dit jaar emigreerde (M-aangifte) heeft tot 1 juli."
+    link: https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/buitenlands-belastingplichtig-hoe-doe-ik-aangifte-inkomstenbelasting
+  - patroon: Laatste dag om uitstel
+    feed: nederland
+    aftellen: [14, 7, 1]
+    toon_in: [nieuwsbrief, pagina, infopoche]
+    tekst: "Alleen met een aangiftebrief van de Belastingdienst: vraag vóór 1 mei uitstel aan als je de aangifte niet op tijd rond krijgt. Buitenlands belastingplichtigen krijgen dan uitstel tot 1 september."
+    link: https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/uitstel-aanvragen-belastingaangifte-buitenland-hoe-doe-ik-dat
   - patroon: uitstel|Voorlopige aanslag|M-formulier|M-aangifte
     feed: nederland
     aftellen: [14, 7, 1]

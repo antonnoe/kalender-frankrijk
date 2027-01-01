@@ -166,3 +166,73 @@ export function leesMeerTekst(u) {
   const naam = VERCEL_NAMEN[host];
   return naam ? 'Lees meer op ' + naam + ' ↗' : 'Lees meer ↗';
 }
+
+/* ---------- Mijn omgeving ----------
+ * De bezoeker kiest een gemeente (Franse postcode of plaatsnaam, opgezocht bij geo.api.gouv.fr). Alleen in het geheugen
+ * van de open pagina. De afstandsstraal raakt alleen uitjes met een plek (verenigingen, buiten, tradities); landelijke,
+ * Nederlandse en grensoverschrijdende verplichtingen blijven altijd zichtbaar. Een departementsmiddelpunt is geen
+ * plek van een evenement: daarom nooit een kilometergetal bij een item, alleen "in jouw departement" of "in de buurt".
+ */
+export const STRALEN = [25, 50, 100];
+const UITJES = ['verenigingen', 'buiten', 'genieten'];
+export const DEP_MARGE = 45;
+const ONLINE = /\b(online|google meet|zoom|webinar|teams)\b|meet\.google\.com|zoom\.us/i;
+
+/** Afstand hemelsbreed in km tussen twee [lat, lon]. */
+export function afstandKm(a, b) {
+  const r = Math.PI / 180;
+  const dLat = (b[0] - a[0]) * r; const dLon = (b[1] - a[1]) * r;
+  const x = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLon / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(x)));
+}
+
+/** Departementsnummers van een item, of [] als de plek onbekend is. */
+export function itemDepartementen(item) {
+  const g = Array.isArray(item.gebied) ? item.gebied : [];
+  const deps = g.filter((x) => /^(\d{2,3}|2[AB])$/.test(String(x))).map(String);
+  if (deps.length) return deps;
+  return Array.isArray(item.werkgebied) ? item.werkgebied.map(String) : [];
+}
+
+export function isOnline(item) { return ONLINE.test(`${item.titel ?? ''} ${item.tekst ?? ''} ${item.link ?? ''}`); }
+
+/**
+ * Hoort een item bij de gekozen omgeving? `keuze` = {dep, centrum: [lat, lon], straal} of null (Heel Frankrijk).
+ * `centra` = {dep: [lat, lon]} (middelpunten, alleen om buurdepartementen te schatten). Geeft {toon, label}.
+ */
+export function regioOordeel(item, keuze, centra = {}) {
+  if (!keuze) return { toon: true, label: null };
+  if (isOnline(item)) return { toon: true, label: 'Online' };
+  const deps = itemDepartementen(item);
+  const uitje = UITJES.includes(item.rubriek);
+  if (!deps.length) {
+    // een uitje zonder bekende plek staat alleen onder Heel Frankrijk; al het andere is landelijk en blijft
+    const verenigingZonderPlek = item.herkomst === 'verenigingen' || item.rubriek === 'verenigingen';
+    return verenigingZonderPlek ? { toon: false, label: null } : { toon: true, label: null };
+  }
+  if (deps.includes(keuze.dep)) return { toon: true, label: uitje ? 'In jouw departement' : 'Geldt in jouw departement' };
+  if (!uitje) return { toon: true, label: null }; // een regel met een eigen gebied verbergen we nooit
+  // Van een uitje kennen we alleen het departement. Het middelpunt van een departement ligt vaak 40 tot 60 km van de rand;
+  // daarom telt een buurdepartement mee als zijn middelpunt binnen straal + DEP_MARGE ligt. Een schatting, geen afstand.
+  const straal = keuze.straal || 50;
+  const buur = keuze.centrum && deps.some((d) => centra[d] && afstandKm(keuze.centrum, centra[d]) <= straal + DEP_MARGE);
+  return buur ? { toon: true, label: 'In een buurdepartement' } : { toon: false, label: null };
+}
+
+/** Departement uit een gemeente van geo.api.gouv.fr: de officiële code, nooit de eerste cijfers van de postcode. */
+export function gemeenteKeuze(g, postcode) {
+  if (!g || !g.code || !g.codeDepartement) return null;
+  const c = g.centre && Array.isArray(g.centre.coordinates) ? [g.centre.coordinates[1], g.centre.coordinates[0]] : null;
+  return {
+    naam: String(g.nom), insee: String(g.code), dep: String(g.codeDepartement), regio: g.region && g.region.nom ? String(g.region.nom) : null,
+    depNaam: g.departement && g.departement.nom ? String(g.departement.nom) : null, postcode: postcode ? String(postcode) : null, centrum: c,
+  };
+}
+
+/** Wat de bezoeker intypte: een postcode (5 cijfers, voorloopnul blijft) of een plaatsnaam. */
+export function omgevingVraag(invoer) {
+  const t = String(invoer ?? '').trim();
+  if (/^\d{5}$/.test(t)) return { soort: 'postcode', waarde: t };
+  if (t.length >= 2 && t.length <= 60 && /^[\p{L}' -]+$/u.test(t)) return { soort: 'naam', waarde: t };
+  return null;
+}

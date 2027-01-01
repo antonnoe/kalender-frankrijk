@@ -1,0 +1,27 @@
+# VOORBEELDBESTAND, ALLEEN VOOR DE OPMAAK. NOOIT IN data/verhalen ZETTEN.
+# De teksten zijn TESTGEGEVENS: de inhoud is niet tegen een bron gecontroleerd. Daarom staat elk verhaal op
+# status concept en begint elke kop met "TEST". Een concept komt nooit op de openbare kalender.
+# Controleren: node scripts/controleer-verhalen.js docs/voorbeelden/jaarlijks-04.yaml
+#
+# Vijf soorten: historische gebeurtenis, geboortedag, streektraditie, bezoekbare activiteit, nationale herdenking.
+# Een bezoekbare activiteit met een agenda-afspraak bestaat altijd uit TWEE delen: het verhaal hieronder (geen afspraak)
+# en een gewoon item in data/rubrieken (wel een afspraak, met Zet in mijn agenda). Zie docs/voorbeelden/rubriek/buiten.yaml.
+
+- id: verhaal-jaarlijks-04-14-christiaan-huygens
+  jaarlijks: "04-14"
+  categorie: geboortedag
+  kop: "TEST Een Hagenaar in de Académie des sciences"
+  opening: "TEST Een jaarlijks verhaal komt elk jaar op dezelfde dag terug, tot iemand het vervangt."
+  tekst: |
+    TEST Dit voorbeeld laat zien hoe een verhaal elk jaar opnieuw kan verschijnen met jaarlijks in plaats van datum.
+    Het verhaal hoort bij de geboortedag van een persoon met een aantoonbare band met Frankrijk. Vermeld jaartal,
+    plaats en wat de band met Frankrijk is. Een geboortedag is nooit een afspraak: er komt geen knop voor de agenda.
+
+    Een vaste datum (datum: 2027-04-14) gaat op die dag voor een jaarlijks verhaal. Zo kun je in een jubileumjaar
+    een ander verhaal plaatsen zonder het jaarlijkse te verwijderen.
+  primair: ja
+  gebied: heel Frankrijk
+  jaartal: 1629
+  bronnen:
+    - {houder: "TEST bronhouder", url: "https://voorbeeld.invalid/huygens", geraadpleegd: 2026-12-31}
+  status: concept

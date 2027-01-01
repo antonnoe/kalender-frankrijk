@@ -91,7 +91,9 @@ test('schoolvakanties: zones met dezelfde data gaan samen', () => {
   assert.equal(items.length, 2);
   assert.equal(items[0].titel, 'Herfstvakantie');
   assert.deepEqual(items[0].gebied, ['zone A', 'zone B', 'zone C']);
-  assert.deepEqual(items[0].wanneer, { type: 'periode', van: '2026-10-17', tot: '2026-11-02' });
+  // end_date van de bron (2 november) is de dag waarop de lessen weer beginnen: die is geen vakantiedag (audit 31-12-2026)
+  assert.deepEqual(items[0].wanneer, { type: 'periode', van: '2026-10-17', tot: '2026-11-01' });
+  assert.match(items[0].tekst, /tot en met zondag 1 november; de lessen beginnen weer op maandag 2 november/);
   assert.equal(items[1].titel, 'Voorjaarsvakantie zone C');
 });
 
@@ -182,4 +184,22 @@ test('Café Jeudi: /api/items en de agenda volgen de schakelaar live, en houden 
   assert.deepEqual(await dagen({ haal: async () => { throw new Error('weg'); } }), ['2027-01-07', '2027-01-14', '2027-01-21', '2027-01-28']);
   const ics = await routeLive('/ical/verenigingen.ics', {}, {}, { haal: haal(['2027-01-14']) });
   assert.match(ics.body, /EXDATE;TZID=Europe\/Paris:20270114T180000/);
+});
+
+test('verenigingsactiviteit "onder voorbehoud" is nooit bevestigd (DBCRA 12 januari)', async () => {
+  const { verenigingItems, ONDER_VOORBEHOUD } = await import('../lib/bronnen.js');
+  const data = { bijgewerkt: '2026-12-31', verenigingen: [{ id: 'dbcra', naam: 'DBCRA', afkorting: 'DBCRA', status: 'actief', events: [
+    { datum: '2027-01-12', titel: 'DBCRA Nieuwjaarsborrel (datum onder voorbehoud)', plaats: 'niet vermeld' },
+    { datum: '2027-01-14', titel: 'Nieuwjaarsreceptie', plaats: 'niet vermeld' },
+  ] }] };
+  const items = verenigingItems(data, '2026-12-31');
+  const borrel = items.find((i) => /borrel/i.test(i.titel));
+  const receptie = items.find((i) => /receptie/i.test(i.titel));
+  assert.equal(borrel.datum_zeker, false);
+  assert.notEqual(receptie.datum_zeker, false);
+  assert.ok(ONDER_VOORBEHOUD.test('Sous réserve'));
+  const { bouwEnkeleIcs } = await import('../lib/ical.js');
+  const ics = bouwEnkeleIcs(borrel, '2027-01-12', { stempel: '20261231T000000Z' });
+  assert.match(ics, /STATUS:TENTATIVE/);
+  assert.doesNotMatch(ics, /verwachte datum/);
 });

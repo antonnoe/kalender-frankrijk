@@ -1,0 +1,268 @@
+# Maart 2027, verhalen die alleen in 2027 kloppen | concept, aangeleverd 2-1-2027.
+# Feiten nagelopen via zoekresultaten (WebSearch); de bronpagina's zelf zijn nog niet geopend. Eerst inhoudelijk
+# nakijken tegen de bron voordat de status naar gecontroleerd gaat.
+- id: verhaal-2027-03-04-parcoursup
+  datum: "2027-03-04"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: studie
+  kop: "Nog een week om je studiewensen in te vullen"
+  opening: "Heb je een kind of kleinkind in de terminale? Dan wordt het deze week spannend op Parcoursup."
+  tekst: |
+    Parcoursup is het landelijke platform waarop Franse scholieren zich aanmelden voor een vervolgopleiding na het lycée. In de winter maken ze een account aan en geven ze hun wensen op: een universitaire studie, een BTS, een voorbereidende klas en zo verder.
+
+    Volgens de kalender voor 2027 kunnen de wensen tot en met donderdag 11 maart worden opgegeven. Daarna volgt nog een periode om het dossier af te maken en de keuzes te bevestigen. Pas in het voorjaar komen de antwoorden van de opleidingen.
+
+    Kijk samen de kalender op Onisep na, zodat er geen datum wordt gemist. Voor wie in Nederland of België wil studeren, gelden weer andere aanmeldtermijnen.
+
+    Hoe hebben jullie die keuze thuis aangepakt? Deel één tip voor ouders en grootouders.
+  bronnen:
+    - houder: "Onisep"
+      titel: "Parcoursup 2027, calendrier et étapes de la procédure"
+      url: "https://www.onisep.fr/orientation/l-enseignement-superieur/parcoursup-2027/parcoursup-2027-calendrier-et-etapes-de-la-procedure"
+      geraadpleegd: "2027-01-02"
+  opmerking: "Nakijken: einddatum wensen 11 maart 2027 (dagbanner zegt hetzelfde)."
+  status: concept
+
+- id: verhaal-2027-03-05-kiezerslijst
+  datum: "2027-03-05"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: verkiezingen
+  kop: "Vandaag de laatste dag voor de kiezerslijst"
+  opening: "Heb je de Franse nationaliteit en wil je in april meestemmen? Dan moet je vandaag op de kiezerslijst staan."
+  tekst: |
+    Voor de presidentsverkiezing moet je ingeschreven zijn op de liste électorale van een gemeente. De termijn sluit op de zesde vrijdag voor de eerste ronde. Online kon het tot en met woensdag; op het gemeentehuis of per post kan het tot en met vandaag.
+
+    Twijfel je of je al ingeschreven bent? Op service-public.fr kun je je inschrijving en je stembureau nakijken.
+
+    Heb je alleen de Nederlandse of Belgische nationaliteit, dan stem je niet mee voor de president. Als Europeaan mag je wel stemmen bij de gemeenteraadsverkiezingen en de Europese verkiezingen in Frankrijk, op een aparte aanvullende lijst.
+
+    Weet jij welke verkiezingen jij in Frankrijk mag meedoen?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Inscription sur les listes électorales"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240?lang=fr"
+      geraadpleegd: "2027-01-02"
+    - houder: "Gouvernement"
+      titel: "Comment voter à la présidentielle 2027 ?"
+      url: "https://www.info.gouv.fr/public/index.php/actualite/comment-voter-a-la-presidentielle-2027"
+      geraadpleegd: "2027-01-02"
+  opmerking: "Nakijken: online tot en met woensdag 3 maart, mairie en post tot en met vrijdag 5 maart."
+  status: concept
+
+- id: verhaal-2027-03-07-fete-des-grands-meres
+  datum: "2027-03-07"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: omadag
+  items: ["fete-des-grands-meres"]
+  kop: "Een feestdag voor oma, bedacht door een koffiemerk"
+  opening: "Vandaag is het in Frankrijk fête des grands-mères. Kleinkinderen bellen, sturen een kaart of komen langs."
+  tekst: |
+    Anders dan Moederdag heeft deze dag geen lange geschiedenis. Hij werd in 1987 bedacht door het koffiemerk Café Grand’Mère, als reclame. Het idee sloeg aan en de dag verscheen op kalenders en in de winkels.
+
+    De datum is de eerste zondag van maart, dit jaar dus 7 maart. Bloemisten en bakkers spelen er graag op in. De Franse post biedt zelfs voorbeeldbrieven aan voor wie niet weet wat hij moet schrijven.
+
+    Een fête des grands-pères bestaat ook, in oktober, maar die is veel minder bekend.
+
+    Hoe noemen jouw kleinkinderen je: oma, mamie, bonne-maman of nog iets anders?
+  bronnen:
+    - houder: "Europe 1"
+      titel: "Fête des grands-mères : depuis quand célèbre-t-on les mamies en France ?"
+      url: "https://www.europe1.fr/societe/fete-des-grands-meres-depuis-quand-celebre-t-on-les-mamies-en-france-4233757"
+      geraadpleegd: "2027-01-02"
+    - houder: "La Poste"
+      titel: "Fête des grands-mères"
+      url: "https://www.laposte.fr/fetes-des-grands-meres"
+      geraadpleegd: "2027-01-02"
+  opmerking: "Nakijken: de fête des grands-pères in oktober."
+  status: concept
+
+- id: verhaal-2027-03-16-printemps-des-poetes
+  datum: "2027-03-16"
+  categorie: literatuur
+  primair: ja
+  kop: "Een maand lang gedichten in bibliotheek en op straat"
+  opening: "In heel Frankrijk loopt deze weken de Printemps des poètes, het grote poëziefeest van het voorjaar."
+  tekst: |
+    De Printemps des poètes bestaat sinds 1999. Elk jaar kiezen de organisatoren een thema, en bibliotheken, scholen, boekhandels en gemeenten doen mee met voordrachten, workshops en gedichten op onverwachte plekken. Volgens de aankondigingen loopt de editie van 2027 van 8 tot en met 31 maart.
+
+    Je hoeft geen kenner te zijn. Veel activiteiten zijn gratis en klein: een avond in de mediatheek, gedichten op de ramen van het gemeentehuis, kinderen die op school een vers voorlezen.
+
+    Kijk eens in het programma van je eigen bibliotheek of gemeente. Een Frans gedicht hardop lezen is bovendien een prima taaloefening.
+
+    Welk Frans gedicht ken jij uit je hoofd, al is het maar één regel?
+  bronnen:
+    - houder: "Livres Hebdo"
+      titel: "Le Printemps des poètes dévoile le thème de son édition 2027"
+      url: "https://www.livreshebdo.fr/article/le-printemps-des-poetes-devoile-le-theme-de-son-edition-2027"
+      geraadpleegd: "2027-01-02"
+    - houder: "Côte d’Azur France (comité régional de tourisme)"
+      titel: "Printemps des poètes, Saint-Paul-de-Vence, 8 mars 2027 tot 31 maart 2027"
+      url: "https://cotedazurfrance.fr/offres/printemps-des-poetes-saint-paul-de-vence-fr-6865644/"
+      geraadpleegd: "2027-01-02"
+  opmerking: "Nakijken: data van de landelijke editie 2027 en het beginjaar 1999, bij voorkeur op de site van de organisatie."
+  status: concept
+
+- id: verhaal-2027-03-17-kiescollege
+  datum: "2027-03-17"
+  categorie: nederlandse-sporen
+  primair: ja
+  banner: verkiezingen
+  kop: "Stemmen vanuit Frankrijk voor de Eerste Kamer"
+  opening: "Vandaag zijn in Nederland verkiezingen voor provincies en waterschappen. Ook Nederlanders in Frankrijk kunnen iets kiezen."
+  tekst: |
+    Wie buiten Nederland woont, stemt niet voor de Provinciale Staten of de waterschappen. Sinds 2023 is er wel het kiescollege niet-ingezetenen. Dat college kiezen Nederlanders in het buitenland op dezelfde dag als de provinciale verkiezingen.
+
+    Het kiescollege stemt daarna, samen met de Provinciale Staten, mee bij de verkiezing van de Eerste Kamer. Zo hebben Nederlanders buiten Nederland ook invloed op de samenstelling van de senaat.
+
+    Om te stemmen moet je geregistreerd zijn als kiezer buiten Nederland. Dat regel je bij de gemeente Den Haag; daar vind je ook de termijnen en hoe je per brief stemt.
+
+    Heb jij je al eens geregistreerd als kiezer in het buitenland? Hoe verliep het stemmen per post?
+  bronnen:
+    - houder: "Nederland Wereldwijd"
+      titel: "Stemmen kiescollege niet-ingezetenen voor de Eerste Kamer"
+      url: "https://www.nederlandwereldwijd.nl/stemmen-buitenland/stemmen-kiescollege-niet-ingezetenen-voor-de-eerste-kamer"
+      geraadpleegd: "2027-01-02"
+    - houder: "Gemeente Den Haag"
+      titel: "Verkiezing kiescollege niet-ingezetenen voor de Eerste Kamer"
+      url: "https://www.denhaag.nl/nl/verkiezingen/kiezers-buiten-nederland/verkiezing-kiescollege-niet-ingezetenen-voor-de-eerste-kamer/"
+      geraadpleegd: "2027-01-02"
+  opmerking: "Nakijken: verkiezingsdag 17 maart 2027 (kalenderitem staat nog op te verifiëren)."
+  status: concept
+
+- id: verhaal-2027-03-20-lente
+  datum: "2027-03-20"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: lente
+  items: ["begin-lente"]
+  kop: "Vandaag zijn dag en nacht ongeveer even lang"
+  opening: "Vandaag begint volgens de sterrenkundigen de lente. Het moment heet de équinoxe de printemps."
+  tekst: |
+    Bij de equinox staat de zon recht boven de evenaar. Overal op aarde duren dag en nacht dan ongeveer twaalf uur. Vanaf nu worden de dagen op het noordelijk halfrond langer dan de nachten, tot de langste dag in juni.
+
+    De datum schuift een beetje. Meestal valt het begin van de lente op 20 maart, soms op 21 maart. Dat komt doordat een jaar niet precies 365 dagen duurt en de schrikkeldag dat telkens rechtzet.
+
+    Meteorologen rekenen anders. Voor hen begon de lente al op 1 maart, omdat ze met hele maanden werken.
+
+    Waaraan merk jij dat de lente echt begint: de eerste zwaluw, bloesem in de boomgaard of de eerste koffie buiten?
+  bronnen:
+    - houder: "Espace pour la vie, Planétarium Rio Tinto Alcan"
+      titel: "Équinoxes et solstices"
+      url: "https://espacepourlavie.ca/equinoxes-et-solstices?mode=liste"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-03-26-goede-vrijdag-elzas
+  datum: "2027-03-26"
+  categorie: streektraditie
+  primair: ja
+  banner: alsace
+  gebied: Elzas-Moezel
+  items: ["elzas-moezel-goede-vrijdag"]
+  kop: "Goede Vrijdag: vrij in de Elzas, werken in Lyon"
+  opening: "In de Elzas en de Moselle is vandaag een vrije dag. In de rest van Frankrijk is het een gewone werkdag."
+  tekst: |
+    Dat verschil komt uit de geschiedenis. De Elzas en de Moselle hoorden van 1871 tot 1918 bij Duitsland. Toen ze weer Frans werden, bleef een deel van de oude regels gelden: het droit local.
+
+    Daarom kennen de departementen Bas-Rhin, Haut-Rhin en Moselle twee extra feestdagen: Goede Vrijdag en 26 december, de dag van Sint-Stefanus.
+
+    Werk je voor een bedrijf in de Elzas maar woon je net over de grens in de Vogezen? Kijk dan goed welke regels voor jouw werkplek gelden. Ook voor winkels, banken en overheidsloketten maakt het uit in welk departement ze staan.
+
+    Kende jij dit verschil al, of kwam je er pas achter toen de bakker dicht was?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Jours fériés et ponts dans le secteur privé"
+      url: "https://service-public.fr/particuliers/vosdroits/F2405?lang=en"
+      geraadpleegd: "2027-01-02"
+    - houder: "Europe 1"
+      titel: "Pourquoi le Vendredi saint est-il un jour férié en Alsace et en Moselle ?"
+      url: "https://www.europe1.fr/societe/pourquoi-le-vendredi-saint-est-il-un-jour-ferie-en-alsace-et-en-moselle-920215"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-03-27-zomertijd
+  datum: "2027-03-27"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: zomertijd
+  items: ["heure-ete"]
+  kop: "Vannacht verdwijnt er een uur"
+  opening: "In de nacht van zaterdag op zondag gaat de klok vooruit. Om twee uur is het ineens drie uur."
+  tekst: |
+    In de hele Europese Unie gaat de zomertijd in op de laatste zondag van maart, dit jaar 28 maart. Frankrijk, Nederland en België schuiven dus precies tegelijk. De wintertijd komt terug op de laatste zondag van oktober.
+
+    Frankrijk voerde de zomertijd opnieuw in in 1976, na de oliecrisis. Het idee was dat mensen ’s avonds langer licht zouden hebben en minder energie verbruikten.
+
+    Telefoons en computers passen zich meestal vanzelf aan. De klok in de auto, op de oven of van de verwarming vaak niet. Loop ze zondagochtend even langs.
+
+    Welke klok vergeet jij altijd te verzetten?
+  bronnen:
+    - houder: "Vie-publique.fr"
+      titel: "Heure d’hiver : 5 questions sur le changement d’heure"
+      url: "https://www.vie-publique.fr/questions-reponses/271194-heure-dhiver-5-questions-sur-le-changement-dheure"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service-Public.fr"
+      titel: "Changement d’heure"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A18820?lang=fr"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-03-28-cloches-de-paques
+  datum: "2027-03-28"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: pasen
+  items: ["eerste-paasdag"]
+  kop: "In Frankrijk brengen de klokken de paaseieren"
+  opening: "Vrolijk Pasen! In Nederland verstopt de paashaas de eieren. In een groot deel van Frankrijk doen de klokken dat."
+  tekst: |
+    Volgens de traditie zwijgen de kerkklokken van Witte Donderdag tot Pasen. Aan kinderen wordt verteld dat de klokken in die dagen naar Rome vliegen. Op paaszondag komen ze terug en laten onderweg chocolade eieren, klokjes en vissen in de tuin vallen.
+
+    Daarom zie je in Franse chocolaterieën niet alleen hazen, maar ook klokken met vleugels en een strik. In de Elzas en delen van het oosten brengt wel de paashaas de eieren, net als in Nederland en Duitsland.
+
+    Op paaszondag eten veel Franse families lamsvlees, vaak een gigot d’agneau.
+
+    Wie zoekt bij jou thuis de eieren: de kleinkinderen, of ben je zelf nog fanatiek?
+  bronnen:
+    - houder: "La Libre Belgique"
+      titel: "Oeufs, lapins, cloches, agneaux, chocolat : d’où viennent les traditions de Pâques ?"
+      url: "https://www.lalibre.be/lifestyle/2024/03/31/oeufs-lapins-cloches-agneaux-chocolat-dou-viennent-les-traditions-de-paques-CYRNHSOFXRAVNANBFLW2TKH5J4/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Aleteia"
+      titel: "Les cloches peuvent-elles sonner pendant la semaine sainte ?"
+      url: "https://fr.aleteia.org/2018/03/26/les-cloches-peuvent-elles-sonner-pendant-la-semaine-sainte/"
+      geraadpleegd: "2027-01-02"
+  opmerking: "Nakijken: paashaas in de Elzas."
+  status: concept
+
+- id: verhaal-2027-03-29-omelet-bessieres
+  datum: "2027-03-29"
+  categorie: streektraditie
+  primair: ja
+  banner: pasen
+  gebied: ["31"]
+  items: ["feestdag-2027-03-29-lundi-de-paques"]
+  kop: "Een omelet van vijftienduizend eieren"
+  opening: "Op paasmaandag kookt het dorp Bessières, bij Toulouse, een reuzenomelet op het plein."
+  tekst: |
+    Paasmaandag is in heel Frankrijk een vrije dag. In Bessières, in de Haute-Garonne, is het ook de dag van de omelette géante. Leden van een broederschap breken duizenden eieren en bakken ze in een enorme pan boven een houtvuur. Met lange roerstokken wordt de omelet omgeschept.
+
+    Volgens de berichtgeving gaan er ongeveer vijftienduizend eieren in. Daarna eet het dorp, samen met de bezoekers, van de omelet.
+
+    De traditie wordt in verband gebracht met een oud verhaal over Napoleon, die in de streek een omelet gegeten zou hebben. Of dat echt gebeurd is, weet niemand zeker.
+
+    Kent jouw streek ook een eigen gerecht of feest op paasmaandag?
+  bronnen:
+    - houder: "National Geographic"
+      titel: "Experience the festival of the giant omelette"
+      url: "https://www.nationalgeographic.com/travel/article/experience-the-festival-of-the-giant-omelette"
+      geraadpleegd: "2027-01-02"
+    - houder: "The Local France"
+      titel: "15,000 eggs smashed for France’s giant Easter omelette"
+      url: "https://www.thelocal.com/20160329/15000-eggs-smashed-for-frances-giant-easter-omelette"
+      geraadpleegd: "2027-01-02"
+  opmerking: "Nakijken: of de omelet in 2027 op paasmaandag doorgaat; het Napoleonverhaal."
+  status: concept

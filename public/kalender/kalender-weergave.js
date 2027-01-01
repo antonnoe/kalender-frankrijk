@@ -5,6 +5,8 @@
  * Alle datums zijn tekst JJJJ-MM-DD en worden in UTC berekend, zodat zomertijd niets verstoort.
  */
 
+import { DEPARTEMENTEN } from './departementen.js';
+
 export function pad(n) { return (n < 10 ? '0' : '') + n; }
 export function maakIso(j, m, d) { return j + '-' + pad(m) + '-' + pad(d); }
 export function lees(iso) { return { j: +iso.slice(0, 4), m: +iso.slice(5, 7), d: +iso.slice(8, 10) }; }
@@ -192,6 +194,22 @@ export function itemDepartementen(item) {
   const deps = g.filter((x) => /^(\d{2,3}|2[AB])$/.test(String(x))).map(String);
   if (deps.length) return deps;
   return Array.isArray(item.werkgebied) ? item.werkgebied.map(String) : [];
+}
+
+/**
+ * Leesbare tekst voor het gebied in de metaregel, alleen weergave: een departementsnummer
+ * wordt "Côte-d'Or (21)", een onbekend nummer of andere tekst blijft zoals het is.
+ */
+export function depNaam(waarde) {
+  const t = String(waarde ?? '').trim();
+  const naam = Object.prototype.hasOwnProperty.call(DEPARTEMENTEN, t) ? DEPARTEMENTEN[t] : null;
+  return naam ? `${naam} (${t})` : t;
+}
+
+export function gebiedWeergave(gebied) {
+  const lijst = Array.isArray(gebied) ? gebied : [gebied];
+  const t = lijst.map(depNaam).filter(Boolean).join(', ');
+  return t || 'heel Frankrijk';
 }
 
 export function isOnline(item) { return ONLINE.test(`${item.titel ?? ''} ${item.tekst ?? ''} ${item.link ?? ''}`); }

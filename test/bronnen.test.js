@@ -185,3 +185,21 @@ test('Café Jeudi: /api/items en de agenda volgen de schakelaar live, en houden 
   const ics = await routeLive('/ical/verenigingen.ics', {}, {}, { haal: haal(['2027-01-14']) });
   assert.match(ics.body, /EXDATE;TZID=Europe\/Paris:20270114T180000/);
 });
+
+test('verenigingsactiviteit "onder voorbehoud" is nooit bevestigd (DBCRA 12 januari)', async () => {
+  const { verenigingItems, ONDER_VOORBEHOUD } = await import('../lib/bronnen.js');
+  const data = { bijgewerkt: '2026-12-31', verenigingen: [{ id: 'dbcra', naam: 'DBCRA', afkorting: 'DBCRA', status: 'actief', events: [
+    { datum: '2027-01-12', titel: 'DBCRA Nieuwjaarsborrel (datum onder voorbehoud)', plaats: 'niet vermeld' },
+    { datum: '2027-01-14', titel: 'Nieuwjaarsreceptie', plaats: 'niet vermeld' },
+  ] }] };
+  const items = verenigingItems(data, '2026-12-31');
+  const borrel = items.find((i) => /borrel/i.test(i.titel));
+  const receptie = items.find((i) => /receptie/i.test(i.titel));
+  assert.equal(borrel.datum_zeker, false);
+  assert.notEqual(receptie.datum_zeker, false);
+  assert.ok(ONDER_VOORBEHOUD.test('Sous réserve'));
+  const { bouwEnkeleIcs } = await import('../lib/ical.js');
+  const ics = bouwEnkeleIcs(borrel, '2027-01-12', { stempel: '20261231T000000Z' });
+  assert.match(ics, /STATUS:TENTATIVE/);
+  assert.doesNotMatch(ics, /verwachte datum/);
+});

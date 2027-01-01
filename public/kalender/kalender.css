@@ -211,4 +211,6 @@ a.kal-actie:hover { background: #244f2e; }
 .kal-gesprek-knop:hover { background: #660000; }
 .kal-gesprek-knop:focus-visible { outline: 3px solid #1a4fd6; outline-offset: 2px; }
 .kal-gesprek-meta { margin: calc(4px * var(--kal-s)) 0 calc(8px * var(--kal-s)); font-size: calc(15px * var(--kal-s)); color: #5c5c5c; }
-.kal-gesprek .kal-link { display: inline-flex; align-items: center; min-height: calc(44px * var(--kal-s)); }
+.kal-gesprek .kal-link { display: inline-flex; align-items: center; min-height: calc(48px * var(--kal-s)); }
+button.kal-gesprek-knop { border: 0; cursor: pointer; font-family: inherit; }
+.kal-gesprek-ander { font-size: calc(15px * var(--kal-s)); }

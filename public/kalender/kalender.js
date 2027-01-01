@@ -353,70 +353,104 @@ import {
   /*
    * Proefmaand "van kalender naar forum" (akkoord eigenaar 1-1-2027, issue 19). Onder de gekozen dag: de slotvraag van het dagverhaal
    * en één actie van 48 px naar het forum, in hetzelfde venster (buiten dit kader). Leden beginnen zelf een gesprek; zodra er een
-   * goedgekeurd bericht over hetzelfde onderwerp (kalenderitem) is, wordt "Praat mee" de hoofdactie. Nooit een archiefselectie:
-   * de pagina eromheen geeft alleen berichten die een lid zelf aan dit item koppelde.
+   * goedgekeurd bericht over hetzelfde onderwerp is, wordt "Praat mee" de hoofdactie. Het onderwerp is het dagverhaal zelf; alleen een
+   * uitdrukkelijk gedeelde editie (zoals Volnay 2027) deelt een gesprek over meer dagen. Dat beslist de pagina eromheen, niet dit kader.
+   * Vier toestanden: bezig, leeg (knop om te beginnen), gesprek (Praat mee) en fout ("Opnieuw proberen", geen startknop: zo ontstaan
+   * geen dubbele gesprekken als het forum even niet antwoordt). Alleen in Nederlanders.fr wordt naar gesprekken gevraagd; elders
+   * (InfoPoche, Infofrankrijk, los) is er geen forum om te vragen en staat gewoon de knop.
    */
   var ouderHerkomst = null;
+  var ouderRegio = null; /* regio van de pagina eromheen (bezoeker kwam van een regiopagina), gaat mee naar het formulier */
+  var WACHT_MS = 6000;
   function alineasVan(t) { return String(t || '').split(/\n\s*\n/).map(function (a) { return a.replace(/\s+/g, ' ').trim(); }).filter(Boolean); }
   function heeftGesprek(v) { return !!(v && v.vervolg && veiligeUrl(v.vervolg.url) && alineasVan(v.tekst).length > 1); }
+  function nlfrOuder() {
+    if (window.parent === window) return null;
+    if (ouderHerkomst) return ouderHerkomst;
+    var o = null;
+    try { if (location.ancestorOrigins && location.ancestorOrigins.length) o = location.ancestorOrigins[0]; } catch (e) { /* niet overal */ }
+    if (!o) { try { o = new URL(document.referrer).origin; } catch (e) { o = null; } }
+    return o && bannerHerkomst(o) ? o : null;
+  }
   function forumUrl(u) {
     var url = new URL(u);
+    var ouder = nlfrOuder();
     /* in een testversie van nlfr-v2 blijft de bezoeker in die testversie */
-    if (url.origin === 'https://www.nederlanders.fr' && ouderHerkomst && PROEF_HERKOMST.test(ouderHerkomst)) url = new URL(url.pathname + url.search, ouderHerkomst);
+    if (url.origin === 'https://www.nederlanders.fr' && ouder && PROEF_HERKOMST.test(ouder)) url = new URL(url.pathname + url.search, ouder);
     return url;
   }
+  function geldigId(x) { return typeof x === 'string' && /^[a-z0-9][a-z0-9-]{2,99}$/.test(x); }
   function nieuwUrl(v, dag) {
     try {
       var url = forumUrl(v.vervolg.url);
       if (url.pathname === '/nieuw') {
+        url.searchParams.delete('item');
         url.searchParams.set('dag', dag);
-        var item = (v.items || []).filter(function (i) { return typeof i === 'string' && /^[a-z0-9][a-z0-9-]{2,99}$/.test(i); })[0];
-        if (item) url.searchParams.set('item', item);
+        if (geldigId(v.id)) url.searchParams.set('verhaal', v.id);
+        if (ouderRegio && !url.searchParams.get('regio')) url.searchParams.set('regio', ouderRegio);
       }
       return url.href;
     } catch (e) { return v.vervolg.url; }
   }
-  function onderwerpSleutel(v) { return (v.items || []).slice(0, 5).join('|'); }
-  function vraagGesprekken(v) {
-    var k = onderwerpSleutel(v);
-    if (!k || window.parent === window || s.gesprekken[k]) return;
-    s.gesprekken[k] = 'bezig';
-    try { window.parent.postMessage({ type: 'kalender-gesprekken-vraag', sleutel: k, items: (v.items || []).slice(0, 5) }, '*'); } catch (e) { /* werkt ook zonder */ }
+  function gesprekSleutel(v, dag) { return dag + '|' + (v.id || ''); }
+  function vraagGesprekken(v, dag, opnieuw) {
+    var k = gesprekSleutel(v, dag);
+    var ouder = nlfrOuder();
+    if (!ouder || !geldigId(v.id)) return;
+    var nu = s.gesprekken[k];
+    if (nu && !opnieuw) return;
+    s.gesprekken[k] = { stand: 'bezig' };
+    try { window.parent.postMessage({ type: 'kalender-gesprekken-vraag', sleutel: k, dag: dag, verhaal: v.id }, ouder); } catch (e) { s.gesprekken[k] = { stand: 'fout' }; return; }
+    setTimeout(function () {
+      var st = s.gesprekken[k];
+      if (st && st.stand === 'bezig') { s.gesprekken[k] = { stand: 'fout' }; if (s.klaar) teken(); }
+    }, WACHT_MS);
   }
   function gesprekBlok(dag) {
     var d = verhaalVan(dag);
     var v = d && d.primair;
     if (!heeftGesprek(v)) return null;
-    vraagGesprekken(v);
+    vraagGesprekken(v, dag, false);
     var alineas = alineasVan(v.tekst);
-    var lijst = s.gesprekken[onderwerpSleutel(v)];
-    lijst = Array.isArray(lijst) ? lijst : [];
-    var kids = [
-      h('p', { klas: 'kal-gesprek-label', tekst: 'Praat mee op het forum' }),
-      h('p', { klas: 'kal-gesprek-vraag', tekst: alineas[alineas.length - 1] }),
-    ];
-    if (lijst.length) {
+    var st = nlfrOuder() && geldigId(v.id) ? (s.gesprekken[gesprekSleutel(v, dag)] || { stand: 'bezig' }) : { stand: 'leeg' };
+    var lijst = st.stand === 'klaar' ? st.lijst : [];
+    var kids = [];
+    if (lijst.length) kids.push(h('p', { klas: 'kal-gesprek-label', tekst: 'Praat mee op het forum' }));
+    kids.push(h('p', { klas: 'kal-gesprek-vraag', tekst: alineas[alineas.length - 1] }));
+    if (st.stand === 'bezig') {
+      kids.push(h('p', { klas: 'kal-gesprek-meta', role: 'status', tekst: 'Gesprekken op het forum worden opgehaald…' }));
+    } else if (st.stand === 'fout') {
+      kids.push(h('p', { klas: 'kal-gesprek-meta', role: 'status', tekst: 'We kunnen de gesprekken nu niet ophalen.' }));
+      var knop = h('button', { klas: 'kal-gesprek-knop', type: 'button', tekst: 'Opnieuw proberen' });
+      knop.addEventListener('click', function () { vraagGesprekken(v, dag, true); teken(); });
+      kids.push(knop);
+    } else if (lijst.length) {
       var g = lijst[0];
       kids.push(h('a', { klas: 'kal-gesprek-knop', href: g.url, target: '_top', tekst: 'Praat mee: ' + g.titel }));
       kids.push(h('p', { klas: 'kal-gesprek-meta', tekst: g.reacties === 1 ? '1 reactie' : g.reacties + ' reacties' }));
       lijst.slice(1).forEach(function (x) { kids.push(h('p', {}, [h('a', { klas: 'kal-link', href: x.url, target: '_top', tekst: x.titel })])); });
-      kids.push(h('p', {}, [h('a', { klas: 'kal-link', href: nieuwUrl(v, dag), target: '_top', tekst: 'Of begin een nieuw gesprek' })]));
+      kids.push(h('p', {}, [h('a', { klas: 'kal-link kal-gesprek-ander', href: nieuwUrl(v, dag), target: '_top', tekst: 'Begin een ander gesprek' })]));
     } else {
       kids.push(h('a', { klas: 'kal-gesprek-knop', href: nieuwUrl(v, dag), target: '_top', tekst: schoon(v.vervolg.tekst) }));
     }
-    return h('section', { klas: 'kal-gesprek', 'aria-label': 'Praat mee op het forum' }, kids);
+    return h('section', { klas: 'kal-gesprek', 'aria-label': 'Naar het forum' }, kids);
   }
   window.addEventListener('message', function (ev) {
     var d = ev.data;
     if (window.parent === window || ev.source !== window.parent || !bannerHerkomst(ev.origin) || !d) return;
     ouderHerkomst = ev.origin;
-    if (d.type === 'nlfr-gesprekken' && typeof d.sleutel === 'string') {
-      var lijst = d.mis || !Array.isArray(d.gesprekken) ? [] : d.gesprekken.filter(function (g) {
+    if (d.type === 'nlfr-context') {
+      ouderRegio = typeof d.regio === 'string' && /^[a-z0-9-]{2,60}$/.test(d.regio) ? d.regio : null;
+      if (s.klaar) teken();
+    }
+    if (d.type === 'nlfr-gesprekken' && typeof d.sleutel === 'string' && s.gesprekken[d.sleutel]) {
+      if (d.mis || !Array.isArray(d.gesprekken)) { s.gesprekken[d.sleutel] = { stand: 'fout' }; if (s.klaar) teken(); return; }
+      var lijst = d.gesprekken.filter(function (g) {
         return g && typeof g.titel === 'string' && typeof g.url === 'string' && /^\/bericht\/[A-Za-z0-9-]{1,120}$/.test(g.url);
       }).slice(0, 3).map(function (g) {
         return { titel: schoon(g.titel).slice(0, 140), url: ev.origin + g.url, reacties: typeof g.reacties === 'number' && g.reacties >= 0 ? Math.floor(g.reacties) : 0 };
       });
-      s.gesprekken[d.sleutel] = lijst;
+      s.gesprekken[d.sleutel] = { stand: 'klaar', lijst: lijst };
       if (s.klaar) teken();
     }
     /* besloten proefverhalen: alleen van een testversie van nlfr-v2 (achter de inlog van Vercel), nooit van de echte site */

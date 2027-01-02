@@ -1,0 +1,551 @@
+# Juni, verhalen die elk jaar op dezelfde dag kloppen | concept, aangeleverd 2-1-2027.
+# Elke bron is met curl opgehaald en gelezen op 2-1-2027; feiten die de gelezen bronnen niet dragen zijn weggelaten.
+# fr.wikipedia was die dag niet bereikbaar (te veel verzoeken); waar nodig is en.wikipedia of een officiële bron gebruikt.
+# Status concept tot de eigenaar akkoord geeft.
+- id: verhaal-jaarlijks-06-02-giverny-waterlelies
+  jaarlijks: "06-02"
+  categorie: kunst
+  primair: ja
+  banner: haute-normandie
+  plaats: {naam: "Giverny", insee: "27285"}
+  kop: "Monet kocht zijn waterlelies uit een catalogus"
+  opening: "De beroemdste vijver van Frankrijk ligt in Giverny, in Normandië. Claude Monet groef hem zelf, en koos de bloemen op de gok."
+  tekst: |
+    Monet woonde van 1883 tot zijn dood in 1926 in Giverny. In 1893 kocht hij een stuk grond aan de overkant van de spoorlijn en leidde hij een zijarm van de Epte om. Zo ontstond de vijver die hij zijn jardin d'eau noemde.
+
+    Er kwam een Japanse brug over, die hij groen schilderde in plaats van het gebruikelijke rood. In het water zette hij waterlelies. Later vertelde hij dat hij ze uit een catalogus had gekozen, "au petit bonheur", zomaar. Een tuinman was er voltijds mee bezig en haalde elk dood blad weg.
+
+    Vanaf 1897 schilderde hij de Nymphéas. De grote doeken hangen nu in het Musée de l'Orangerie in Parijs. Ook de Hollandse grachten waren trouwens een geliefd onderwerp: Monet hield van spiegelingen in water.
+
+    Ben jij al eens in Giverny geweest? Welk seizoen vond je het mooist?
+  vervolg:
+    tekst: "Openingstijden en kaartjes op de site van Maison et jardins Claude Monet"
+    url: "https://claudemonetgiverny.fr/informations-pratiques/"
+  bronnen:
+    - houder: "Maison et jardins Claude Monet, Giverny"
+      titel: "Le bassin aux nymphéas"
+      url: "https://claudemonetgiverny.fr/decouvrir/le-bassin-aux-nympheas/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Atout France (France.fr)"
+      titel: "Fondation Monet à Giverny, la maison du peintre"
+      url: "https://www.france.fr/fr/article/fondation-monet-giverny-maison/"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-03-debroussaillement
+  jaarlijks: "06-03"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  items: [debroussaillement, bosbrandseizoen]
+  kop: "Vijftig meter rond je huis: kort houden tegen bosbrand"
+  opening: "Woon je dicht bij bos of garrigue? Dan moet je in veel gemeenten de begroeiing rond je huis kort houden. Nu is het moment voor het onderhoud."
+  tekst: |
+    In het Frans heet het débroussaillement: de begroeiing rond je huis verminderen, zodat een bosbrand minder fel wordt en minder snel overslaat. Denk aan gras en struiken kort houden, takken snoeien en snoeiafval opruimen.
+
+    Of je dat moet, hangt af van waar je terrein ligt. De precieze regels staan in een arrêté van de prefect van je departement. Geldt de plicht voor jou, dan ben je als eigenaar verantwoordelijk voor een strook van minstens 50 meter rond je woning. Die kan doorlopen op het terrein van de buren. Daarvoor vraag je hun per aangetekende brief toegang.
+
+    Het grote kapwerk hoort in herfst en winter. Het bijhouden van een strook die al is vrijgemaakt, kan in het voorjaar en de zomer.
+
+    Weet jij of jouw huis in zo'n zone ligt?
+  vervolg:
+    tekst: "Lees op Service-Public.fr of de plicht voor jouw terrein geldt"
+    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33298"
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Dans quel cas le débroussaillement est-il obligatoire ?"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33298"
+      gewijzigd: "2025-01-07"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-05-hooikoorts-graspollen
+  jaarlijks: "06-05"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  items: [pollenseizoen]
+  kop: "Graspollen in de lucht: waarom je nu zo niest"
+  opening: "Na de bomen zijn nu de grassen aan de beurt. Wie hooikoorts heeft, merkt het op zonnige dagen."
+  tekst: |
+    Het pollenseizoen in Frankrijk volgt elk jaar ongeveer dezelfde volgorde. Eerst komen els en hazelaar, daarna de cipressen rond de Middellandse Zee en in april de berk. Vanaf mei volgen de grassen, de graminées. In augustus is het de beurt aan de ambrosia. Hoe het precies loopt, hangt af van het weer.
+
+    Volgens het Franse waarneemnetwerk RNSA is de hoeveelheid pollen in de lucht tussen 2000 en 2021 met bijna een derde gestegen. Bijna een op de drie Fransen heeft last van een allergie aan de luchtwegen.
+
+    Een eenvoudige tip van de overheid: spoel of borstel je haar voor het slapengaan, want pollen blijven erin hangen. Het RNSA publiceert elke week een kaart met het risico per departement.
+
+    Begint bij jou het niezen ook zodra het gras bloeit?
+  vervolg:
+    tekst: "Het risico op pollen per departement, bij het RNSA"
+    url: "https://www.pollens.fr/"
+  bronnen:
+    - houder: "Santé.fr"
+      titel: "À quelle période de l'année y a-t-il le plus de pollen dans l'air ?"
+      url: "https://www.sante.fr/quelle-periode-de-lannee-y-t-il-le-plus-de-pollen-dans-lair"
+      geraadpleegd: "2027-01-02"
+    - houder: "Santé.fr"
+      titel: "Allergies aux pollens : les gestes à adopter"
+      url: "https://www.sante.fr/allergies-aux-pollens-les-gestes-adopter-0"
+      geraadpleegd: "2027-01-02"
+  status: concept
+  opmerking: "pollens.fr stuurde op 2-1-2027 door naar de site van Atmo France; vervolglink nakijken."
+
+- id: verhaal-jaarlijks-06-06-d-day
+  jaarlijks: "06-06"
+  categorie: herdenking
+  primair: ja
+  banner: herdenking
+  items: [herdenking-d-day]
+  jaartal: 1944
+  kop: "6 juni 1944: ook Nederlanders en Belgen landden in Normandië"
+  opening: "Op deze dag begon de grootste landing vanuit zee uit de geschiedenis. Vandaag worden de soldaten herdacht."
+  tekst: |
+    Op 6 juni 1944 begon operatie Overlord. Meer dan 150.000 soldaten, vooral Amerikanen, Britten en Canadezen, staken de Manche over, per schip en door de lucht. Ze kwamen aan land op vijf stranden met codenamen: Utah, Omaha, Gold, Juno en Sword.
+
+    Ze kregen steun van militairen uit veel andere landen, onder wie Fransen, Noren, Polen, Nederlanders en Belgen. Eind juni waren er al meer dan 850.000 geallieerde soldaten in Normandië. Twee en een halve maand later werd Parijs bevrijd.
+
+    Op het Amerikaanse kerkhof van Colleville-sur-Mer staan zo'n 9.387 witte kruizen. In 2026 zijn de stranden van de landing op de werelderfgoedlijst van UNESCO gezet.
+
+    Ben jij bij een van de herdenkingsplaatsen geweest? Wat is je bijgebleven?
+  bronnen:
+    - houder: "United States Holocaust Memorial Museum"
+      titel: "Jour J : le débarquement de Normandie"
+      url: "https://encyclopedia.ushmm.org/content/fr/article/d-day"
+      geraadpleegd: "2027-01-02"
+    - houder: "Atout France (France.fr)"
+      titel: "5 choses que vous ne savez (peut-être) pas sur les plages du Débarquement de Normandie"
+      url: "https://www.france.fr/fr/article/plages-debarquement/"
+      gewijzigd: "2026-08-19"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-07-vigieau
+  jaarlijks: "06-07"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: zomermoestuin
+  kop: "Mag je de tuin nog sproeien? Kijk op VigiEau"
+  opening: "Bij droogte kan de prefect het water op rantsoen zetten. Dan geldt er ineens een verbod op sproeien of het zwembad vullen."
+  tekst: |
+    Bij droogte mogen de prefecten tijdelijk het gebruik van water beperken, voor particulieren en bedrijven. Er zijn vier niveaus. Bij vigilance wordt je alleen gevraagd zuinig te zijn. Bij alerte gelden beperkingen voor onder meer tuin sproeien, het zwembad vullen of legen en de auto wassen. Bij alerte renforcée worden die strenger. Bij crise mag water alleen nog voor wat echt nodig is, zoals drinkwater en gezondheid.
+
+    Op de website VigiEau zie je welke regels voor jouw adres gelden, en je kunt je aanmelden voor een mail als er iets verandert. De besluiten hangen ook in het gemeentehuis.
+
+    Let op: wie de regels negeert, riskeert als particulier een boete tot 1.500 euro, bij herhaling 3.000 euro.
+
+    Vang jij al regenwater op voor de moestuin?
+  vervolg:
+    tekst: "Zoek de waterregels voor jouw adres op VigiEau"
+    url: "https://vigieau.gouv.fr"
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Sécheresse : êtes-vous concerné par des restrictions d’eau ?"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A18382?lang=fr"
+      gewijzigd: "2026-07-07"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-08-lavendel
+  jaarlijks: "06-08"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: paca
+  kop: "Lavendel of lavandin? Zo zie je het verschil"
+  opening: "Over een paar weken kleuren de velden in de Provence paars. Maar niet elk paars veld is echte lavendel."
+  tekst: |
+    In de Provence groeien twee soorten. De echte lavendel, lavande fine, groeit van nature in de garrigue tussen 600 en 1.400 meter hoogte. Hij vormt kleinere polletjes met één bloemaar. Voor de beschermde olie, de AOP huile essentielle de lavande de Haute-Provence, moet hij boven de 800 meter staan, in de Vaucluse, de Drôme, de Alpes-de-Haute-Provence of de Hautes-Alpes. Voor één liter olie is tot 200 kilo verse bloemen nodig.
+
+    De lavandin is een kruising van echte lavendel en aspic, een wilde soort. Hij is forser, groeit ook lager, tussen 200 en 1.000 meter, en vormt de ronde rijen die je van de ansichtkaarten kent.
+
+    De velden staan het mooist in bloei van eind juni tot eind augustus. De oogst begint meestal in de tweede helft van juli.
+
+    Ruik jij het verschil tussen lavendel en lavandin?
+  bronnen:
+    - houder: "Atout France (France.fr)"
+      titel: "5 minutes pour tout savoir sur la lavande"
+      url: "https://www.france.fr/fr/provence/liste/5-minutes-pour-tout-savoir-sur-la-lavande"
+      gewijzigd: "2024-03-15"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-10-oradour-sur-glane
+  jaarlijks: "06-10"
+  categorie: herdenking
+  primair: ja
+  jaartal: 1944
+  plaats: {naam: "Oradour-sur-Glane", insee: "87110"}
+  kop: "Oradour-sur-Glane, een dorp dat als ruïne bewaard bleef"
+  opening: "Op 10 juni 1944 werd een dorp bij Limoges in één middag verwoest. De ruïnes staan er nog, als stille getuige."
+  tekst: |
+    Oradour-sur-Glane ligt zo'n twintig kilometer ten westen van Limoges. Op zaterdag 10 juni 1944 was het een levendig dorp, met winkels en vier scholen. Er woonden ook veel mensen die voor de oorlog waren gevlucht.
+
+    Die middag omsingelde een eenheid van de Waffen-SS-divisie Das Reich het dorp. De bewoners werden bijeengedreven. De mannen werden op afgesloten plekken vermoord, vrouwen en kinderen in de kerk, die in brand werd gestoken. Er kwamen 643 mannen, vrouwen en kinderen om het leven.
+
+    De ruïnes werden niet opgeruimd. Ze zijn sinds 1946 beschermd monument en worden elk jaar door zo'n 300.000 mensen bezocht. Sinds 1999 bezoek je ze via het Centre de la mémoire.
+
+    Ben jij er geweest? Hoe heb je dat bezoek ervaren?
+  vervolg:
+    tekst: "Bezoek voorbereiden bij het Centre de la mémoire d'Oradour"
+    url: "https://www.oradour.org/"
+  bronnen:
+    - houder: "Centre de la mémoire d'Oradour, Département de la Haute-Vienne"
+      titel: "L'histoire du village martyr d'Oradour-sur-Glane"
+      url: "https://www.visitlimousin.com/centre-de-la-memoire-doradour-sur-glane/le-centre-de-la-memoire-doradour/lhistoire-du-village-martyr-doradour-sur-glane/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Centre de la mémoire d'Oradour, Département de la Haute-Vienne"
+      titel: "Le récit du massacre d'Oradour-sur-Glane"
+      url: "https://www.visitlimousin.com/centre-de-la-memoire-doradour-sur-glane/le-centre-de-la-memoire-doradour/le-recit-du-massacre-doradour-sur-glane/"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-11-cousteau
+  jaarlijks: "06-11"
+  categorie: geboortedag
+  primair: ja
+  banner: aquitaine
+  items: [geboortedag-cousteau]
+  jaartal: 1910
+  kop: "De man die ons onder water liet kijken"
+  opening: "Jacques-Yves Cousteau werd op 11 juni 1910 geboren in Saint-André-de-Cubzac, niet ver van Bordeaux."
+  tekst: |
+    Cousteau ging naar de Franse marineschool en wilde eerst vlieger worden. Een auto-ongeluk gooide zijn plannen om, en zo kwam hij bij het duiken terecht.
+
+    In 1943 ontwikkelde hij samen met ingenieur Émile Gagnan de Aqua-Lung, een duiktoestel waarmee je lang onder water kunt blijven. Dat maakte het duiken voor veel meer mensen mogelijk. Met zijn schip de Calypso voer hij de wereld rond.
+
+    Zijn films, zoals Le Monde du silence uit 1956, en zijn televisieseries brachten de onderwaterwereld in de huiskamer. Later waarschuwde hij voor overbevissing en vervuiling van de zee, lang voordat dat gewone onderwerpen werden.
+
+    Heb jij als kind naar Cousteau gekeken? Of duik je zelf, misschien in de Middellandse Zee?
+  bronnen:
+    - houder: "The Cousteau Society"
+      titel: "Captain Jacques-Yves Cousteau: A Visionary for the Ocean"
+      url: "https://www.cousteau.org/know/legacy/"
+      geraadpleegd: "2027-01-02"
+  status: concept
+  opmerking: "De bron noemt de Engelse titel The Silent World (1956); Le Monde du silence is de Franse titel van dezelfde film."
+
+- id: verhaal-jaarlijks-06-12-clafoutis
+  jaarlijks: "06-12"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  items: [kersen-abrikozen]
+  kop: "Een echte clafoutis bak je met de pitten erin"
+  opening: "De kersen zijn er. In de Limousin weten ze precies wat je ermee moet doen, en daar hoort geen ontpitter bij."
+  tekst: |
+    De clafoutis is een specialiteit uit de Limousin: kersen in een beslag dat na het bakken op een flan lijkt. Volgens de traditie gebruik je hele kersen, met pit. De pit beschermt de schil, zodat de kers heel blijft, zacht gaart en zijn sap houdt. Sommigen vinden dat de pitten er ook extra smaak aan geven.
+
+    In de Haute-Vienne is het debat nooit helemaal beslecht: met of zonder pit? Over één ding zijn de liefhebbers het wel eens. Een echte clafoutis maak je alleen met kersen. Gebruik je ander fruit, dan heet het een flognarde.
+
+    Het beslag is eenvoudig: eieren, suiker, bloem, melk en een snuf zout. Strooi na het bakken wat suiker over de nog warme clafoutis.
+
+    Met of zonder pit: wat is jouw keuze?
+  bronnen:
+    - houder: "Office de tourisme Limoges Métropole"
+      titel: "Mom's clafoutis recipe"
+      url: "https://www.destination-limoges.com/en/la-recette-du-clafoutis-de-maman/"
+      gewijzigd: "2025-06-13"
+      geraadpleegd: "2027-01-02"
+    - houder: "Haute-Vienne Tourisme"
+      titel: "Top gourmet recipes from the Limousin region"
+      url: "https://en.visitlimousin.com/discover-en/tasty-limousin-specialities/top-gourmet-recipes-from-the-limousin-region/"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-14-schengen
+  jaarlijks: "06-14"
+  categorie: nederlandse-sporen
+  primair: ja
+  banner: lorraine
+  items: [verdrag-van-schengen]
+  jaartal: 1985
+  kop: "Vrij over de grens dankzij een boot op de Moezel"
+  opening: "Op 14 juni 1985 tekenden vijf landen een akkoord dat de grenscontroles zou afschaffen. Nederland en België waren erbij."
+  tekst: |
+    Het akkoord werd getekend aan boord van het schip MS Princesse Marie-Astrid, dat aangemeerd lag op de Moezel bij het Luxemburgse dorpje Schengen.
+
+    De vijf landen van het eerste uur waren België, Frankrijk, Duitsland, Luxemburg en Nederland. Het akkoord was het begin van vrij verkeer van personen en het stap voor stap verdwijnen van de binnengrenzen in Europa.
+
+    Het schip werd in 1992 verkocht en voer daarna jarenlang op de Donau. In 2021 kocht de gemeente Schengen het terug. Na restauratie ligt het sinds 14 juni 2025 weer in Schengen, nu als deel van het vernieuwde Schengenmuseum. Aan boord zie je de zaal waar werd getekend.
+
+    Weet jij nog hoe het was om bij elke grens je paspoort te laten zien?
+  bronnen:
+    - houder: "Gouvernement luxembourgeois (luxembourg.public.lu)"
+      titel: "Schengen: 40 years of European history on a ship"
+      url: "https://luxembourg.public.lu/en/society-and-culture/international-openness/schengen-40-years-european-history-ship.html"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-15-zwemvlaggen
+  jaarlijks: "06-15"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: strand
+  kop: "Groen, geel, rood of paars: wat de vlag op het strand zegt"
+  opening: "Voor je de zee in duikt: kijk eerst naar de mast bij de strandpost. De kleur van de vlag vertelt of zwemmen veilig is."
+  tekst: |
+    Op bewaakte stranden in Frankrijk hangt bij de reddingspost een vlag. Groen betekent: er is toezicht en geen duidelijk gevaar. Geel: er is toezicht, maar wees voorzichtig, bijvoorbeeld door woelige zee. Rood: zwemmen is verboden, omdat het gevaarlijk is voor zwemmers en redders.
+
+    Hangt er geen vlag, dan is de post dicht en is er niemand die over je waakt. Is de vlag gestreken, dan zijn de redders even met een redding bezig.
+
+    Er zijn ook andere vlaggen. Paars waarschuwt voor vervuild water of gevaarlijke dieren, zoals kwallen. Een zwart-wit geblokte vlag geeft een zone aan voor bijvoorbeeld surfers. Een rode driehoek verbiedt tijdelijk zwemmen buiten de bewaakte zone, onder meer vanwege baïnes, kuilen in het zand met een sterke stroming.
+
+    Kende jij de paarse vlag al?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Baignade : quelle est la signification des différentes couleurs de drapeaux ?"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A15715?lang=fr"
+      gewijzigd: "2025-08-13"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-16-tijgermug
+  jaarlijks: "06-16"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  kop: "De tijgermug reist niet ver: hij komt uit jouw tuin"
+  opening: "Een klein zwart-wit gestreept muggetje dat overdag steekt. Wie het wil weren, begint bij de schoteltjes onder de bloempotten."
+  tekst: |
+    De tijgermug, Aedes albopictus, is kleiner dan een muntje van één cent en heeft witte en zwarte strepen op lijf en poten. Hij is stil en steekt overdag, vooral na zonsopgang en voor zonsondergang. In Europees Frankrijk komt hij voor in 67 departementen en is hij actief van mei tot november.
+
+    De mug legt zijn eitjes in stilstaand water en leeft binnen zo'n 150 meter van de plek waar hij geboren is. Haal dus de schoteltjes onder potten weg of vul ze met zand, zet emmers en tuingereedschap omgekeerd weg, dek regentonnen af met gaas en houd de dakgoten schoon.
+
+    Denk je dat je er een in je gemeente hebt gezien? Dan kun je dat melden op de officiële site.
+
+    Heb jij al last van de tijgermug?
+  vervolg:
+    tekst: "Een tijgermug melden op het officiële portaal"
+    url: "https://www.signalement-moustique.fr/"
+  bronnen:
+    - houder: "Santé.fr (RecoSanté)"
+      titel: "Comment se protéger du moustique tigre ?"
+      url: "https://sante.fr/comment-se-proteger-du-moustique-tigre"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-18-appel-18-juin
+  jaarlijks: "06-18"
+  categorie: herdenking
+  primair: ja
+  banner: bevrijding
+  items: [oproep-18-juni]
+  jaartal: 1940
+  kop: "De beroemdste radiotoespraak die niemand heeft opgenomen"
+  opening: "Op 18 juni 1940 sprak Charles de Gaulle vanuit Londen de Fransen toe. Van de uitzending zelf bestaat geen opname."
+  tekst: |
+    Half juni 1940 stond Frankrijk op verlies. Op 14 juni trokken Duitse troepen Parijs binnen, de regering week uit naar Bordeaux. Maarschalk Pétain vroeg om een wapenstilstand.
+
+    Charles de Gaulle, sinds 5 juni staatssecretaris van Defensie, was op 17 juni in Londen. Hij vroeg om spreektijd bij de BBC. Op de avond van 18 juni, om tien uur Britse tijd, werd zijn oproep uitgezonden: doorgaan met de strijd. Een geluidsopname van die uitzending is niet bewaard gebleven.
+
+    Een Franse krijgsraad veroordeelde hem begin augustus ter dood. De Britse regering erkende hem op 28 juni als leider van de Vrije Fransen. Het handgeschreven manuscript van de oproep is nu in het bezit van de Archives nationales.
+
+    Heb jij de woorden van de oproep ooit op school geleerd, of hoorde je er pas in Frankrijk van?
+  bronnen:
+    - houder: "Archives nationales"
+      titel: "The Appeal of 18 June 1940"
+      url: "https://www.archives-nationales.culture.gouv.fr/presentation-en-anglais-de-lexposition-lappel-du-18-juin-1940"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-19-blaise-pascal
+  jaarlijks: "06-19"
+  categorie: geboortedag
+  primair: ja
+  banner: auvergne
+  items: [geboortedag-pascal]
+  jaartal: 1623
+  plaats: {naam: "Clermont-Ferrand", insee: "63113"}
+  kop: "Pascal bedacht een rekenmachine en de eerste stadsbus"
+  opening: "Blaise Pascal werd op 19 juni 1623 geboren in Clermont-Ferrand. Elke weerkaart draagt zijn naam nog mee."
+  tekst: |
+    Pascal was een wonderkind. Zijn vader Étienne, belastingontvanger in Rouen, gaf hem zelf les. Op zijn zestiende schreef hij al een verhandeling over kegelsneden.
+
+    In 1642 begon hij aan een mechanische rekenmachine, later de pascaline genoemd. Daarmee was hij een van de eerste twee uitvinders van zo'n apparaat. Hij onderzocht ook luchtdruk en het vacuüm. Daarom heet de eenheid van druk de pascal: de hectopascal van het weerbericht.
+
+    Minder bekend: kort voor zijn dood in 1662 zette hij de carrosses à cinq sols op. Die koetsdienst geldt als het eerste moderne openbaar vervoer.
+
+    Hij stierf op zijn 39e in Parijs. Zijn Pensées worden nog altijd gelezen.
+
+    Welke uitvinding van Pascal vind jij het knapst?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Blaise Pascal"
+      url: "https://en.wikipedia.org/wiki/Blaise_Pascal"
+      geraadpleegd: "2027-01-02"
+  status: concept
+  opmerking: "Alleen en.wikipedia gelezen (fr.wikipedia en musea niet bereikbaar op 2-1-2027); een tweede, instellingsbron toevoegen."
+
+- id: verhaal-jaarlijks-06-21-fete-de-la-musique
+  jaarlijks: "06-21"
+  categorie: muziek
+  primair: ja
+  banner: muziekfeest
+  items: [fete-de-la-musique]
+  kop: "Muziek overal, een concertzaal nergens"
+  opening: "Vanavond speelt heel Frankrijk op straat. De Fête de la musique bestaat sinds 1982 en valt op de langste dag van het jaar."
+  tekst: |
+    Begin jaren tachtig bleek uit een groot onderzoek van het ministerie van Cultuur dat vijf miljoen Fransen een instrument bespeelden, onder wie de helft van de jongeren. Toch waren muziekevenementen toen vooral voor een kleine groep. De directeur muziek van het ministerie had een motto: "La musique sera partout et le concert nulle part".
+
+    Zo kwam er op 21 juni 1982, de dag van de zonnewende, een eerste Fête de la musique. Gratis, voor alle muziek en voor iedereen. De voorbereiding ging in allerijl, met een paar affiches. Toch speelden overal in het land musici in straten, parken, kiosken en stations, tot diep in de nacht.
+
+    Vanaf 1985 ging het feest ook over de grens. Nu vieren landen op vijf continenten het mee.
+
+    Speel jij vanavond zelf, of loop je van podium naar podium?
+  bronnen:
+    - houder: "Ministère de la Culture"
+      titel: "Historique de la Fête de la musique"
+      url: "https://fetedelamusique.culture.gouv.fr/actualites/historique-de-la-fete-de-la-musique"
+      gewijzigd: "2025-02-03"
+      geraadpleegd: "2027-01-02"
+    - houder: "Ministère de la Culture"
+      titel: "Fête de la musique"
+      url: "https://fetedelamusique.culture.gouv.fr/"
+      geraadpleegd: "2027-01-02"
+  status: concept
+  opmerking: "21 juni is niet elk jaar exact de zonnewende (in 2027 valt die op 21 juni); de bron noemt 21 juni de symbolische dag van de zonnewende."
+
+- id: verhaal-jaarlijks-06-22-registre-canicule
+  jaarlijks: "06-22"
+  categorie: wetenswaardigheid
+  primair: ja
+  items: [hitteplan]
+  kop: "Alleen thuis bij hitte? Laat je zetten op de lijst van de mairie"
+  opening: "Elke gemeente houdt een registre canicule bij. Wie erop staat, wordt bij een hittegolf gebeld om te horen of alles goed gaat."
+  tekst: |
+    De burgemeester van elke Franse gemeente is verplicht zo'n register bij te houden. Het is gratis en vertrouwelijk. Bij een hittegolf belt de gemeente, meestal het CCAS (de sociale dienst), de mensen op de lijst regelmatig op. Neemt iemand niet op en is dat zorgwekkend, dan kan er iemand langsgaan.
+
+    Je kunt je laten inschrijven als je thuis woont en 65 jaar of ouder bent, ouder dan 60 en arbeidsongeschikt, een handicap hebt of op een andere manier kwetsbaar bent, bijvoorbeeld alleen of onder medische behandeling. Een familielid of buur kan je ook aanmelden. Vraag in je mairie hoe het daar werkt.
+
+    Bij hitte: blijf koel, drink water, doe de luiken dicht en vraag hoe het met kwetsbare mensen om je heen gaat. Bij een onwel worden bel je 15.
+
+    Sta jij op zo'n lijst, of ken je iemand die erop zou moeten?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Canicule : se protéger et protéger ses proches face aux fortes chaleurs"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A14978?lang=fr"
+      gewijzigd: "2026-05-26"
+      geraadpleegd: "2027-01-02"
+    - houder: "CNIL"
+      titel: "Les registres communaux d'alerte et de protection des populations en cas de crise exceptionnelle"
+      url: "https://www.cnil.fr/fr/node/84090"
+      gewijzigd: "2020-04-14"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-24-saint-jean
+  jaarlijks: "06-24"
+  categorie: streektraditie
+  primair: ja
+  banner: zomerbegin
+  items: [saint-jean-asperges]
+  kop: "Vuren op de bergtoppen in de kortste nacht"
+  opening: "Rond Saint-Jean branden in veel dorpen grote vuren. In de Pyreneeën dragen jongeren de vlam van de berg naar beneden."
+  tekst: |
+    De vuren van de zomerzonnewende in de Pyreneeën staan sinds 2015 op de lijst van immaterieel erfgoed van UNESCO, samen voor Frankrijk, Spanje en Andorra. Elk jaar in dezelfde nacht dragen inwoners van dorpen en stadjes bij het vallen van de avond fakkels vanaf de bergtoppen naar beneden. Daarmee steken ze grote, op traditionele wijze gebouwde brandstapels aan.
+
+    Voor jongeren is die afdaling een bijzonder moment: het staat voor de overgang naar volwassenheid. Er wordt gedanst en samen gegeten. In sommige gemeenten heeft de burgemeester een vaste rol.
+
+    Brandt er bij jou in het dorp een feu de la Saint-Jean?
+  bronnen:
+    - houder: "UNESCO"
+      titel: "Les fêtes du feu du solstice d'été dans les Pyrénées"
+      url: "https://ich.unesco.org/fr/RL/les-fetes-du-feu-du-solstice-d-ete-dans-les-pyrenees-01073"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-26-cicaden
+  jaarlijks: "06-26"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  kop: "Waarom de cicaden pas zingen als het warm is"
+  opening: "In het zuiden hoort de zomer bij het geluid van de cigales. Alleen de mannetjes maken dat lawaai, en alleen boven de 22 graden."
+  tekst: |
+    Er bestaan zo'n 2.500 soorten cicaden, waarvan er ongeveer vijftien in Zuid-Frankrijk leven. Ze leven zo'n vier jaar, maar brengen daarvan maar een paar weken boven de grond door.
+
+    In die weken zingen de mannetjes om een vrouwtje te lokken. Het geluid komt van trilvliesjes in hun lijf, de cymbales. Een cicade kan tot 120 decibel halen en hoort bij de luidste insecten ter wereld.
+
+    Onder de 22 graden worden die vliesjes minder soepel. Daarom is het stil bij regen, wind en na zonsondergang. Volgens een Provençaalse legende stuurde God de cicade om boeren uit hun eindeloze siësta te halen.
+
+    Geniet jij van het concert, of houdt het je wakker?
+  bronnen:
+    - houder: "Atout France (France.fr)"
+      titel: "Cicadas"
+      url: "https://www.france.fr/en/provence/article/cicadas"
+      geraadpleegd: "2027-01-02"
+    - houder: "Provence Tourisme (MyProvence)"
+      titel: "La cigale"
+      url: "https://www.myprovence.fr/ca-s-agite-dans-le-local/au-grand-air/reportage/bouches-du-rhone/la-cigale"
+      gewijzigd: "2021-08-03"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-27-canal-du-midi
+  jaarlijks: "06-27"
+  categorie: uitstapje
+  primair: ja
+  kop: "Het Canal du Midi verbindt twee zeeën"
+  opening: "Een kanaal uit de tijd van Lodewijk XIV waar je nog altijd overheen vaart. Van Toulouse tot aan het Étang de Thau."
+  tekst: |
+    Het Canal du Midi is 240 kilometer lang en loopt door de Haute-Garonne, de Aude en de Hérault, van Toulouse tot het Étang de Thau aan de Middellandse Zee. Samen met het Canal de Garonne vormt het het Canal des Deux Mers, van de Atlantische Oceaan naar de Middellandse Zee.
+
+    Het werk begon in 1666, op een koninklijk besluit van minister Colbert, onder leiding van Pierre-Paul Riquet. In 1681 was het klaar. De grootste puzzel was het water: dat moest van de Montagne Noire naar het hoogste punt van het kanaal, de drempel van Naurouze.
+
+    Het kanaal heette eerst Canal Royal en kreeg tijdens de Revolutie, in 1789, zijn huidige naam. Sinds 1996 staat het op de werelderfgoedlijst van UNESCO.
+
+    Heb jij er al eens gevaren, gefietst of gewandeld?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Canal du Midi"
+      url: "https://en.wikipedia.org/wiki/Canal_du_Midi"
+      geraadpleegd: "2027-01-02"
+  status: concept
+  opmerking: "Alleen en.wikipedia gelezen; de UNESCO-pagina (whc.unesco.org/fr/list/770) was op 2-1-2027 niet bereikbaar. Tweede bron toevoegen."
+
+- id: verhaal-jaarlijks-06-28-abrikozen
+  jaarlijks: "06-28"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  banner: languedoc
+  items: [kersen-abrikozen]
+  kop: "Eerst de vroege, dan de Rouge du Roussillon"
+  opening: "Op de markt liggen de abrikozen nu in kratten. Wie goed kijkt, ziet dat de soorten elkaar de hele zomer aflossen."
+  tekst: |
+    Er bestaan zo'n tachtig soorten abrikozen. De oogst in Frankrijk loopt van half mei tot half augustus. Het begint met de vroege soorten uit de Provence, zoals de Orangered, koperoranje met een rode wang. Die is goed voor de helft van alle vroege abrikozen.
+
+    Daarna komt de Rouge du Roussillon uit de Pyrénées-Orientales: lichtoranje met kleine rode vlekjes, op zijn best in de eerste twintig dagen van juli en heerlijk in jam. Later in juli volgen de Orangé de Provence uit de Baronnies en de Ventoux en de Bergeron uit het Rhônedal.
+
+    Het Franse abrikozenareaal beslaat zo'n 14.000 hectare. Een abrikoos is kwetsbaar: koop hem een paar dagen voor je hem wilt eten.
+
+    Wordt het bij jou een taart, jam of gewoon uit de hand?
+  bronnen:
+    - houder: "Interfel (Les fruits et légumes frais)"
+      titel: "Abricot"
+      url: "https://www.lesfruitsetlegumesfrais.com/fruits-legumes/fruits-a-noyaux/abricot"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-06-29-saint-exupery
+  jaarlijks: "06-29"
+  categorie: geboortedag
+  primair: ja
+  banner: boekpresentatie
+  items: [geboortedag-saint-exupery]
+  jaartal: 1900
+  plaats: {naam: "Lyon", insee: "69123"}
+  kop: "De piloot die de Kleine Prins bedacht"
+  opening: "Antoine de Saint-Exupéry werd op 29 juni 1900 geboren in Lyon. Zijn eerste vlucht maakte hij als jongen van twaalf."
+  tekst: |
+    In 1912 kreeg Saint-Exupéry zijn luchtdoop op het vliegveld van Ambérieu. Hij werd piloot bij Latécoère, het latere Aéropostale, en opende in Zuid-Amerika postlijnen naar Patagonië. In 1936 maakte hij een noodlanding in de woestijn. Bedoeïenen vonden hem toen hij bijna van dorst omkwam.
+
+    Hij schreef over het vliegen. Vol de nuit won in 1931 de Prix Femina, Terre des hommes in 1939 de grote romanprijs van de Académie française. Le Petit Prince verscheen in 1943 eerst in New York, in 1946 pas in Frankrijk. Het is een van de meest vertaalde boeken ter wereld.
+
+    Op 31 juli 1944 verdween hij boven de Middellandse Zee tijdens een verkenningsvlucht vanaf Corsica. In 2000 werd het wrak van zijn toestel geïdentificeerd, voor de kust van het eilandje Riou.
+
+    Welk zinnetje uit De Kleine Prins ken jij uit je hoofd?
+  bronnen:
+    - houder: "Succession Antoine de Saint Exupéry"
+      titel: "Biographie d'Antoine de Saint Exupéry"
+      url: "https://www.antoinedesaintexupery.org/la-biographie/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Succession Antoine de Saint Exupéry"
+      titel: "Chronologie, Antoine de Saint Exupéry en 15 dates"
+      url: "https://www.antoinedesaintexupery.org/la-vie/"
+      geraadpleegd: "2027-01-02"
+  status: concept
+  opmerking: "Houder 'Succession' afgeleid uit de site; nakijken wie de site uitgeeft."

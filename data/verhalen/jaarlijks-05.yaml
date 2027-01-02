@@ -1,0 +1,538 @@
+# Mei, verhalen die elk jaar op dezelfde dag kloppen | concept, aangeleverd 2-1-2027.
+# Elke bron is op 2-1-2027 met curl opgehaald en gelezen; feiten die de gelezen bronnen niet dragen staan niet in de
+# tekst. Status concept tot een tweede controleur en de eigenaar akkoord geven.
+- id: verhaal-jaarlijks-05-01-muguet
+  jaarlijks: "05-01"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: meiklokjes
+  kop: "Een takje meiklokjes op de eerste mei"
+  opening: "Op 1 mei staan er in heel Frankrijk kraampjes met muguet. Iedereen mag er vandaag een bosje verkopen, bijna."
+  tekst: |
+    Volgens een bekende legende kreeg de jonge koning Charles IX in 1560 een takje muguet uit een tuin in Saint-Paul-Trois-Châteaux, in de Drôme. Vanaf 1561 zou hij elk voorjaar de dames aan het hof een takje geluk hebben gegeven. Historisch is dat niet te bewijzen. Zeker is dat de zanger Félix Mayol er in 1895 een op zijn revers droeg, en dat het bloempje in 1936 voor het eerst aan de Fête du Travail werd gekoppeld.
+
+    Op deze dag gedoogt de overheid de verkoop op straat door particulieren en verenigingen, als het gaat om muguet uit eigen tuin of bos. Elke gemeente kan er regels voor hebben, dus vraag het bij de mairie.
+
+    Het is ook de enige feestdag waarop werknemers wettelijk vrij zijn. Let op met kinderen en huisdieren: de rode bessen zijn giftig.
+
+    Geef jij vandaag een takje weg?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Muguet de mai"
+      url: "https://fr.wikipedia.org/wiki/Muguet_de_mai"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service-Public.fr"
+      titel: "Jours fériés et ponts dans le secteur privé"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2405"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-02-leonardo-amboise
+  jaarlijks: "05-02"
+  categorie: sterfdag
+  primair: ja
+  jaartal: 1519
+  gebied: ["37"]
+  kop: "Leonardo da Vinci stierf aan de Loire"
+  opening: "Op 2 mei 1519 overleed in Amboise een Italiaanse kunstenaar die de koning zelf naar Frankrijk had gehaald."
+  tekst: |
+    In 1516 nodigde François Ier Leonardo da Vinci uit naar Frankrijk. Hij kreeg het manoir du Cloux in Amboise, dat we nu kennen als het Clos Lucé. Twee leerlingen reisden mee, en in de bagage zat de Mona Lisa, die hij volgens de overlevering daar waarschijnlijk heeft afgemaakt.
+
+    Leonardo was niet alleen schilder. Hij was ook ingenieur, uitvinder, architect, anatoom en organisator van feesten aan het hof. Op 2 mei 1519 stierf hij in het Clos Lucé. Zijn leerling Francesco Melzi erfde zijn aantekeningen en tekeningen.
+
+    Zijn graf ligt in de kapel van het kasteel van Amboise. Zo rust een van de beroemdste Italianen uit de geschiedenis in het hart van de Touraine.
+
+    Ben jij al eens in het Clos Lucé of in de kapel geweest?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Léonard de Vinci"
+      url: "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-03-fetes-jeanne-d-arc
+  jaarlijks: "05-03"
+  categorie: streektraditie
+  primair: ja
+  gebied: ["45"]
+  kop: "Orléans viert al bijna zes eeuwen zijn bevrijding"
+  opening: "Tussen eind april en 8 mei staat Orléans in het teken van Jeanne d’Arc. Het feest gaat terug tot de middeleeuwen."
+  tekst: |
+    In 1429 werd Orléans belegerd door de Engelsen. Op 29 april trok Jeanne d’Arc rond acht uur ’s avonds de stad binnen. Op de ochtend van 8 mei braken de Engelse troepen hun forten af en gaven het beleg op.
+
+    Sindsdien herdenkt Orléans die dagen. In 2026 waren het de 597ste Fêtes de Jeanne d’Arc, die nog altijd samen worden georganiseerd door de stad, de kerk en het leger. Er zijn concerten, een middeleeuwse markt, lezingen en tentoonstellingen. De hoogtepunten vallen elk jaar op 7 en 8 mei.
+
+    Het programma verschilt per jaar. Wie erheen wil, vindt de actuele data op de website van de stad Orléans.
+
+    Kende jij dit feest al, of ben je er ooit bij geweest?
+  bronnen:
+    - houder: "Ministère de la Culture"
+      titel: "597e Fêtes de Jeanne d’Arc d’Orléans"
+      url: "https://www.culture.gouv.fr/w/372539/evenement/19500559/597e-fetes-de-jeanne-darc-dorleans"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Siège d’Orléans (1428-1429)"
+      url: "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Orl%C3%A9ans_(1428-1429)"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-04-dodenherdenking-in-frankrijk
+  jaarlijks: "05-04"
+  categorie: nederlandse-sporen
+  primair: ja
+  banner: bevrijding
+  items: ["dodenherdenking"]
+  gebied: Nederland
+  kop: "Twee minuten stil, ook in Frankrijk"
+  opening: "Vanavond is Nederland twee minuten stil. Frankrijk ligt in dezelfde tijdzone, dus wie hier woont kan op precies hetzelfde moment meedoen."
+  tekst: |
+    Op 4 mei herdenkt Nederland alle burgers en militairen die in het Koninkrijk of ergens anders ter wereld zijn omgekomen of vermoord. Dat geldt voor de Tweede Wereldoorlog en de oorlog in Indonesië, maar ook voor oorlogssituaties en vredesoperaties daarna.
+
+    De stilte duurt van 20.00 tot 20.02 uur. De Nederlandse vlag hangt halfstok vanaf zes uur ’s avonds tot zonsondergang, zonder wimpel. De herdenking is altijd op 4 mei, ook als die dag op een zondag valt.
+
+    Buiten Nederland wordt ook herdacht, bijvoorbeeld bij Nederlandse ambassades en op erevelden met graven van oorlogsslachtoffers. Thuis in Frankrijk kan het net zo goed: een kaars, de radio aan, of gewoon even stil in de tuin.
+
+    Hoe sta jij vanavond stil bij 4 mei?
+  bronnen:
+    - houder: "Rijksoverheid"
+      titel: "Nationale herdenkingen"
+      url: "https://www.rijksoverheid.nl/onderwerpen/tweede-wereldoorlog/nationale-herdenkingen"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-05-napoleon-sint-helena
+  jaarlijks: "05-05"
+  categorie: sterfdag
+  primair: ja
+  jaartal: 1821
+  kop: "De keizer stierf op een eiland ver in zee"
+  opening: "Op 5 mei 1821 overleed Napoleon Bonaparte, in ballingschap op Sint-Helena, een eiland midden in de Zuid-Atlantische Oceaan."
+  tekst: |
+    Na zijn nederlaag in 1815 werd Napoleon naar Sint-Helena gestuurd, een Brits eiland ver van Europa. Hij woonde daar in Longwood House. Op zaterdag 5 mei 1821 stierf hij er, kort voor zes uur ’s avonds, 51 jaar oud.
+
+    Als doodsoorzaak geldt maagkanker. Vanaf de jaren vijftig van de vorige eeuw werd soms gezegd dat hij met arsenicum zou zijn vergiftigd, maar historici die zich in Napoleon hebben verdiept verwerpen die theorie.
+
+    Zijn sterfdag wordt nog elk jaar herdacht. Op Sint-Helena is er een plechtigheid bij zijn graf. In Parijs leggen onder meer de militaire gouverneur en de Fondation Napoléon bloemen bij de Invalides.
+
+    Wat vind jij het meest indrukwekkende Napoleon-monument in Frankrijk?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Mort de Napoléon Ier"
+      url: "https://fr.wikipedia.org/wiki/Mort_de_Napol%C3%A9on_Ier"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-08-victoire-1945
+  jaarlijks: "05-08"
+  categorie: herdenking
+  primair: ja
+  jaartal: 1945
+  banner: bevrijding
+  kop: "Een vrije dag die ook verdween"
+  opening: "Vandaag herdenkt Frankrijk het einde van de oorlog in Europa. Dat 8 mei een vrije dag is, is minder vanzelfsprekend dan het lijkt."
+  tekst: |
+    In de vroege ochtend van 7 mei 1945 werd in Reims de overgave van het Duitse leger getekend. De gevechten moesten op 8 mei even na elf uur ’s avonds stoppen. Dezelfde avond volgde in Berlijn een tweede ondertekening. Omdat het in Moskou toen al na middernacht was, herdenken Rusland en Oost-Europa op 9 mei.
+
+    In Frankrijk was 8 mei van 1953 tot 1959 een feestdag. Daarna werd de dag nog wel herdacht maar was hij geen vrije dag meer, en van 1975 tot 1981 was er zelfs geen officiële herdenking. Sinds 1981 is 8 mei weer herdenkingsdag en feestdag.
+
+    In veel gemeenten worden vandaag kransen gelegd bij het monument voor de gevallenen.
+
+    Ga jij naar de plechtigheid in je eigen dorp?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "8 mai 1945"
+      url: "https://fr.wikipedia.org/wiki/8_mai_1945"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-09-declaration-schuman
+  jaarlijks: "05-09"
+  categorie: geschiedenis
+  primair: ja
+  jaartal: 1950
+  kop: "Kolen, staal en een toespraak in Parijs"
+  opening: "Vandaag is het Dag van Europa. De datum verwijst naar een korte verklaring in een zaal met een grote klok aan de Quai d’Orsay."
+  tekst: |
+    Op 9 mei 1950 las de Franse minister van Buitenlandse Zaken, Robert Schuman, in de salon de l’Horloge van zijn ministerie een voorstel voor. Frankrijk en West-Duitsland zouden hun productie van kolen en staal onder één Europese organisatie brengen. Het plan was bedacht door Jean Monnet, die toen het Franse planbureau leidde.
+
+    Vijf jaar na de oorlog was dat een opvallend idee: de grondstoffen voor wapens zouden voortaan samen worden beheerd. Het voorstel leidde op 18 april 1951 tot het Verdrag van Parijs en de Europese Gemeenschap voor Kolen en Staal, met zes landen, onder wie Nederland en België.
+
+    De verklaring geldt als het begin van wat nu de Europese Unie is. Sinds 1985 is 9 mei daarom de Dag van Europa.
+
+    Merk jij in het dagelijks leven in Frankrijk veel van Europa?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Déclaration du 9 mai 1950"
+      url: "https://fr.wikipedia.org/wiki/D%C3%A9claration_Schuman"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Journée de l’Europe"
+      url: "https://fr.wikipedia.org/wiki/Journ%C3%A9e_de_l%27Europe"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-10-memoires-esclavage
+  jaarlijks: "05-10"
+  categorie: herdenking
+  primair: ja
+  banner: herdenking
+  items: ["herdenking-slavernij"]
+  kop: "Een dag om de slavernij te herdenken"
+  opening: "Op 10 mei staat Frankrijk stil bij de slavenhandel, de slavernij en de afschaffing ervan. De datum heeft een eigen geschiedenis."
+  tekst: |
+    Op 10 mei 2001 nam de Franse Senaat unaniem een wet aan die de slavenhandel en de slavernij vanaf de vijftiende eeuw erkent als misdaad tegen de menselijkheid. Het is de dag van die wet die nu jaarlijks wordt herdacht.
+
+    De afschaffing ging niet in één keer. De Conventie schafte de slavernij in 1794 af, Napoleon voerde haar in 1802 weer in. Pas met een decreet van 27 april 1848 werd ze definitief afgeschaft.
+
+    Rond deze datum houden veel gemeenten een plechtigheid of een culturele activiteit. Op 23 mei is er daarnaast een nationale dag ter ere van de slachtoffers. In de overzeese departementen is de afschaffing bovendien een eigen feestdag, op een datum die per gebied verschilt.
+
+    Is er in jouw gemeente iets rond deze dag?
+  bronnen:
+    - houder: "Maire-info"
+      titel: "10 mai : Journée nationale des commémorations de l’abolition de l’esclavage"
+      url: "https://www.maire-info.com/memoires/10-mai-journee-nationale-des-commemorations-de-labolition-de-lesclavage-art26-25312"
+      geraadpleegd: "2027-01-02"
+    - houder: "Présidence de la République"
+      titel: "Souvenons-nous des héros de la liberté qui se sont dressés contre l’esclavage"
+      url: "https://www.elysee.fr/emmanuel-macron/2020/05/10/souvenons-nous-des-heros-de-la-liberte-qui-se-sont-dresses-contre-lesclavage"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service-Public.fr"
+      titel: "Jours fériés et ponts dans le secteur privé"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2405"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-11-saint-mamert
+  jaarlijks: "05-11"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: moestuin
+  items: ["ijsheiligen"]
+  kop: "De eerste ijsheilige was een bisschop van Vienne"
+  opening: "Vandaag begint het rijtje van de saints de glace. Saint Mamert, de eerste van de drie, was in zijn tijd vooral bekend om iets heel anders."
+  tekst: |
+    Mamert was in de vijfde eeuw bisschop van Vienne, aan de Rhône. Hij stierf rond 475. Volgens de overlevering werd de stad in die jaren geplaagd door branden, aardbevingen en wilde dieren die de straten in liepen. Mamert liet de gelovigen vasten en bidden, in de drie dagen vóór Hemelvaart.
+
+    Zo ontstonden de Rogations, van het Latijnse rogare, vragen. Priesters en gelovigen trokken in processie langs de velden om zegen te vragen voor weiden, akkers en wijngaarden. Een kerkvergadering in Orléans maakte er in 511 een vast gebruik van in heel Gallië.
+
+    Op het platteland bleven die processies tot in de twintigste eeuw bestaan. De kruisen aan de kant van landwegen herinneren er nog aan.
+
+    Staat er bij jou in de buurt ook zo’n oud kruis langs de weg?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Mamert de Vienne"
+      url: "https://fr.wikipedia.org/wiki/Mamert_de_Vienne"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Jours des Rogations"
+      url: "https://fr.wikipedia.org/wiki/Rogations"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-13-transhumance
+  jaarlijks: "05-13"
+  categorie: streektraditie
+  primair: ja
+  kop: "Met de kudde de berg op"
+  opening: "Eind mei trekken in de bergen de eerste kuddes naar de zomerweiden. Die tocht staat sinds 2023 op de lijst van het immaterieel erfgoed van de UNESCO."
+  tekst: |
+    Transhumance is het seizoensgebonden trekken van vee tussen winterweiden en zomerweiden. In Europa duurt het zomerseizoen op de bergweiden meestal van eind mei tot half oktober.
+
+    Elke streek heeft er een eigen woord voor. In de Franse Alpen spreekt men van alpages, in de Pyreneeën van estives, in het Centraal Massief van montagnes en in de Vogezen van chaumes. Vroeger liepen de kuddes lange afstanden over oude veedrijfpaden, tegenwoordig gaat een deel per vrachtwagen.
+
+    In 2020 kwam de transhumance op de Franse lijst van immaterieel erfgoed. Op 6 december 2023 volgde de UNESCO-lijst, samen met andere landen rond de Middellandse Zee en in de Alpen. De gewoonte is minstens vierduizend jaar oud.
+
+    Heb jij ooit een kudde door een dorpsstraat zien trekken?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Transhumance"
+      url: "https://fr.wikipedia.org/wiki/Transhumance"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-14-cerises-de-ceret
+  jaarlijks: "05-14"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  banner: languedoc
+  items: ["kersen-abrikozen"]
+  gebied: ["66"]
+  kop: "De eerste kersen gaan naar de president"
+  opening: "Céret, in de Pyrénées-Orientales, is bekend om zijn vroege kersen. Al sinds 1932 gaat een kistje van de eerste oogst naar het Élysée."
+  tekst: |
+    De naam Céret komt volgens onderzoekers waarschijnlijk van een Latijns woord voor een plek met kersenbomen. Toch werd het stadje eind negentiende eeuw vooral bekend om zijn hazelnoten. De kersenteelt groeide pas echt vanaf de jaren twintig.
+
+    In mei 1932 werden kersen uit Céret voor het eerst per vliegtuig naar Parijs gebracht en aan de president van de republiek aangeboden. Die gewoonte bestaat nog steeds: elk jaar gaat er een kistje van de eerste kersen naar het Élysée.
+
+    In de jaren zestig produceerde Céret duizenden tonnen vroege kersen, nu is dat veel minder. Eind mei is er in het stadje een Fête de la cerise.
+
+    Waar haal jij je eerste kersen van het seizoen?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Céret"
+      url: "https://fr.wikipedia.org/wiki/C%C3%A9ret"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-15-nuit-des-musees
+  jaarlijks: "05-15"
+  categorie: kunst
+  primair: ja
+  kop: "Eén avond per jaar ’s nachts naar het museum"
+  opening: "In mei is er een zaterdagavond waarop musea in heel Europa tot laat opengaan, meestal gratis. Het idee kwam uit Berlijn."
+  tekst: |
+    In 1997 hield Berlijn een Lange Nacht der Museen. Frankrijk nam het idee over en liet vanaf 1999 op een lentedag alle musea gratis open: het Printemps des musées. Sinds 2005 heet het de Nuit européenne des musées en is het een avondactiviteit.
+
+    Musea openen dan van de schemering tot ongeveer middernacht. Er zijn rondleidingen, voorstellingen en projecties. Volgens de Franse toerismeorganisatie doen er in Frankrijk zo’n 1.300 musea mee.
+
+    Meestal valt de avond op de zaterdag die het dichtst bij 18 mei ligt, de Internationale Museumdag. Maar niet altijd: in 2022 was het 14 mei. Kijk dus elk jaar op de officiële website welke datum geldt.
+
+    Welk museum in jouw streek zou je graag eens bij avond zien?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Nuit européenne des musées"
+      url: "https://fr.wikipedia.org/wiki/Nuit_europ%C3%A9enne_des_mus%C3%A9es"
+      geraadpleegd: "2027-01-02"
+    - houder: "France.fr (Atout France)"
+      titel: "Nuit européenne des musées"
+      url: "https://www.france.fr/fr/evenement/nuit-europeenne-musees/"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Datum en programma van de Nuit européenne des musées"
+    url: "https://nuitdesmusees.culture.gouv.fr/"
+  status: concept
+
+- id: verhaal-jaarlijks-05-19-pont-ile-de-re
+  jaarlijks: "05-19"
+  categorie: wetenschap-en-techniek
+  primair: ja
+  jaartal: 1988
+  banner: poitou
+  gebied: ["17"]
+  kop: "De brug die van Ré geen echt eiland meer maakte"
+  opening: "Op 19 mei 1988 ging de brug naar het Île de Ré open voor het verkeer. Daarvoor stond je soms urenlang in de rij voor de veerboot."
+  tekst: |
+    De brug loopt in een bocht van bijna drie kilometer van La Pallice, bij La Rochelle, naar Rivedoux-Plage op het eiland. Op het hoogste punt ligt het wegdek 42 meter boven zee.
+
+    Voor de brug kwam, ging alles met veerboten. Het aantal overtochten steeg van 40.000 in 1947 naar meer dan twee miljoen in 1967. In de zomer kon het wachten oplopen tot meer dan zes uur, en bij slecht weer voer er helemaal niets. Voor een spoedgeval moest een helikopter uit Poitiers komen.
+
+    De bouw begon in februari 1987 en ging snel. Niet iedereen was blij: tegenstanders stapten naar de rechter, maar toen die in november 1988 uitspraak deed, stond de brug er al.
+
+    Ben jij al eens met de fiets over de brug gereden?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Pont de l’île de Ré"
+      url: "https://fr.wikipedia.org/wiki/Pont_de_l%27%C3%AEle_de_R%C3%A9"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-20-balzac
+  jaarlijks: "05-20"
+  categorie: geboortedag
+  primair: ja
+  jaartal: 1799
+  gebied: ["37"]
+  kop: "Balzac, de schrijver die een hele samenleving beschreef"
+  opening: "Op 20 mei 1799 werd in Tours Honoré de Balzac geboren. Hij schreef meer dan negentig romans en verhalen."
+  tekst: |
+    Balzac wilde de Franse samenleving van zijn tijd in kaart brengen zoals een bioloog dieren beschrijft. Hij bracht zijn romans en verhalen samen onder één titel: La Comédie humaine. Daarin staan boeken die nog altijd worden gelezen, zoals Le Père Goriot en Eugénie Grandet.
+
+    Zijn eigen leven was net zo woelig als dat van zijn personages. Hij verhuisde vaak, ging failliet, maakte schulden en moest zich soms verstoppen voor schuldeisers. Hij logeerde graag op kastelen, onder meer in Saché, niet ver van Tours.
+
+    De Touraine komt ook in zijn werk terug, bijvoorbeeld in Le Lys dans la vallée. Balzac stierf op 18 augustus 1850 in Parijs.
+
+    Heb jij een roman van Balzac gelezen, in het Frans of in vertaling?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Honoré de Balzac"
+      url: "https://fr.wikipedia.org/wiki/Honor%C3%A9_de_Balzac"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-21-lindbergh-le-bourget
+  jaarlijks: "05-21"
+  categorie: wetenschap-en-techniek
+  primair: ja
+  jaartal: 1927
+  kop: "Zonder tussenstop van New York naar Le Bourget"
+  opening: "Op de avond van 21 mei 1927 landde een klein vliegtuigje op Le Bourget, bij Parijs. Er stonden zo’n 200.000 mensen te kijken."
+  tekst: |
+    De Amerikaanse piloot Charles Lindbergh was de ochtend ervoor opgestegen bij New York, in zijn eentje, in de Spirit of St. Louis. Hij vloog langs Canada en Newfoundland over de oceaan, zag de volgende middag Ierland en kwam ’s avonds boven Cherbourg.
+
+    Kort na tien uur ’s avonds Parijse tijd landde hij op Le Bourget, na ongeveer 5.800 kilometer en 33,5 uur vliegen. Het was de eerste solovlucht over de Atlantische Oceaan zonder tussenstop.
+
+    Hij won er een prijs van 25.000 dollar mee, uitgeloofd door Raymond Orteig, een Amerikaanse zakenman van Franse afkomst, voor de eerste vlucht zonder tussenstop tussen New York en Parijs.
+
+    Vlieg jij nog weleens vanuit Frankrijk naar Nederland of België?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Spirit of St. Louis"
+      url: "https://fr.wikipedia.org/wiki/Spirit_of_St._Louis"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-22-dune-du-pilat
+  jaarlijks: "05-22"
+  categorie: uitstapje
+  primair: ja
+  banner: aquitaine
+  gebied: ["33"]
+  kop: "De hoogste duin van Europa schuift langzaam het bos in"
+  opening: "Aan de ingang van het Bassin d’Arcachon ligt de Dune du Pilat. Hij is ruim honderd meter hoog en staat niet stil."
+  tekst: |
+    In 2023 was de duin 103,6 meter hoog, de hoogste van Europa. Hij is bijna drie kilometer lang en ruim zeshonderd meter breed, en bevat ongeveer 55 miljoen kubieke meter zand. Hij ligt in Pyla-sur-Mer, in de gemeente La Teste-de-Buch.
+
+    De duin verplaatst zich. Aan de oostkant schuift hij het dennenbos in, met één tot vijf meter per jaar, en bedekt daarbij bomen. De kant aan zee loopt zacht op, de kant aan het bos is veel steiler.
+
+    Dat merk je als je hem beklimt: naar boven is het zwoegen door los zand, maar op de top zie je de oceaan, het bassin en het bos tegelijk. Neem water mee en trek makkelijke schoenen aan.
+
+    Ben jij al eens boven op de Dune du Pilat geweest?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Dune du Pilat"
+      url: "https://fr.wikipedia.org/wiki/Dune_du_Pilat"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-23-cascades-du-herisson
+  jaarlijks: "05-23"
+  categorie: uitstapje
+  primair: ja
+  banner: franche-comte
+  gebied: ["39"]
+  kop: "Eenendertig watervallen in één Jura-dal"
+  opening: "In het merengebied van de Jura stort een riviertje zich over een paar kilometer bijna driehonderd meter naar beneden."
+  tekst: |
+    De Hérisson ontspringt bij het meer van Bonlieu en stroomt eerst rustig over een hoogvlakte op ongeveer achthonderd meter. Dan duikt hij een reculée in, een typisch Jura-dal dat doodloopt tegen een rotswand.
+
+    Over zo’n drie kilometer zakt de rivier bijna driehonderd meter, in 31 sprongen, waarvan zeven grote watervallen. De Cascade de l’Éventail is 65 meter hoog, de Grand Saut 60 meter en de Saut Girard 35 meter. Een wandelpad en uitkijkpunten volgen de watervallen van boven naar beneden.
+
+    Onderaan loopt het dal uit in een vlakke vallei met twee meren, tot aan het dorp Doucier. De rivier mondt uiteindelijk uit in de Ain.
+
+    Wandel jij liever langs watervallen of langs een meer?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Hérisson (rivière)"
+      url: "https://fr.wikipedia.org/wiki/H%C3%A9risson_(rivi%C3%A8re)"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-25-brocciu
+  jaarlijks: "05-25"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  banner: corse
+  gebied: ["2A", "2B"]
+  kop: "Corsicaanse kaas uit wat er overblijft"
+  opening: "Brocciu is de bekendste kaas van Corsica. Hij wordt gemaakt van de wei die overblijft als er al kaas is gemaakt."
+  tekst: |
+    Bij het kaasmaken blijft er vocht over: de wei, in het Frans petit-lait of lactosérum. Op Corsica gooien ze dat niet weg. De wei van schapenmelk of geitenmelk wordt verwarmd, er gaat zout en een beetje verse melk bij, en bij ongeveer negentig graden komen er vlokken boven. Die worden afgeschept en laten uitlekken in vormpjes.
+
+    Zo ontstaat een zachte, verse kaas. Wordt hij gezouten en gerijpt, dan heet hij brocciu passu. Sinds 1998 is de naam beschermd als AOC en sinds 2003 als AOP. Brocciu voor de verkoop moet op Corsica zelf worden gemaakt.
+
+    Er is alleen brocciu als er melk is, van oktober tot juni. In mei zit je dus aan het eind van het seizoen. Je vindt hem vers, maar ook in gerechten als de imbrucciata, een zoete kaastaart.
+
+    Heb jij brocciu al eens geproefd?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Brocciu"
+      url: "https://fr.wikipedia.org/wiki/Brocciu"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-26-vigieau
+  jaarlijks: "05-26"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: zomermoestuin
+  kop: "Mag je je tuin nog sproeien?"
+  opening: "Bij droogte kan de prefect het gebruik van water beperken. Op VigiEau zie je per adres welke regels gelden."
+  tekst: |
+    Bij een dreigend watertekort neemt de prefect van het departement maatregelen. Er zijn vier niveaus. Bij vigilance wordt je alleen gevraagd zuinig te zijn. Bij alerte gelden beperkingen voor onder meer het sproeien van de tuin, het vullen van een zwembad en het wassen van de auto. Bij alerte renforcée worden die regels strenger.
+
+    Bij crise mag water alleen nog worden gebruikt voor het hoognodige, zoals drinkwater, gezondheid en veiligheid. Dan is bijvoorbeeld ook het vullen of bijvullen van een privézwembad verboden.
+
+    Op de site VigiEau vul je je adres in en zie je meteen welke maatregelen er voor jouw plek gelden. Je kunt je er ook aanmelden voor een mail als er iets verandert.
+
+    Vang jij regenwater op voor je moestuin?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Sécheresse : consultez les restrictions d’eau dans votre département"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A18382?lang=fr"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Regels voor water bij jou in de buurt op VigiEau"
+    url: "https://vigieau.gouv.fr/"
+  status: concept
+
+- id: verhaal-jaarlijks-05-27-conseil-national-resistance
+  jaarlijks: "05-27"
+  categorie: herdenking
+  primair: ja
+  jaartal: 1943
+  banner: bevrijding
+  items: ["dag-van-de-resistance"]
+  kop: "Een geheime vergadering in de rue du Four"
+  opening: "Op 27 mei 1943 kwamen in een appartement in Parijs de leiders van het Franse verzet voor het eerst samen. Sinds 2013 is dit de nationale dag van het verzet."
+  tekst: |
+    In 1943 bestond het Franse verzet uit veel losse groepen, met elk hun eigen leiders en ideeën. Generaal de Gaulle, die vanuit Londen leiding gaf aan het Vrije Frankrijk, stuurde Jean Moulin om ze bij elkaar te brengen.
+
+    Op 27 mei 1943 lukte dat. In een appartement op de eerste verdieping van de rue du Four 48, in het zesde arrondissement van Parijs, hield de Conseil national de la Résistance zijn eerste, geheime vergadering, met Jean Moulin als voorzitter. Er zaten vertegenwoordigers van verzetsbewegingen, vakbonden en politieke partijen.
+
+    Een gedenkplaat op het gebouw herinnert aan die bijeenkomst. Sinds een wet van 2013 is 27 mei de journée nationale de la Résistance.
+
+    Is er in jouw streek een plek die aan het verzet herinnert?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Conseil national de la Résistance"
+      url: "https://fr.wikipedia.org/wiki/Conseil_national_de_la_R%C3%A9sistance"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-29-sacre-du-printemps
+  jaarlijks: "05-29"
+  categorie: muziek
+  primair: ja
+  jaartal: 1913
+  kop: "Een ballet dat Parijs op zijn kop zette"
+  opening: "Op 29 mei 1913 ging in Parijs Le Sacre du printemps in première. De avond eindigde in een van de beroemdste rellen uit de muziekgeschiedenis."
+  tekst: |
+    De Ballets russes van Serge de Diaghilev brachten het stuk in het gloednieuwe Théâtre des Champs-Élysées. De muziek was van Igor Stravinsky, de choreografie van Vaslav Nijinski en Pierre Monteux dirigeerde.
+
+    Het ballet verbeeldt een heidens lenteritueel in het oude Rusland. Ritme staat centraal, zowel in de muziek als in de dans. Het publiek reageerde met zoveel tumult dat de première nog altijd als schandaal bekendstaat.
+
+    Het succes kwam later. In april 1914 werd het werk in Parijs als concert uitgevoerd en toen werd het wel een triomf. Nu geldt de partituur als een van de belangrijkste muziekstukken van de twintigste eeuw.
+
+    Vind jij de Sacre mooi, of snap je het tumult van toen?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Le Sacre du printemps"
+      url: "https://fr.wikipedia.org/wiki/Le_Sacre_du_printemps"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-05-31-varen-zonder-vaarbewijs
+  jaarlijks: "05-31"
+  categorie: uitstapje
+  primair: ja
+  banner: bourgogne
+  kop: "Met een huurboot de kanalen op, zonder vaarbewijs"
+  opening: "Een week varen over een Frans kanaal kan zonder vaarbewijs. Dat komt door een aparte regeling voor huurboten."
+  tekst: |
+    Voor een eigen motorboot op de rivieren en kanalen heb je in Frankrijk meestal een vaarbewijs nodig. Voor een gehuurde woonboot geldt een uitzondering: de coche de plaisance. Dat is een boot van vijf tot vijftien meter met slaapplaatsen, waarvan de snelheid is begrensd.
+
+    De verhuurder moet erkend zijn en je zelf leren varen voordat je vertrekt. Daarna krijg je een tijdelijke carte de plaisance. Die geldt alleen voor die boot, voor het afgesproken traject en voor de duur van de huur, en alleen op vaarwegen die als rustig bekendstaan. De verhuurder kan de tocht stilleggen bij hoog water of slecht weer.
+
+    Je vaart niet snel, en sluizen kosten tijd. Maar daar gaat het ook om.
+
+    Heb jij al eens een boottocht over een Frans kanaal gemaakt?
+  bronnen:
+    - houder: "Ministère de la Mer"
+      titel: "Pratique de la navigation de plaisance et des activités nautiques en eau douce"
+      url: "https://www.mer.gouv.fr/pratique-de-la-navigation-de-plaisance-et-des-activites-nautiques-en-eau-douce-lacs-rivieres-et"
+      geraadpleegd: "2027-01-02"
+    - houder: "Bateaux.com"
+      titel: "Piloter un bateau fluvial sans permis, mais comment est-ce possible ?"
+      url: "https://www.bateaux.com/article/40366/piloter-un-bateau-fluvial-sans-permis-mais-comment-est-ce-possible"
+      geraadpleegd: "2027-01-02"
+  status: concept

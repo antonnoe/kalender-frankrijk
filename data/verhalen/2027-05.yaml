@@ -1,0 +1,246 @@
+# Mei 2027, verhalen die alleen in 2027 kloppen | concept, aangeleverd 2-1-2027.
+# Elke bron is op 2-1-2027 met curl opgehaald en gelezen; feiten die de gelezen bronnen niet dragen staan niet in de
+# tekst. Status concept tot een tweede controleur en de eigenaar akkoord geven.
+- id: verhaal-2027-05-06-ascension
+  datum: "2027-05-06"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: hemelvaart
+  items: ["feestdag-2027-05-06-ascension"]
+  kop: "Hemelvaart valt altijd op een donderdag"
+  opening: "Vandaag is het Hemelvaartsdag, in Frankrijk l’Ascension. Een feestdag, maar niet voor iedereen automatisch een vrije dag."
+  tekst: |
+    Hemelvaart wordt veertig dagen na Pasen gevierd, tellend vanaf paaszondag. Daardoor valt de dag altijd op een donderdag, ergens tussen 30 april en 3 juni. Pasen viel dit jaar op 28 maart, dus Hemelvaart is donderdag 6 mei.
+
+    In Frankrijk staat Ascension op de lijst van wettelijke feestdagen. Toch is alleen 1 mei voor alle werknemers verplicht een vrije dag. Of je op de andere feestdagen vrij bent, hangt af van de collectieve arbeidsovereenkomst of een akkoord in het bedrijf. In Nederland is het net zo: een feestdag geeft geen wettelijk recht op een vrije dag, dat staat in de cao of het contract.
+
+    Wie een afspraak bij een bedrijf of loket heeft, doet er goed aan die voor deze week even na te kijken.
+
+    Ben jij vandaag vrij, of gaat het werk gewoon door?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Ascension (fête)"
+      url: "https://fr.wikipedia.org/wiki/Ascension_(f%C3%AAte)"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service-Public.fr"
+      titel: "Jours fériés et ponts dans le secteur privé"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2405"
+      geraadpleegd: "2027-01-02"
+    - houder: "Rijksoverheid"
+      titel: "Wat zijn de officiële feestdagen in Nederland?"
+      url: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsovereenkomst-en-cao/officiele-feestdagen"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-05-07-faire-le-pont
+  datum: "2027-05-07"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: hemelvaart
+  items: ["pont-ascension-2027", "school-pont-de-l-ascension-2027-05-07-abc"]
+  kop: "Vandaag maakt Frankrijk de brug"
+  opening: "Een vrije donderdag, dan een weekend. Wat zit daartussen? Een vrijdag die veel Fransen overslaan: faire le pont."
+  tekst: |
+    Faire le pont betekent letterlijk een brug slaan, hier tussen een feestdag en het weekend. Na Hemelvaart op donderdag nemen veel mensen de vrijdag vrij. Voor scholen is het dit jaar vastgelegd: in de zones A, B en C hebben leerlingen op vrijdag 7 mei geen les.
+
+    Voor werknemers bestaat er geen wettelijke regel. Een brugdag kan in een cao of akkoord staan, of de werkgever beslist erover. De uren die daardoor wegvallen, mogen binnen twaalf maanden ervoor of erna worden ingehaald, zonder toeslag.
+
+    Merk je vandaag dat het stiller is? Kantoren, artsenpraktijken en vaklieden kunnen dicht zijn. Op de weg kan het juist drukker zijn.
+
+    Maak jij de brug, of geniet je van de rust terwijl anderen weg zijn?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Jours fériés et ponts dans le secteur privé"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2405"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service-Public.fr"
+      titel: "Quel est le calendrier des vacances scolaires 2026-2027 et 2027-2028 ?"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F31952"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-05-12-cannes-80
+  datum: "2027-05-12"
+  categorie: film
+  primair: ja
+  banner: filmfestival
+  plaats: {naam: "Cannes", insee: "06029"}
+  gebied: ["06"]
+  kop: "Cannes wordt tachtig"
+  opening: "Sinds gisteren ligt de rode loper weer op de Croisette. Het filmfestival van Cannes houdt dit jaar zijn tachtigste editie, van 11 tot en met 22 mei."
+  tekst: |
+    Het festival had eigenlijk al in 1939 moeten beginnen. De eerste editie stond gepland op 1 september van dat jaar, maar werd afgelast toen de Tweede Wereldoorlog uitbrak.
+
+    De eerste echte editie kwam er na de oorlog, van 20 september tot 5 oktober 1946, in de zalen van het gemeentelijk casino. Pas vanaf 1951 valt het festival in het voorjaar. De Gouden Palm, de Palme d’or, bestaat sinds 1955. Daarvoor kreeg de beste film een grand prix.
+
+    De grote voorstellingen zijn in het Palais des festivals. De meeste vertoningen zijn voor mensen uit de filmwereld en de pers, maar ook als gewone bezoeker kun je langs de Croisette de sfeer proeven.
+
+    Welke Franse film heeft jou het meest geraakt?
+  bronnen:
+    - houder: "Festival de Cannes"
+      titel: "Événements"
+      url: "https://www.festival-cannes.com/evenements/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Festival de Cannes"
+      url: "https://fr.wikipedia.org/wiki/Festival_de_Cannes"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-05-16-pentecote
+  datum: "2027-05-16"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: pinksteren
+  items: ["eerste-pinksterdag"]
+  kop: "Vijftig dagen na Pasen"
+  opening: "Vandaag is het Pinksteren, la Pentecôte. Morgen is in Frankrijk de officiële feestdag, net als tweede pinksterdag in Nederland."
+  tekst: |
+    Het woord Pentecôte komt van het Griekse woord voor de vijftigste dag. Pinksteren valt op de zevende zondag na Pasen, vijftig dagen als je paaszondag meetelt. De datum schuift dus mee met Pasen en ligt altijd tussen 10 mei en 13 juni.
+
+    Op de Franse lijst van feestdagen staat niet deze zondag, maar morgen, de lundi de Pentecôte. In Nederland zijn zondag en maandag allebei officiële feestdagen. In 2027 is het dus een lang weekend, en dat zo kort na Hemelvaart.
+
+    In de kerk is Pinksteren het feest waarop de heilige Geest neerdaalde op de leerlingen van Jezus. Sinds 2018 wordt op pinkstermaandag in de katholieke kerk ook Maria als moeder van de kerk gevierd.
+
+    Wat doe jij dit pinksterweekend?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Pentecôte"
+      url: "https://fr.wikipedia.org/wiki/Pentec%C3%B4te"
+      geraadpleegd: "2027-01-02"
+    - houder: "Calendrier API (Etalab)"
+      titel: "Jours fériés 2027, métropole"
+      url: "https://calendrier.api.gouv.fr/jours-feries/metropole/2027.json"
+      geraadpleegd: "2027-01-02"
+    - houder: "Rijksoverheid"
+      titel: "Wat zijn de officiële feestdagen in Nederland?"
+      url: "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsovereenkomst-en-cao/officiele-feestdagen"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-05-17-journee-de-solidarite
+  datum: "2027-05-17"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: pinksteren
+  items: ["feestdag-2027-05-17-lundi-de-pentecote"]
+  kop: "Vrij op pinkstermaandag, of toch niet?"
+  opening: "Voor de een is het een vrije dag, voor de ander een werkdag zonder loon. Dat heeft te maken met de hete zomer van 2003."
+  tekst: |
+    In de zomer van 2003 stierven in Frankrijk tijdens een hittegolf bijna twintigduizend mensen, vooral ouderen. Daarna kwam in 2004 een wet die een extra werkdag invoerde om de zorg voor ouderen en mensen met een handicap te betalen: de journée de solidarité.
+
+    Die dag viel eerst op pinkstermaandag. Sinds 2008 is de keuze vrij. Volgens Service-Public gaat het om zeven uur extra werk, en de dag hoeft niet op pinkstermaandag of een andere feestdag te vallen. De werkgever of een akkoord in het bedrijf of de sector kiest, maar nooit 1 mei. Een werknemer met een vast maandloon krijgt die uren niet extra betaald. De werkgever betaalt zelf een bijdrage aan de zorgkas.
+
+    Sommige bedrijven laten hun mensen vandaag werken, andere niet.
+
+    Hoe is het geregeld bij jou of bij je kinderen?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Journée de solidarité d’un salarié du secteur privé"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F39809"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Journée de solidarité envers les personnes âgées et handicapées"
+      url: "https://fr.wikipedia.org/wiki/Journ%C3%A9e_de_solidarit%C3%A9_envers_les_personnes_%C3%A2g%C3%A9es"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-05-18-roland-garros
+  datum: "2027-05-18"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: parijs
+  items: ["roland-garros-2027"]
+  gebied: ["75"]
+  kop: "Het tennistoernooi is vernoemd naar een piloot"
+  opening: "In Parijs wordt weer getennist op het rode gravel van Roland-Garros, dit jaar van 17 mei tot en met 6 juni. Maar wie was Roland Garros eigenlijk?"
+  tekst: |
+    Roland Garros werd in 1888 geboren in Saint-Denis, op La Réunion. Hij leerde zichzelf vliegen en werd een van de bekende luchtvaartpioniers van zijn tijd.
+
+    Op 23 september 1913 vloog hij als eerste zonder tussenstop over de Middellandse Zee, van Fréjus-Saint-Raphaël naar Bizerte in Tunesië. De vlucht duurde bijna acht uur, en onderweg kreeg hij twee keer motorpech. In de Eerste Wereldoorlog werd hij gevechtspiloot. Op 5 oktober 1918, een dag voor zijn dertigste verjaardag, werd hij bij Vouziers in de Ardennen neergeschoten.
+
+    Het tennisstadion in Parijs dat in 1928 openging, kreeg zijn naam. Het Franse grandslamtoernooi heet daarom officieel de Internationaux de France de Roland-Garros.
+
+    Kijk jij mee naar Roland-Garros?
+  bronnen:
+    - houder: "Roland-Garros (FFT)"
+      titel: "Roland-Garros 2027, le site officiel"
+      url: "https://www.rolandgarros.com/fr-fr"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Roland Garros (aviator)"
+      url: "https://en.wikipedia.org/wiki/Roland_Garros_(aviator)"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-05-24-aangifte-inkomstenbelasting
+  datum: "2027-05-24"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: belasting
+  items: ["fr-aangifte-ib-2027"]
+  kop: "Je Franse belastingaangifte, al nagekeken?"
+  opening: "De aangifte over 2026 loopt sinds april. Voor wie een Nederlands of Belgisch pensioen of andere buitenlandse inkomsten heeft, is er vaak iets extra te doen."
+  tekst: |
+    Volgens Service-Public begon de aangifte 2027 over de inkomsten van 2026 in april. Online aangifte doen is verplicht als je thuis internet hebt. Lukt dat niet, of is er waar je woont geen mobiel netwerk, dan mag het op papier.
+
+    Sommige mensen krijgen een déclaration automatique. Dat kan alleen als je in 2026 uitsluitend belast werd op inkomsten die de fiscus al kende en je situatie niet veranderde. Je krijgt dan in het voorjaar een overzicht dat je moet nakijken.
+
+    Inkomsten uit het buitenland staan niet vooraf ingevuld. Daarvoor is er formulier 2047. De uiterste datum voor jouw aangifte staat op impots.gouv.fr.
+
+    Is je aangifte al de deur uit? Of zit je nog met een vraag over een vakje?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Impôt sur le revenu : déclaration 2027 des revenus de 2026"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F358"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Je aangifte en de uiterste datum op impots.gouv.fr"
+    url: "https://www.impots.gouv.fr/particulier"
+  status: concept
+
+- id: verhaal-2027-05-28-fete-des-voisins
+  datum: "2027-05-28"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: burenfeest
+  items: ["fete-des-voisins-2027"]
+  kop: "Een borrel met de buren, op straat of op de binnenplaats"
+  opening: "Eind mei of begin juni nodigen buren in heel Frankrijk elkaar uit voor de Fête des voisins. Het begon in 1999 in één Parijse straat."
+  tekst: |
+    De Fête des voisins ontstond officieel in 1999 in de rue Vernier in het zeventiende arrondissement van Parijs. Het idee: buren leren elkaar kennen, zodat niemand vereenzaamt. In Toulouse bestonden al sinds 1991 buurtmaaltijden, en ook in België waren er straatfeesten en barbecues met de buren.
+
+    Vanaf 2000 steunden de Franse burgemeesters en de sociale woningbouw het initiatief. Tot 2009 was het op de laatste dinsdag van mei. Sinds 2010 is het op de laatste vrijdag van mei of de eerste vrijdag van juni. Dit jaar zijn dat 28 mei en 4 juni. De officiële datum voor 2027 is nog niet bekendgemaakt.
+
+    Sinds 2004 bestaat er ook een Europese burendag, in steden verspreid over Europa.
+
+    Organiseer jij iets met je buren, of word je uitgenodigd?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Fête des voisins"
+      url: "https://fr.wikipedia.org/wiki/F%C3%AAte_des_voisins"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-05-30-fete-des-meres
+  datum: "2027-05-30"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: moederdag
+  items: ["fete-des-meres-2027"]
+  kop: "Moederdag staat in Frankrijk in de wet"
+  opening: "Vandaag is het Fête des mères, drie weken na Moederdag in Nederland. De datum is sinds 1950 wettelijk geregeld."
+  tekst: |
+    Het dorp Artas in de Isère noemt zichzelf de bakermat van de Franse moederdag. Op 10 juni 1906 werden daar twee moeders van negen kinderen gehuldigd. Na de Eerste Wereldoorlog kreeg het idee meer aanhang, onder meer door Amerikaanse soldaten die een Mother’s Day kenden. In 1926 werd de dag officieel erkend.
+
+    De wet van 24 mei 1950 legt vast dat de Republiek elk jaar de moeders eert. De datum is de laatste zondag van mei. Valt die samen met Pinksteren, dan schuift het feest naar de eerste zondag van juni. Pinksteren was dit jaar al op 16 mei, dus het is vandaag, 30 mei.
+
+    Net als elders is de dag flink commercieel geworden. Bloemen, een kaart of een ontbijt op bed zijn nog altijd de klassiekers.
+
+    Vier jij twee keer moederdag, in mei in Nederland en nu weer in Frankrijk?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Fête des Mères"
+      url: "https://fr.wikipedia.org/wiki/F%C3%AAte_des_M%C3%A8res"
+      geraadpleegd: "2027-01-02"
+  status: concept

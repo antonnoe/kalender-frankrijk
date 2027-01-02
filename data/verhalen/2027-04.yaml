@@ -12,7 +12,7 @@
   tekst: |
     De scholen in de academies Créteil, Montpellier, Parijs, Toulouse en Versailles gaan maandag 19 april weer open. Zone A volgt op 10 april, zone B op 17 april.
 
-    Aan de Loire en haar zijrivieren staan bij elkaar bijna drieduizend kastelen, vooral in Centre-Val de Loire en Pays de la Loire. De meeste zijn in de vijftiende en zestiende eeuw herbouwd of flink verbouwd, toen het Franse hof in deze streek woonde. De Valois-koningen haalden Italiaanse kunstenaars naar de Loire, onder wie Leonardo da Vinci.
+    Tot de kastelen van de Loire worden bij elkaar bijna drieduizend kastelen gerekend, vooral in Centre-Val de Loire en Pays de la Loire. De meeste zijn in de vijftiende en zestiende eeuw herbouwd of flink verbouwd, toen het Franse hof in deze streek woonde. De Valois-koningen haalden Italiaanse kunstenaars naar de Loire, onder wie Leonardo da Vinci.
 
     Veel kastelen zijn gebouwd van tuffeau, een lichte kalksteen. Het dal tussen Sully-sur-Loire en Chalonnes-sur-Loire staat op de Werelderfgoedlijst van Unesco.
 
@@ -21,7 +21,7 @@
     Welk kasteel aan de Loire zou jij een bezoeker als eerste aanraden?
   bronnen:
     - houder: "Service-Public.fr"
-      titel: "Vacances scolaires 2026-2027"
+      titel: "Quel est le calendrier des vacances scolaires 2026-2027 et 2027-2028 ?"
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F31952"
       geraadpleegd: "2027-01-02"
     - houder: "Wikipedia"
@@ -37,17 +37,17 @@
   banner: verkiezingen
   items: ["presidentielle-2027-1"]
   kop: "Van acht tot zeven in het stemlokaal"
-  opening: "Vandaag is de eerste ronde van de presidentsverkiezing. Wie de Franse nationaliteit heeft en op de kiezerslijst staat, kan tot 19 uur stemmen."
+  opening: "Vandaag is de eerste ronde van de presidentsverkiezing. Wie Frans is en op de kiezerslijst staat, kan tot 19 uur stemmen."
   tekst: |
     Bij de presidentsverkiezing zijn de stembureaus open van 8 tot 19 uur. De prefect kan de tijden verschuiven, maar nooit later dan 20 uur.
 
-    In het stemlokaal pak je een envelop en minstens twee stembiljetten, zodat niemand ziet wat je kiest. In het stemhokje, het isoloir, doe je één biljet in de envelop. Bij de urne controleert het bureau je identiteit. Alleen jij mag de envelop in de urne laten glijden. Daarna zet je je handtekening op de lijst.
+    In het stemlokaal kijkt het bureau eerst of je op de lijst van dat stembureau staat. Je pakt een envelop en minstens twee stembiljetten, zodat niemand ziet wat je kiest; je mag ook een biljet gebruiken dat thuis is bezorgd. In het stemhokje, het isoloir, doe je één biljet in de envelop. Bij de urne controleert het bureau je identiteit en of je maar één envelop hebt. Alleen jij mag de envelop in de urne laten glijden. Daarna zet je je handtekening op de lijst.
 
-    In een gemeente met 1000 inwoners of meer laat je een identiteitsbewijs zien. In kleinere gemeenten hoeft dat niet, maar bij twijfel kan de voorzitter erom vragen.
+    In een gemeente met 1000 inwoners of meer laat je een identiteitsbewijs zien. In kleinere gemeenten hoeft dat niet, maar bij twijfel over wie je bent kan de voorzitter van het stembureau vragen dat op een andere manier aan te tonen.
 
     Na sluiting begint meteen het tellen, in het openbaar.
 
-    Heb je alleen de Nederlandse of Belgische nationaliteit, dan stem je bij deze verkiezing niet mee.
+    Heb je alleen de Nederlandse of Belgische nationaliteit, dan stem je bij deze verkiezing niet mee. Als Europese burger in Frankrijk mag je alleen stemmen bij de gemeenteraadsverkiezingen en de Europese verkiezingen.
 
     Heb jij weleens gezien hoe het tellen in een Frans stemlokaal gaat?
   bronnen:
@@ -59,6 +59,10 @@
       titel: "Élection présidentielle 2027 : nouvelles dates"
       url: "https://www.service-public.gouv.fr/particuliers/actualites/A15053"
       geraadpleegd: "2027-01-02"
+    - houder: "Service-Public.fr"
+      titel: "Listes électorales : en cas de première inscription"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367"
+      geraadpleegd: "2027-01-02"
   status: concept
 
 - id: verhaal-2027-04-24-europese-zorgpas
@@ -69,9 +73,9 @@
   kop: "Kleinkinderen op bezoek? Stop de zorgpas in de koffer"
   opening: "In Nederland begint vandaag de meivakantie. Komen er kinderen of kleinkinderen logeren, dan is één pasje in hun portemonnee goud waard."
   tekst: |
-    Dat pasje is de Europese zorgpas, de EHIC. Het is een gratis pas. Wie tijdelijk in een ander EU-land is, kan er medisch noodzakelijke zorg in de openbare gezondheidszorg mee krijgen. Dat gebeurt onder dezelfde voorwaarden en tegen dezelfde kosten als voor de mensen die in dat land verzekerd zijn.
+    Dat pasje is de Europese zorgpas. Het is een gratis pas. Wie tijdelijk in een ander EU-land is (of in IJsland, Liechtenstein, Noorwegen, Zwitserland of het Verenigd Koninkrijk), kan er medisch noodzakelijke zorg in de openbare gezondheidszorg mee krijgen. Dat gebeurt onder dezelfde voorwaarden en tegen dezelfde kosten als voor de mensen die in dat land zelf verzekerd zijn. Je vraagt de pas aan bij je eigen zorgverzekeraar.
 
-    Let wel op. Gratis is die zorg dan niet altijd: wat thuis niets kost, kan in Frankrijk wel geld kosten. De pas dekt geen particuliere zorg en geen terugreis naar huis bij ziekte. Hij vervangt dus geen reisverzekering.
+    Let wel op. Gratis is die zorg dan niet altijd: wat thuis niets kost, kan in Frankrijk wel geld kosten. De pas dekt geen particuliere zorg en geen repatriëring. Hij vervangt dus geen reisverzekering.
 
     Vraag je gasten gerust of ze de pas bij zich hebben, voordat ze in de auto stappen.
 
@@ -79,7 +83,7 @@
   bronnen:
     - houder: "Europese Commissie"
       titel: "Europese zorgpas"
-      url: "https://ec.europa.eu/social/main.jsp?catId=559&langId=nl"
+      url: "https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/eu-social-security-coordination/european-health-insurance-card_nl"
       geraadpleegd: "2027-01-02"
   status: concept
 
@@ -120,9 +124,9 @@
   kop: "Koningsdag op een dinsdag, in Lelystad en in je eigen tuin"
   opening: "Vandaag viert Nederland de verjaardag van koning Willem-Alexander. In Frankrijk is het een gewone dinsdag, maar oranje mag altijd."
   tekst: |
-    Sinds 2014 is Koningsdag op 27 april. Valt die dag op een zondag, dan wordt het feest op zaterdag gevierd. Dit jaar is het gewoon dinsdag 27 april. De koninklijke familie bezoekt Lelystad; de NOS zendt het bezoek rechtstreeks uit.
+    Sinds 2014 is Koningsdag op 27 april. Valt die dag op een zondag, dan wordt het feest de dag ervoor gevierd. Dit jaar is het gewoon dinsdag 27 april. De koninklijke familie bezoekt Lelystad; de NOS zendt het bezoek rechtstreeks uit.
 
-    Het feest is ouder dan je misschien denkt. Op 31 augustus 1885 werd voor het eerst Prinsessedag gevierd, op de vijfde verjaardag van prinses Wilhelmina. Vanaf 1891 heette het Koninginnedag. Koningin Juliana vierde het op haar verjaardag, 30 april, en koningin Beatrix hield die datum aan, uit respect voor haar moeder.
+    Het feest is ouder dan je misschien denkt. Op 31 augustus 1885 werd voor het eerst Prinsessedag gevierd, op de vijfde verjaardag van prinses Wilhelmina. In 1891, toen Wilhelmina koningin was, werd de eerste echte Koninginnedag gevierd. Koningin Juliana vierde het vanaf 1949 op haar verjaardag, 30 april, en koningin Beatrix hield die datum aan, uit respect voor haar moeder.
 
     Zin om het samen te vieren? Kijk in de agenda van een Nederlandse vereniging bij jou in de buurt.
 
@@ -130,10 +134,10 @@
   bronnen:
     - houder: "Het Koninklijk Huis"
       titel: "Koningsdag"
-      url: "https://www.koninklijkhuis.nl/onderwerpen/koningsdag"
+      url: "https://www.koninklijkhuis.nl/onderwerpen/activiteiten-en-werkzaamheden/koningsdag"
       geraadpleegd: "2027-01-02"
     - houder: "Het Koninklijk Huis"
       titel: "Geschiedenis Koningsdag"
-      url: "https://www.koninklijkhuis.nl/onderwerpen/koningsdag/geschiedenis-koningsdag"
+      url: "https://www.koninklijkhuis.nl/onderwerpen/activiteiten-en-werkzaamheden/koningsdag/geschiedenis-koningsdag"
       geraadpleegd: "2027-01-02"
   status: concept

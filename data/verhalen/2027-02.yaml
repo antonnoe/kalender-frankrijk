@@ -1,4 +1,4 @@
-# Februari 2027, verhalen die alleen dit jaar kloppen | concept, 2-1-2027
+# Februari 2027, verhalen die alleen dit jaar kloppen | gecontroleerd, 2-1-2027
 # Alle verhalen staan op status concept. Feitencontrole 2-1-2027: elke bewering is naast de genoemde bronnen gelegd;
 # wat niet te bevestigen was, is uit de tekst gehaald. De bronnen zijn op 2-1-2027 echt gelezen.
 - id: verhaal-2027-02-03-registratie-kiezers-buitenland
@@ -27,7 +27,9 @@
     tekst: "Vertel hoe het registreren ging"
     url: "https://www.nederlanders.fr/nieuw"
   opmerking: "De pagina van de gemeente Den Haag over registreren gaf bij de controle een 403 voor automatische verzoeken en is daarom niet als bron opgenomen; Nederland Wereldwijd verwijst er zelf naar."
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-04-woord-soldes
   datum: "2027-02-04"
@@ -57,7 +59,9 @@
   vervolg:
     tekst: "Deel je beste koop van de soldes"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-05-zone-c
   datum: "2027-02-05"
@@ -83,7 +87,9 @@
   vervolg:
     tekst: "Vertel hoe je de vakantie merkt"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-06-skisterren
   datum: "2027-02-06"
@@ -113,7 +119,9 @@
   vervolg:
     tekst: "Vertel welke ster er gehaald is"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-09-bugnes-en-merveilles
   datum: "2027-02-09"
@@ -152,7 +160,9 @@
     tekst: "Vertel hoe ze bij jou heten"
     url: "https://www.nederlanders.fr/nieuw"
   opmerking: "Bij de controle weggelaten: de naam oreillettes en de verdeling van de streeknamen over het land; geen leesbare bron gevonden."
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-10-bloemenstrijd-nice
   datum: "2027-02-10"
@@ -190,7 +200,9 @@
   vervolg:
     tekst: "Geef een tip voor het carnaval"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-12-winterplicht-bergen
   datum: "2027-02-12"
@@ -216,7 +228,9 @@
   vervolg:
     tekst: "Deel je tip voor de weg naar de sneeuw"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-13-fete-du-citron
   datum: "2027-02-13"
@@ -264,7 +278,9 @@
   vervolg:
     tekst: "Vertel welk beeld je bijbleef"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-15-taxe-fonciere-betalen
   datum: "2027-02-15"
@@ -294,7 +310,9 @@
     tekst: "Deel hoe je je Franse belasting regelt"
     url: "https://www.nederlanders.fr/nieuw"
   opmerking: "Herschreven bij de feitencontrole: het tweede maandvoorschot op de 15e, tien voorschotten van januari tot oktober en een tiende van vorig jaar konden niet worden bevestigd (impots.gouv.fr gesloten tot 4 januari 2027). Nog te koppelen aan PEIL; id gewijzigd omdat kop en inhoud veranderden."
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-19-bison-fute-kleuren
   datum: "2027-02-19"
@@ -329,7 +347,9 @@
   vervolg:
     tekst: "Deel je tip voor een drukke reisdag"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-20-zone-b-en-nederland
   datum: "2027-02-20"
@@ -359,7 +379,9 @@
   vervolg:
     tekst: "Deel hoe je familiebezoek plant"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-22-vrije-woensdag
   datum: "2027-02-22"
@@ -385,7 +407,9 @@
     tekst: "Vertel hoe de schoolweek bij jou eruitziet"
     url: "https://www.nederlanders.fr/nieuw"
   opmerking: "Na te lopen: een recenter cijfer over het aandeel scholen met vier dagen (de pagina van education.gouv.fr gaf bij de controle een 403)."
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-27-salon-agriculture
   datum: "2027-02-27"
@@ -418,7 +442,9 @@
   vervolg:
     tekst: "Tip een hal of product op de beurs"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-02-28-koning-carnaval
   datum: "2027-02-28"
@@ -462,4 +488,6 @@
     tekst: "Vertel over een slotavond van carnaval"
     url: "https://www.nederlanders.fr/nieuw"
   opmerking: "Bij de controle gecorrigeerd: de verbranding is volgens het officiële programma op zaterdag 27 februari (22.45 uur, Promenade des Anglais), niet op de slotdag. Het programma staat onder voorbehoud van wijzigingen."
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar

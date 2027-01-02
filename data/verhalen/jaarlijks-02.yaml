@@ -1,4 +1,4 @@
-# Februari, verhalen die elk jaar op dezelfde datum kloppen | concept, 2-1-2027
+# Februari, verhalen die elk jaar op dezelfde datum kloppen | gecontroleerd, 2-1-2027
 # Alle verhalen staan op status concept. Feitencontrole 2-1-2027: elke bewering is naast de genoemde bronnen gelegd;
 # wat niet te bevestigen was, is uit de tekst gehaald. De bronnen zijn op 2-1-2027 echt gelezen.
 - id: verhaal-jaarlijks-02-01-crepe-of-galette
@@ -27,7 +27,9 @@
   vervolg:
     tekst: "Deel je favoriete vulling op het forum"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-02-chandeleur
   jaarlijks: "02-02"
@@ -56,7 +58,9 @@
   vervolg:
     tekst: "Vertel hoe jouw eerste crêpe ging"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-07-verdrag-van-maastricht
   jaarlijks: "02-07"
@@ -93,7 +97,9 @@
   vervolg:
     tekst: "Vertel hoe je je op de kieslijst zette"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-08-jules-verne
   jaarlijks: "02-08"
@@ -127,7 +133,9 @@
   vervolg:
     tekst: "Vertel welk boek van Verne je las"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-11-lourdes
   jaarlijks: "02-11"
@@ -164,7 +172,9 @@
   vervolg:
     tekst: "Deel je herinnering aan Lourdes"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-14-saint-valentin-indre
   jaarlijks: "02-14"
@@ -198,7 +208,9 @@
     tekst: "Vertel over een dorp met een bijzondere naam"
     url: "https://www.nederlanders.fr/nieuw"
   opmerking: "Afstand tot Issoudun hemelsbreed berekend uit de gemeentemiddelpunten van geo.api.gouv.fr (36209 en 36088), ongeveer 12 km."
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-16-route-du-mimosa
   jaarlijks: "02-16"
@@ -227,7 +239,9 @@
   vervolg:
     tekst: "Raad een etappe van de mimosaroute aan"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-17-moliere
   jaarlijks: "02-17"
@@ -259,7 +273,9 @@
   vervolg:
     tekst: "Vertel welk stuk van Molière je zag"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-18-truffelmarkten
   jaarlijks: "02-18"
@@ -290,7 +306,9 @@
   vervolg:
     tekst: "Raad een truffelmarkt aan"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-21-verdun
   jaarlijks: "02-21"
@@ -325,7 +343,9 @@
   vervolg:
     tekst: "Deel je indruk van de slagvelden"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-23-tartiflette
   jaarlijks: "02-23"
@@ -358,7 +378,9 @@
   vervolg:
     tekst: "Vertel wat er bij jou op tafel komt"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-24-revolutie-1848
   jaarlijks: "02-24"
@@ -392,7 +414,9 @@
   vervolg:
     tekst: "Deel een plek vol geschiedenis"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-25-renoir
   jaarlijks: "02-25"
@@ -430,7 +454,9 @@
   vervolg:
     tekst: "Deel een plek die aan Renoir doet denken"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-02-26-victor-hugo
   jaarlijks: "02-26"
@@ -460,4 +486,6 @@
   vervolg:
     tekst: "Deel je favoriete zin van Hugo"
     url: "https://www.nederlanders.fr/nieuw"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar

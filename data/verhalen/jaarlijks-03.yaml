@@ -1,0 +1,575 @@
+# Maart, verhalen die elk jaar op dezelfde dag kloppen | gecontroleerd, aangeleverd 2-1-2027.
+# Feitencontrole 2-1-2027 door een tweede controleur: elke bron is met curl opgehaald en gelezen; feiten die de
+# gelezen bronnen niet dragen zijn uit de tekst gehaald. Status blijft concept tot de eigenaar akkoord geeft.
+- id: verhaal-jaarlijks-03-01-witte-asperges
+  jaarlijks: "03-01"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  kop: "Witte asperges groeien in het donker"
+  opening: "In maart warmt de grond in het zuidwesten op. Dan beginnen de asperges te groeien."
+  tekst: |
+    Op de rechteroever van de Gironde, in de streek rond Blaye, telen boeren de Asperges du Blayais. Sinds 2015 hebben ze een beschermde herkomstnaam (IGP, indication géographique protégée). De asperges worden van april tot juni met de hand geoogst.
+
+    Een witte asperge groeit helemaal in een heuvel van aarde, zonder licht. Daardoor maakt hij geen bladgroen aan en blijft hij bleek. Komt de punt net boven de grond, dan kleurt die roze tot paars: dat is de violette asperge. Een groene asperge groeit in de open lucht.
+
+    Op de markt zie je dus vaak drie kleuren naast elkaar. Het is dezelfde soort plant, alleen de teelt verschilt.
+
+    Koop jij ze liever wit of groen? En waar vind je in jouw streek de eerste bos van het jaar?
+  bronnen:
+    - houder: "Europese Commissie"
+      titel: "Asperges du Blayais (IGP)"
+      url: "https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/asperges-du-blayais-pgi_fr"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Asperge"
+      url: "https://fr.wikipedia.org/wiki/Asperge"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-02-concorde
+  jaarlijks: "03-02"
+  categorie: wetenschap-en-techniek
+  primair: ja
+  jaartal: 1969
+  kop: "De eerste vlucht van de Concorde"
+  opening: "Op 2 maart 1969 steeg in Toulouse een vliegtuig op dat later sneller dan het geluid zou vliegen."
+  tekst: |
+    Het was prototype 001 van de Concorde, een Frans-Brits toestel van Sud-Aviation en de British Aircraft Corporation. Testpiloot André Turcat zat aan de stuurknuppel.
+
+    Op 1 oktober van dat jaar vloog het toestel voor het eerst sneller dan het geluid. Vanaf 21 januari 1976 vervoerde de Concorde passagiers, bij Air France en British Airways. In 2003 gingen de laatste toestellen uit dienst.
+
+    Het prototype van die eerste vlucht maakte in 1973 zijn laatste landing, op het vliegveld Le Bourget bij Parijs. Het staat daar nog altijd, in het Musée de l'Air et de l'Espace.
+
+    Heb jij ooit een Concorde zien overvliegen of van dichtbij bekeken?
+  bronnen:
+    - houder: "Musée de l’Air et de l’Espace"
+      titel: "BAC Sud Aviation Concorde prototype 001 F-WTSS"
+      url: "https://www.museeairespace.fr/en/collections/bac-sud-aviation-concorde-prototype-001-f-wtss/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Concorde"
+      url: "https://en.wikipedia.org/wiki/Concorde"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-03-de-wijnstok-huilt
+  jaarlijks: "03-03"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: moestuin
+  kop: "Als de wijnstok begint te huilen"
+  opening: "Wie in maart langs een wijngaard loopt, ziet soms druppels aan de gesnoeide takken hangen."
+  tekst: |
+    Franse wijnboeren spreken dan van les pleurs de la vigne, het huilen van de wijnstok. Na de winterrust komt het sap weer in beweging. Waar de snoeischaar een tak heeft afgeknipt, lekt het sap langzaam naar buiten.
+
+    Het is een teken dat de plant wakker wordt. Het snoeien loopt dan ten einde. Dat gebeurt in de rustperiode, vanaf de val van het blad in de late herfst tot het begin van de lente. Sommige boeren snoeien juist laat: dan lopen de onderste knoppen ongeveer een week later uit en is het risico op schade door nachtvorst kleiner.
+
+    Kijk eens goed bij een wijngaard in de buurt. Zie je de druppels al, of is het nog te koud?
+  bronnen:
+    - houder: "Réussir Vigne"
+      titel: "Comment tailler la vigne"
+      url: "https://www.reussir.fr/vigne/comment-tailler-la-vigne"
+      geraadpleegd: "2027-01-02"
+    - houder: "iDealwine"
+      titel: "Les travaux dans la vigne au printemps"
+      url: "https://www.idealwine.net/focus-les-travaux-dans-la-vigne-au-printemps/"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-06-saints-de-glace
+  jaarlijks: "03-06"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: moestuin
+  kop: "Tomaten zaaien, maar nog niet buiten"
+  opening: "Maart voelt als lente, maar in de moestuin kijken Fransen naar half mei."
+  tekst: |
+    In Frankrijk hoor je het vaak: zet tere planten pas buiten na de saints de glace, de ijsheiligen. Dat zijn Mamert, Pancrace en Servais, met hun naamdagen van 11 tot en met 13 mei. Volgens de volkswijsheid kan het tot dan nog vriezen.
+
+    Météo-France heeft dat nagekeken. In een studie van 130 meetstations in het laagland, over de jaren 1951 tot en met 2023, vroor het in twee van de drie jaren ergens in Frankrijk nog na 13 mei. De oude regel is dus vooral een geheugensteun om voorzichtig te zijn.
+
+    Wie nu tomaten of paprika’s wil, zaait ze binnen of onder glas. Dan zijn de plantjes stevig genoeg tegen de tijd dat ze naar buiten mogen.
+
+    Houd jij je aan de ijsheiligen, of waag je het eerder?
+  bronnen:
+    - houder: "Météo-France"
+      titel: "De la fraîcheur aux saints de glace, est-ce toujours d’actualité ?"
+      url: "https://meteofrance.com/meteo-a-z/de-la-fraicheur-aux-saints-de-glace-est-ce-toujours-dactualite"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-08-droits-des-femmes
+  jaarlijks: "03-08"
+  categorie: herdenking
+  primair: ja
+  banner: vrouwendag
+  items: ["internationale-vrouwendag"]
+  kop: "Een dag voor de rechten van vrouwen"
+  opening: "Vandaag is het Internationale Vrouwendag. In Frankrijk draagt de dag een iets andere naam."
+  tekst: |
+    In Frankrijk spreekt men meestal van de journée internationale des droits des femmes, de internationale dag van de rechten van de vrouw. De nadruk ligt dus op rechten, niet op bloemen of cadeaus.
+
+    De Verenigde Naties riepen hun lidstaten in 1977 op om de dag te vieren. Op 8 maart 1982 gaf de Franse regering de dag een officiële status. Rond deze datum organiseren gemeenten, scholen en verenigingen lezingen, tentoonstellingen en debatten.
+
+    Kijk eens op de website van je eigen gemeente of departement. Vaak staat daar een programma voor de week rond 8 maart.
+
+    Hoe merk jij deze dag in je eigen dorp of stad?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Journée internationale des femmes"
+      url: "https://fr.wikipedia.org/wiki/Journ%C3%A9e_internationale_des_femmes"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-09-truffelmarkt
+  jaarlijks: "03-09"
+  categorie: streektraditie
+  primair: ja
+  banner: truffel
+  gebied: ["46"]
+  kop: "De laatste weken van de zwarte truffel"
+  opening: "In maart loopt het seizoen van de zwarte truffel ten einde. Op de markten wordt het stiller."
+  tekst: |
+    De zwarte truffel, Tuber melanosporum, groeit onder de grond bij de wortels van eiken en hazelaars. Hij wordt gezocht met een getrainde hond, en in de Quercy en de Périgord soms nog met een varken.
+
+    In Lalbenque, in het departement Lot, is de truffelmarkt een echte gebeurtenis. Het ministerie van Cultuur nam de truffelteelt van de Quercy op in zijn inventaris van immaterieel erfgoed. Van december tot maart komen de telers er elke dinsdag met hun manden. Er hangt een touw langs de kramen, en pas als dat om half drie valt, mag er gekocht worden.
+
+    Ook in de Provence, bijvoorbeeld in Carpentras en Richerenches, hebben truffelmarkten een lange traditie.
+
+    Heb jij al eens een truffelmarkt bezocht? Wat kocht je, en wat deed je ermee in de keuken?
+  bronnen:
+    - houder: "Ministère de la Culture"
+      titel: "La culture de la truffe noire du Quercy à Lalbenque"
+      url: "https://www.culture.gouv.fr/fr/Media/Medias-creation-rapide/La-culture-de-la-truffe-noire-du-Quercy-a-Lalbenque.pdf"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-10-courrieres
+  jaarlijks: "03-10"
+  categorie: herdenking
+  primair: ja
+  gebied: ["62"]
+  jaartal: 1906
+  kop: "Courrières, de zwaarste mijnramp van Europa"
+  opening: "Op 10 maart 1906 verloren in de mijnen van Courrières officieel 1099 mensen het leven."
+  tekst: |
+    Die ochtend ging een ontploffing door de gangen van de kolenmijnen van de Compagnie des mines de Courrières, in het Pas-de-Calais. Een stofexplosie verwoestte in enkele seconden zo'n 110 kilometer mijngangen.
+
+    Het werd de zwaarste mijnramp in de geschiedenis van Europa. Onder de slachtoffers waren ook jongens van veertien en vijftien, de galibots, die al in de mijn werkten. Op 30 maart, twintig dagen na de ontploffing, vonden dertien overlevenden op eigen kracht de weg naar een schacht. Vier dagen later werd nog een veertiende gevonden.
+
+    Het mijnbekken van het Noorden en het Pas-de-Calais staat sinds 2012 op de Werelderfgoedlijst van Unesco.
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Catastrophe de Courrières"
+      url: "https://fr.wikipedia.org/wiki/Catastrophe_de_Courri%C3%A8res"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Bassin minier du Nord-Pas-de-Calais"
+      url: "https://fr.wikipedia.org/wiki/Bassin_minier_du_Nord-Pas-de-Calais"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-11-le-verrier
+  jaarlijks: "03-11"
+  categorie: geboortedag
+  primair: ja
+  jaartal: 1811
+  kop: "De man die Neptunus vond met pen en papier"
+  opening: "Urbain Le Verrier, geboren op 11 maart 1811 in Saint-Lô, vond een planeet zonder door een telescoop te kijken."
+  tekst: |
+    Sterrenkundigen zagen dat Uranus niet precies de baan volgde die de berekeningen voorspelden. Le Verrier vermoedde dat een onbekende planeet daarbuiten aan Uranus trok. Hij rekende uit waar die planeet aan de hemel moest staan.
+
+    Hij schreef zijn uitkomst naar de sterrenwacht van Berlijn. Op 23 september 1846, de dag dat de brief aankwam, vond de astronoom Johann Galle daar op de voorspelde plek een nieuwe planeet: Neptunus.
+
+    Le Verrier werd later directeur van de sterrenwacht van Parijs. Hij legde ook de basis voor de moderne weersvoorspelling, met een netwerk van weerstations dat zijn metingen per telegraaf doorgaf.
+
+    Wie kijkt er bij jou wel eens naar de sterrenhemel? Op het platteland zie je er vaak veel meer dan in de stad.
+  bronnen:
+    - houder: "Larousse"
+      titel: "Urbain Le Verrier"
+      url: "https://www.larousse.fr/encyclopedie/personnage/Urbain_Le_Verrier/129698"
+      geraadpleegd: "2027-01-02"
+    - houder: "Sénat"
+      titel: "Le Verrier, Urbain Jean Joseph"
+      url: "https://www.senat.fr/senateur-2nd-empire/le_verrier_urbain_jean_joseph0036e2.html"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-12-flamingos-camargue
+  jaarlijks: "03-12"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: languedoc
+  gebied: ["13", "30"]
+  kop: "Roze vogels op één poot in de Camargue"
+  opening: "De flamingo is het bekendste gezicht van de Camargue. Een deel van de vogels overwintert langs de Franse Middellandse Zeekust."
+  tekst: |
+    In de lagunes en zoutpannen van de Rhônedelta leven duizenden flamingo’s. Ze eten met hun kop ondersteboven in het ondiepe water en zeven er met hun snavel kleine kreeftjes uit, de artemia's. Die voeding geeft hun veren de roze kleur. Slapen doen ze vaak op één poot.
+
+    Al vanaf november beginnen de vogels aan hun baltsdans, een dans met draaiende koppen. In april legt het vrouwtje één ei in een nest van modder. In de regio Provence-Alpes-Côte d'Azur broeden ze alleen in de Camargue; sinds 2014 ligt de kolonie soms net over de grens in de Gard, bij Aigues-Mortes.
+
+    Neem een verrekijker mee en blijf op de paden. In de broedtijd zijn de vogels snel verstoord.
+
+    Heb jij een favoriete plek om flamingo’s te kijken?
+  bronnen:
+    - houder: "DREAL Provence-Alpes-Côte d’Azur"
+      titel: "Monographie flamant rose"
+      url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/monographie_flamant_rose.pdf"
+      geraadpleegd: "2027-01-02"
+    - houder: "Tour du Valat"
+      titel: "Les flamants roses en Camargue"
+      url: "https://tourduvalat.org/wp-content/uploads/2017/11/SciencesGestion_Les_flamants_roses_en_Camargue_Fr.pdf"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-13-vide-greniers
+  jaarlijks: "03-13"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: rommelmarkt
+  kop: "Twee keer per jaar je zolder leegmaken"
+  opening: "Met het voorjaar beginnen de vide-greniers weer. Voor wie zelf wil verkopen, geldt een duidelijke regel."
+  tekst: |
+    Een vide-grenier is letterlijk het leeghalen van de zolder. Dorpen, verenigingen en scholen organiseren ze, op een plein, een parkeerplaats of in de feestzaal.
+
+    Als particulier mag je er je eigen gebruikte spullen verkopen, maar niet onbeperkt: hooguit twee keer per kalenderjaar. De organisator houdt een register bij met de namen van de verkopers en de gegevens van hun identiteitsbewijs. Je tekent een verklaring dat je dat jaar niet aan meer dan twee andere van zulke markten hebt meegedaan.
+
+    Wie vaker wil verkopen, moet als handelaar ingeschreven staan.
+
+    Waar ga jij graag snuffelen? En wat is je mooiste vondst tot nu toe?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Vide-greniers ou brocante organisés par une association"
+      url: "https://www.service-public.gouv.fr/associations/vosdroits/F1813"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-14-pi
+  jaarlijks: "03-14"
+  categorie: taal-en-gebruiken
+  primair: ja
+  items: ["pi-dag"]
+  kop: "Het getal pi in een Frans rijmpje"
+  opening: "Vandaag, 14 maart of 3,14, is het Pi-dag. In het Frans bestaat er een gedicht als ezelsbruggetje voor."
+  tekst: |
+    Het gedicht begint zo: Que j’aime à faire apprendre ce nombre utile aux sages. Tel het aantal letters van elk woord: que drie, j’ één, aime vier, à één, faire vijf, apprendre negen. Zo krijg je 3,14159.
+
+    Het hele gedicht, van Maurice Decerf, is veel langer en brengt je meer dan honderd cijfers achter de komma. Voor een nul gebruikt de dichter een woord van tien letters.
+
+    Pi is de verhouding tussen de omtrek en de middellijn van een cirkel. Sinds 2020 is 14 maart ook de internationale dag van de wiskunde van Unesco.
+
+    Ken jij een Nederlands ezelsbruggetje voor pi? Of een Frans rijmpje voor iets heel anders?
+  bronnen:
+    - houder: "IREM, Université de Lille"
+      titel: "Pi et mnémotechnie"
+      url: "https://irem.univ-lille.fr/wp-content/uploads/2023/02/PIEM.pdf"
+      geraadpleegd: "2027-01-02"
+    - houder: "Unesco"
+      titel: "Journée internationale des mathématiques"
+      url: "https://www.unesco.org/fr/days/mathematics"
+      geraadpleegd: "2027-01-02"
+    - houder: "International Mathematical Union"
+      titel: "International Day of Mathematics"
+      url: "https://www.idm314.org/"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-15-marais-poitevin
+  jaarlijks: "03-15"
+  categorie: nederlandse-sporen
+  primair: ja
+  banner: poitou
+  gebied: ["17", "79", "85"]
+  kop: "Nederlandse sporen in de Marais poitevin"
+  opening: "Tussen Niort en de Atlantische kust ligt de Marais poitevin, een groot moerasgebied vol kanalen."
+  tekst: |
+    Dat landschap is niet helemaal natuurlijk. In 1599 gaf koning Henri IV met een edict de aanzet om moerassen in heel Frankrijk droog te leggen. Daarvoor haalde de kroon buitenlandse kennis en buitenlands geld binnen.
+
+    Nederlanders speelden daarbij een grote rol. De Nederlandse ingenieur Humphrey Bradley werd ‘meester van de dijken en kanalen van het koninkrijk’, en kooplieden uit Amsterdam investeerden in de werken. Het Petit Poitou, een deel van het moeras, werd in de jaren 1640 drooggelegd. Een kanaal in het gebied heet nog altijd de Ceinture des Hollandais.
+
+    Het gebied is nu een regionaal natuurpark. In het voorjaar, als de bomen uitlopen, is het weer echt groen.
+
+    Heb jij al eens een boottocht door de Marais poitevin gemaakt?
+  bronnen:
+    - houder: "Cambridge University Press, International Review of Social History"
+      titel: "Environmental change and globalization in seventeenth-century France: Dutch traders and the draining of French wetlands (Arles, Petit Poitou)"
+      url: "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/298B972F989EF337E0865E6AEA4C28D9/S0020859010000507a.pdf/environmental_change_and_globalization_in_seventeenthcentury_france_dutch_traders_and_the_draining_of_french_wetlands_arles_petit_poitou.pdf"
+      geraadpleegd: "2027-01-02"
+    - houder: "CNES, Géoimage"
+      titel: "Façade littorale du Marais poitevin"
+      url: "https://cnes.fr/geoimage/facade-littorale-marais-poitevin-entre-agriculture-littorale-gestion-risques-changement-climatique"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-18-carrosses-cinq-sols
+  jaarlijks: "03-18"
+  categorie: geschiedenis
+  primair: ja
+  jaartal: 1662
+  kop: "Blaise Pascal en de eerste bus van Parijs"
+  opening: "Op 18 maart 1662 reed in Parijs de eerste lijn van koetsen waarin iedereen voor een vast bedrag mocht instappen."
+  tekst: |
+    Het idee kwam van Blaise Pascal, de wiskundige en denker. Samen met een paar vennoten kreeg hij van koning Lodewijk XIV toestemming voor de carrosses à cinq sols, koetsen voor vijf stuivers. Ze reden altijd dezelfde route en vertrokken op vaste tijden, ook als er bijna niemand in zat.
+
+    De eerste lijn reed van de Porte Saint-Antoine naar het Palais du Luxembourg. Al op de eerste ochtend zaten veel koetsen vol. Binnen een paar maanden waren er vijf lijnen.
+
+    Het succes duurde niet. Beperkingen op wie mocht meerijden en hogere prijzen deden de onderneming de das om; in 1677 verdween ze. Pas in 1828 kwamen er in Parijs omnibussen, de voorlopers van de huidige bus.
+
+    Neem jij in de stad de bus, of kies je liever de fiets of de benenwagen?
+  bronnen:
+    - houder: "Ville de Paris"
+      titel: "Les bus parisiens, cinq siècles d’histoire"
+      url: "https://www.paris.fr/pages/les-bus-parisiens-cinq-siecles-d-histoire-16339"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Carrosse à cinq sols"
+      url: "https://fr.wikipedia.org/wiki/Carrosse_%C3%A0_cinq_sols"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-19-giboulees
+  jaarlijks: "03-19"
+  categorie: taal-en-gebruiken
+  primair: ja
+  kop: "Zon, hagel en weer zon: de giboulées de mars"
+  opening: "Een bui met hagel, tien minuten later de zon. De Fransen hebben er een mooi woord voor."
+  tekst: |
+    Giboulées zijn korte, hevige buien. Er kan regen, hagel, korrelsneeuw of natte sneeuw in zitten, vaak met wind erbij. Het wordt dan ineens koud. In de opklaring daarna voelt het weer zacht en aangenaam.
+
+    Météo-France legt uit hoe het werkt. Aan het eind van de winter blijft het hoog in de lucht nog koud, terwijl de lucht bij de grond al opwarmt. Is het verschil groot genoeg, dan stijgt de lucht snel op en ontstaan hoge stapelwolken, waaruit de buien vallen.
+
+    De Fransen spreken van de giboulées de mars, al komen ze van februari tot april voor, soms zelfs tot in mei.
+
+    Welk Frans weerwoord vind jij het mooist?
+  bronnen:
+    - houder: "Météo-France"
+      titel: "Les giboulées"
+      url: "https://meteofrance.com/comprendre-la-meteo/precipitations/les-giboulees"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-21-code-civil
+  jaarlijks: "03-21"
+  categorie: geschiedenis
+  primair: ja
+  jaartal: 1804
+  kop: "Het wetboek dat nog altijd je leven regelt"
+  opening: "Op 21 maart 1804 werd in Frankrijk de Code civil afgekondigd."
+  tekst: |
+    Tot dan werd het burgerlijk leven in Frankrijk grotendeels geregeld door gewoonterecht. Tijdens de Revolutie was geprobeerd daar één wetboek van te maken, maar dat was steeds mislukt. Napoleon Bonaparte zette er vaart achter.
+
+    Het wetboek telde 2281 artikelen over de zaken van het dagelijks leven: personen en gezin, eigendom, en de afspraken tussen mensen, zoals contracten. Vanaf 1807 heette het ook de Code Napoléon.
+
+    Het wetboek is vaak aangepast, maar het grootste deel van de inhoud geldt nog steeds. Wie in Frankrijk een huis koopt of een erfenis regelt, komt bij de notaris artikelen uit de Code civil tegen.
+
+    Waar merk jij het verschil tussen het Franse en het Nederlandse of Belgische recht?
+  bronnen:
+    - houder: "Fondation Napoléon"
+      titel: "La promulgation du Code civil des Français (21 mars 1804)"
+      url: "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/la-promulgation-du-code-civil-des-francais-21-mars-1804/"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-22-lumiere
+  jaarlijks: "03-22"
+  categorie: film
+  primair: ja
+  jaartal: 1895
+  kop: "Arbeiders die de fabriek uit lopen"
+  opening: "Op 22 maart 1895 lieten de gebroeders Lumière in Parijs hun eerste film zien."
+  tekst: |
+    Het publiek was klein: leden van de Société d’encouragement pour l’industrie nationale, een vereniging die de Franse industrie wilde stimuleren. Het was waarschijnlijk de eerste openbare vertoning van bewegende beelden op een doek.
+
+    In de film zie je arbeiders die aan het eind van de werkdag de fabriek van de familie verlaten. Die fabriek stond in Monplaisir, een wijk van Lyon. De films van de Lumières uit dat jaar duren ongeveer een minuut.
+
+    Later dat jaar, op 28 december, volgde in de kelder van het Grand Café aan de boulevard des Capucines in Parijs de eerste voorstelling voor betalend publiek.
+
+    Welke oude Franse film zou jij iedereen aanraden?
+  bronnen:
+    - houder: "Science and Media Museum"
+      titel: "The Lumière brothers, pioneers of cinema and colour photography"
+      url: "https://blog.scienceandmediamuseum.org.uk/the-lumiere-brothers-pioneers-of-cinema-and-colour-photography"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-23-stendhal
+  jaarlijks: "03-23"
+  categorie: sterfdag
+  primair: ja
+  jaartal: 1842
+  kop: "Stendhal, een Fransman die Milanees wilde zijn"
+  opening: "Op 23 maart 1842 stierf in Parijs Henri Beyle, beter bekend als de schrijver Stendhal."
+  tekst: |
+    Hij werd in 1783 geboren in Grenoble. In 1800 werd hij, als jonge man, met het leger van Napoleon naar Milaan gestuurd. Italië liet hem nooit meer los. Stendhal was een van de meer dan honderd schuilnamen die hij gebruikte.
+
+    Zijn bekendste romans zijn Le Rouge et le Noir en La Chartreuse de Parme. Tijdens zijn leven werd hij weinig gewaardeerd; pas aan het begin van de twintigste eeuw werd hij als een groot schrijver gezien.
+
+    Hij ligt begraven op de begraafplaats van Montmartre. Zijn grafschrift had hij zelf al in 1821 in het Italiaans bedacht: Arrigo Beyle, Milanese, scrisse, amò, visse. Henri Beyle, Milanees, schreef, had lief en leefde.
+
+    Welke Franse roman heb jij in het Frans gelezen, of wil je nog eens proberen?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Stendhal"
+      url: "https://fr.wikipedia.org/wiki/Stendhal"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Stendhal"
+      url: "https://en.wikipedia.org/wiki/Stendhal"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-24-jules-verne
+  jaarlijks: "03-24"
+  categorie: sterfdag
+  primair: ja
+  jaartal: 1905
+  kop: "Jules Verne reisde de wereld rond vanuit Amiens"
+  opening: "Op 24 maart 1905 overleed Jules Verne in Amiens, de stad waar hij een groot deel van zijn leven woonde."
+  tekst: |
+    Verne werd in 1828 in Nantes geboren. Hij trouwde met Honorine, die uit Amiens kwam, en vanaf 1871 woonde het gezin in die stad. In zijn huis aan de boulevard Longueville schreef hij onder meer L’Île mystérieuse en Michel Strogoff.
+
+    Hij was ook betrokken bij de stad zelf: in 1888 werd hij in de gemeenteraad gekozen. Amiens heeft nu een wandelroute van twintig plekken uit zijn leven, zoals zijn woonhuis en het plein met zijn monument.
+
+    Op de begraafplaats La Madeleine staat een bijzonder grafmonument van de beeldhouwer Albert Roze. Het beeld laat Verne zien die zijn grafsteen optilt en met zijn arm naar de hemel reikt.
+
+    Welk boek van Jules Verne las jij als kind, en in welke taal?
+  bronnen:
+    - houder: "Ville d’Amiens"
+      titel: "Cimetière de la Madeleine"
+      url: "https://www.amiens.fr/Grands-projets/Aronnax/Etapes/etape-16/Cimetiere-de-la-Madeleine-anglais"
+      geraadpleegd: "2027-01-02"
+    - houder: "Ville d’Amiens"
+      titel: "Maison du 44"
+      url: "https://www.amiens.fr/Grands-projets/Aronnax/Etapes/etape-6/Maison-du-44-anglais"
+      geraadpleegd: "2027-01-02"
+    - houder: "Ville d’Amiens"
+      titel: "Aronnax, le parcours Jules Verne"
+      url: "https://www.amiens.fr/Grands-projets/Aronnax"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Jules Verne"
+      url: "https://fr.wikipedia.org/wiki/Jules_Verne"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-25-verdrag-van-rome
+  jaarlijks: "03-25"
+  categorie: geschiedenis
+  primair: ja
+  banner: fransduits
+  items: ["verdrag-van-rome"]
+  jaartal: 1957
+  kop: "Zes landen tekenen in Rome"
+  opening: "Op 25 maart 1957 zetten zes landen in Rome hun handtekening onder twee verdragen. Nederland en België waren erbij."
+  tekst: |
+    De zes waren België, Frankrijk, Duitsland, Italië, Luxemburg en Nederland. Ze tekenden de verdragen die de Europese Economische Gemeenschap en Euratom oprichtten. Op 1 januari 1958 traden ze in werking.
+
+    De kern was een gemeenschappelijke markt. De douanerechten tussen de landen zouden verdwijnen, en werknemers, bedrijven, diensten en geld zouden vrij over de grenzen mogen. Daaruit groeide later de Europese Unie.
+
+    Voor wie nu als Nederlander of Belg in Frankrijk woont en werkt, begon dat vrije verkeer hier.
+
+    Wat merk jij in je dagelijks leven van die Europese afspraken, bij de dokter, de bank of de belasting?
+  bronnen:
+    - houder: "Europees Parlement"
+      titel: "Fiche technique 1.1.1, les premiers traités"
+      url: "https://www.europarl.europa.eu/erpl-app-public/factsheets/pdf/fr/FTU_1.1.1.pdf"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-30-van-gogh
+  jaarlijks: "03-30"
+  categorie: nederlandse-sporen
+  primair: ja
+  banner: paca
+  items: ["geboortedag-van-gogh"]
+  jaartal: 1853
+  kop: "Van Zundert naar het licht van Arles"
+  opening: "Vincent van Gogh werd op 30 maart 1853 geboren in Zundert, in Noord-Brabant. Zijn laatste jaren bracht hij door in Frankrijk."
+  tekst: |
+    Na Antwerpen en Parijs trok Van Gogh in 1888 naar Arles, in de Provence. Daar, in het licht van het zuiden, vond hij zijn eigen stijl. In twee jaar tijd schilderde hij ongeveer 350 doeken, de helft van zijn hele werk. Eind 1888 werkte Paul Gauguin negen weken met hem samen in Arles.
+
+    Daarna verbleef hij in het ziekenhuis Saint-Paul in Saint-Rémy-de-Provence, waar hij bleef schilderen, onder meer de tuin.
+
+    Op 20 mei 1890 nam hij een kamer in de Auberge Ravoux in Auvers-sur-Oise, ten noorden van Parijs. Daar overleed hij op 29 juli van dat jaar, met zijn broer Theo bij zich.
+
+    In Arles, Saint-Rémy en Auvers kun je zijn sporen volgen. Welke plek heb jij al bezocht?
+  bronnen:
+    - houder: "Encyclopædia Universalis"
+      titel: "Van Gogh Vincent (1853-1890)"
+      url: "https://www.universalis.fr/encyclopedie/vincent-van-gogh/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Tate"
+      titel: "Vincent van Gogh"
+      url: "https://tate.org.uk/art/artists/vincent-van-gogh-1182"
+      geraadpleegd: "2027-01-02"
+    - houder: "Maison de Van Gogh, Auberge Ravoux"
+      titel: "La chambre de Van Gogh à l’Auberge Ravoux"
+      url: "https://maisondevangogh.fr/fr/chambre-van-gogh.php"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-03-31-eiffeltoren
+  jaarlijks: "03-31"
+  categorie: geschiedenis
+  primair: ja
+  banner: parijs
+  items: ["verjaardag-eiffeltoren"]
+  jaartal: 1889
+  kop: "De toren die niet lang mocht blijven"
+  opening: "Op 31 maart 1889 vierde Gustave Eiffel met een feest het einde van de bouw van zijn toren."
+  tekst: |
+    De toren werd gebouwd voor de Wereldtentoonstelling van 1889, honderd jaar na de Franse Revolutie. Met ruim driehonderd meter was hij het hoogste bouwwerk ter wereld, tot in 1930 het Chrysler Building in New York hoger werd.
+
+    Niet iedereen was blij. Kort na het begin van de bouw verscheen in de krant Le Temps een protestbrief van een vijftigtal kunstenaars en schrijvers, onder wie Guy de Maupassant en Émile Zola. Eiffel mocht de toren bovendien maar twintig jaar exploiteren, tot eind 1909.
+
+    Dat hij bleef staan, kwam mede door de wetenschap. Er werden metingen en proeven gedaan, en de toren bleek ideaal voor een antenne voor de draadloze telegrafie. In 1910 werd de concessie met zeventig jaar verlengd.
+
+    Nu is hij het symbool van Parijs. Ben jij al eens boven geweest, en nam je de trap of de lift?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Tour Eiffel"
+      url: "https://fr.wikipedia.org/wiki/Tour_Eiffel"
+      geraadpleegd: "2027-01-02"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar

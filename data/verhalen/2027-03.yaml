@@ -1,4 +1,4 @@
-# Maart 2027, verhalen die alleen in 2027 kloppen | concept, aangeleverd 2-1-2027.
+# Maart 2027, verhalen die alleen in 2027 kloppen | gecontroleerd, aangeleverd 2-1-2027.
 # Feitencontrole 2-1-2027 door een tweede controleur: elke bron is met curl opgehaald en gelezen; feiten die de
 # gelezen bronnen niet dragen zijn uit de tekst gehaald. Status blijft concept tot de eigenaar akkoord geeft.
 - id: verhaal-2027-03-04-parcoursup
@@ -21,7 +21,9 @@
       titel: "Parcoursup 2027, calendrier et étapes de la procédure"
       url: "https://www.onisep.fr/orientation/l-enseignement-superieur/parcoursup-2027/parcoursup-2027-calendrier-et-etapes-de-la-procedure"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-03-05-kiezerslijst
   datum: "2027-03-05"
@@ -51,7 +53,9 @@
       titel: "Listes électorales : en cas de première inscription"
       url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-03-07-fete-des-grands-meres
   datum: "2027-03-07"
@@ -74,7 +78,9 @@
       titel: "Fête des grands-mères"
       url: "https://fr.wikipedia.org/wiki/F%C3%AAte_des_grands-m%C3%A8res"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-03-16-printemps-des-poetes
   datum: "2027-03-16"
@@ -103,7 +109,9 @@
       titel: "Printemps des poètes, Saint-Paul-de-Vence, 8 maart 2027 tot 31 maart 2027"
       url: "https://cotedazurfrance.fr/offres/printemps-des-poetes-saint-paul-de-vence-fr-6865644/"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-03-17-kiescollege
   datum: "2027-03-17"
@@ -125,7 +133,9 @@
       titel: "Stemmen voor het kiescollege niet-ingezetenen voor de Eerste Kamer vanuit het buitenland"
       url: "https://www.nederlandwereldwijd.nl/stemmen-buitenland/stemmen-kiescollege-niet-ingezetenen-voor-de-eerste-kamer"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-03-20-lente
   datum: "2027-03-20"
@@ -152,7 +162,9 @@
       titel: "The Seasons, the Equinox, and the Solstices"
       url: "https://www.weather.gov/cle/seasons"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-03-26-goede-vrijdag-elzas
   datum: "2027-03-26"
@@ -180,7 +192,9 @@
       titel: "Droit local en Alsace et en Moselle"
       url: "https://fr.wikipedia.org/wiki/Droit_local_en_Alsace_et_en_Moselle"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-03-27-zomertijd
   datum: "2027-03-27"
@@ -203,7 +217,9 @@
       titel: "Le passage à l’heure d’été, c’est pour bientôt"
       url: "https://www.service-public.gouv.fr/particuliers/actualites/A18820?lang=fr"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-03-28-cloches-de-paques
   datum: "2027-03-28"
@@ -230,7 +246,9 @@
       titel: "Oeufs, lapins, cloches, agneaux, chocolat : d’où viennent les traditions de Pâques ?"
       url: "https://www.lalibre.be/lifestyle/2024/03/31/oeufs-lapins-cloches-agneaux-chocolat-dou-viennent-les-traditions-de-paques-CYRNHSOFXRAVNANBFLW2TKH5J4/"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-2027-03-29-omelet-bessieres
   datum: "2027-03-29"
@@ -259,4 +277,6 @@
       url: "https://www.thelocal.com/20160329/15000-eggs-smashed-for-frances-giant-easter-omelette"
       geraadpleegd: "2027-01-02"
   opmerking: "Niet nagegaan of de omelet op paasmaandag 29 maart 2027 doorgaat; de bronnen beschrijven eerdere jaren."
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar

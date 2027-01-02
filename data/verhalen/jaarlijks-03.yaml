@@ -1,4 +1,4 @@
-# Maart, verhalen die elk jaar op dezelfde dag kloppen | concept, aangeleverd 2-1-2027.
+# Maart, verhalen die elk jaar op dezelfde dag kloppen | gecontroleerd, aangeleverd 2-1-2027.
 # Feitencontrole 2-1-2027 door een tweede controleur: elke bron is met curl opgehaald en gelezen; feiten die de
 # gelezen bronnen niet dragen zijn uit de tekst gehaald. Status blijft concept tot de eigenaar akkoord geeft.
 - id: verhaal-jaarlijks-03-01-witte-asperges
@@ -24,7 +24,9 @@
       titel: "Asperge"
       url: "https://fr.wikipedia.org/wiki/Asperge"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-02-concorde
   jaarlijks: "03-02"
@@ -50,7 +52,9 @@
       titel: "Concorde"
       url: "https://en.wikipedia.org/wiki/Concorde"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-03-de-wijnstok-huilt
   jaarlijks: "03-03"
@@ -74,7 +78,9 @@
       titel: "Les travaux dans la vigne au printemps"
       url: "https://www.idealwine.net/focus-les-travaux-dans-la-vigne-au-printemps/"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-06-saints-de-glace
   jaarlijks: "03-06"
@@ -96,7 +102,9 @@
       titel: "De la fraîcheur aux saints de glace, est-ce toujours d’actualité ?"
       url: "https://meteofrance.com/meteo-a-z/de-la-fraicheur-aux-saints-de-glace-est-ce-toujours-dactualite"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-08-droits-des-femmes
   jaarlijks: "03-08"
@@ -119,7 +127,9 @@
       titel: "Journée internationale des femmes"
       url: "https://fr.wikipedia.org/wiki/Journ%C3%A9e_internationale_des_femmes"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-09-truffelmarkt
   jaarlijks: "03-09"
@@ -142,7 +152,9 @@
       titel: "La culture de la truffe noire du Quercy à Lalbenque"
       url: "https://www.culture.gouv.fr/fr/Media/Medias-creation-rapide/La-culture-de-la-truffe-noire-du-Quercy-a-Lalbenque.pdf"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-10-courrieres
   jaarlijks: "03-10"
@@ -167,7 +179,9 @@
       titel: "Bassin minier du Nord-Pas-de-Calais"
       url: "https://fr.wikipedia.org/wiki/Bassin_minier_du_Nord-Pas-de-Calais"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-11-le-verrier
   jaarlijks: "03-11"
@@ -193,7 +207,9 @@
       titel: "Le Verrier, Urbain Jean Joseph"
       url: "https://www.senat.fr/senateur-2nd-empire/le_verrier_urbain_jean_joseph0036e2.html"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-12-flamingos-camargue
   jaarlijks: "03-12"
@@ -220,7 +236,9 @@
       titel: "Les flamants roses en Camargue"
       url: "https://tourduvalat.org/wp-content/uploads/2017/11/SciencesGestion_Les_flamants_roses_en_Camargue_Fr.pdf"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-13-vide-greniers
   jaarlijks: "03-13"
@@ -242,7 +260,9 @@
       titel: "Vide-greniers ou brocante organisés par une association"
       url: "https://www.service-public.gouv.fr/associations/vosdroits/F1813"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-14-pi
   jaarlijks: "03-14"
@@ -272,7 +292,9 @@
       titel: "International Day of Mathematics"
       url: "https://www.idm314.org/"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-15-marais-poitevin
   jaarlijks: "03-15"
@@ -299,7 +321,9 @@
       titel: "Façade littorale du Marais poitevin"
       url: "https://cnes.fr/geoimage/facade-littorale-marais-poitevin-entre-agriculture-littorale-gestion-risques-changement-climatique"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-18-carrosses-cinq-sols
   jaarlijks: "03-18"
@@ -325,7 +349,9 @@
       titel: "Carrosse à cinq sols"
       url: "https://fr.wikipedia.org/wiki/Carrosse_%C3%A0_cinq_sols"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-19-giboulees
   jaarlijks: "03-19"
@@ -346,7 +372,9 @@
       titel: "Les giboulées"
       url: "https://meteofrance.com/comprendre-la-meteo/precipitations/les-giboulees"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-21-code-civil
   jaarlijks: "03-21"
@@ -368,7 +396,9 @@
       titel: "La promulgation du Code civil des Français (21 mars 1804)"
       url: "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/la-promulgation-du-code-civil-des-francais-21-mars-1804/"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-22-lumiere
   jaarlijks: "03-22"
@@ -390,7 +420,9 @@
       titel: "The Lumière brothers, pioneers of cinema and colour photography"
       url: "https://blog.scienceandmediamuseum.org.uk/the-lumiere-brothers-pioneers-of-cinema-and-colour-photography"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-23-stendhal
   jaarlijks: "03-23"
@@ -416,7 +448,9 @@
       titel: "Stendhal"
       url: "https://en.wikipedia.org/wiki/Stendhal"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-24-jules-verne
   jaarlijks: "03-24"
@@ -450,7 +484,9 @@
       titel: "Jules Verne"
       url: "https://fr.wikipedia.org/wiki/Jules_Verne"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-25-verdrag-van-rome
   jaarlijks: "03-25"
@@ -474,7 +510,9 @@
       titel: "Fiche technique 1.1.1, les premiers traités"
       url: "https://www.europarl.europa.eu/erpl-app-public/factsheets/pdf/fr/FTU_1.1.1.pdf"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-30-van-gogh
   jaarlijks: "03-30"
@@ -506,7 +544,9 @@
       titel: "La chambre de Van Gogh à l’Auberge Ravoux"
       url: "https://maisondevangogh.fr/fr/chambre-van-gogh.php"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
 
 - id: verhaal-jaarlijks-03-31-eiffeltoren
   jaarlijks: "03-31"
@@ -530,4 +570,6 @@
       titel: "Tour Eiffel"
       url: "https://fr.wikipedia.org/wiki/Tour_Eiffel"
       geraadpleegd: "2027-01-02"
-  status: concept
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar

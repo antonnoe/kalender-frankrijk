@@ -1,11 +1,11 @@
 {
  "meta": {
-  "laatst_bijgewerkt": "2026-12-30",
-  "volgende_update": "2027-01-01",
+  "laatst_bijgewerkt": "2027-01-01",
+  "volgende_update": "2027-01-04",
   "bronnen_gecontroleerd": 11,
   "bronnen_met_events": 12,
-  "totaal_events": 64,
-  "gefilterde_items": 1,
+  "totaal_events": 67,
+  "gefilterde_items": 2,
   "methode": "Automatisch via GitHub Action (iCal feeds + Claude AI web-extractie)",
   "warnings": 1
  },
@@ -67,11 +67,27 @@
      "bron": "https://www.nvlr.eu/_ical/public.ics"
     },
     {
+     "datum": "2027-01-20",
+     "titel": "Bijpraatlunch regio Carcassonne, Capendu",
+     "plaats": "Capendu: Café-restaurant de la Terrasse.",
+     "tijd": "11:30-14:30",
+     "type": "sociaal",
+     "bron": "https://www.nvlr.eu/_ical/public.ics"
+    },
+    {
      "datum": "2027-01-24",
      "titel": "&#39;Vegan’ vraagt om meer kennis en inzicht",
      "plaats": "plaats via de vereniging",
      "tijd": "14:00-16:00",
      "type": "sociaal",
+     "bron": "https://www.nvlr.eu/_ical/public.ics"
+    },
+    {
+     "datum": "2027-02-01",
+     "titel": "Bijpraatlunch Ginestas",
+     "plaats": "1 Pl. du Marché, 11120 Ginestas",
+     "tijd": "12:30-15:00",
+     "type": "informatief",
      "bron": "https://www.nvlr.eu/_ical/public.ics"
     },
     {
@@ -398,14 +414,6 @@
    ],
    "events": [
     {
-     "titel": "Oliebollen",
-     "datum": "2026-12-31",
-     "tijd": "10:00-16:00",
-     "plaats": "Coux-et-Bigaroque",
-     "type": "sociaal",
-     "bron": "https://www.latulipe.net/nl/agenda#2026-12/1511"
-    },
-    {
      "titel": "nieuwjaarsgolf",
      "datum": "2027-01-01",
      "tijd": "10:30",
@@ -541,18 +549,26 @@
     {
      "datum": "2027-01-03",
      "titel": "Nieuwjaarsbrunch Villeneuve sur Lot",
-     "plaats": "LA TABLE DU MARCHÉ, Villeneuve sur Lot",
+     "plaats": "La Table du Marché, 18-22 rue Lakanal, Villeneuve sur Lot",
      "tijd": "12:00",
      "type": "sociaal",
      "bron": "https://www.lotgenoten.fr/lotgenotenavond-in-villeneuve-sur-lot/"
     },
     {
      "datum": "2027-01-21",
-     "titel": "Borrelmiddag voor de Zuiderlijke LOTgenoten, Tarn et Garonne, Montauban",
-     "plaats": "Montauban (exacte locatie volgt in januari)",
-     "tijd": "15:00-18:00",
+     "titel": "Borrelmiddag Zuiderlijke LOTgenoten Tarn et Garonne",
+     "plaats": "Tapas-bar Sierrasol, Montauban",
+     "tijd": "16:00",
      "type": "sociaal",
      "bron": "https://www.lotgenoten.fr/nieuw-borrelmiddag-voor-de-zuiderlijke-lotgenoten-tarn-et-garonne/"
+    },
+    {
+     "datum": "2027-12-31",
+     "titel": "Fête des Oliebol",
+     "plaats": "Bouysset",
+     "tijd": "16:00-20:00",
+     "type": "sociaal",
+     "bron": "https://www.lotgenoten.fr/borrelmiddag-daghap-st-martin-redon-lot-op-bouysset/"
     }
    ],
    "rubriek": "regionaal"
@@ -649,6 +665,14 @@
     {
      "titel": "Café Jeudi — virtueel samenzijn",
      "datum": "2027-02-18",
+     "tijd": "18:00-19:30",
+     "plaats": "Online (Google Meet, link op het forum)",
+     "type": "sociaal",
+     "bron": "https://www.nederlanders.fr"
+    },
+    {
+     "titel": "Café Jeudi — virtueel samenzijn",
+     "datum": "2027-02-25",
      "tijd": "18:00-19:30",
      "plaats": "Online (Google Meet, link op het forum)",
      "type": "sociaal",
@@ -780,7 +804,7 @@
      "titel": "Spijker koningsfeest (Praatje)",
      "plaats": "niet vermeld",
      "tijd": "niet vermeld",
-     "type": "sociaal",
+     "type": "cultureel",
      "bron": "https://neerlandia.fr/index.php/nl/agenda"
     },
     {

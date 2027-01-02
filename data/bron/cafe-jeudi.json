@@ -1,13 +1,13 @@
 {
-  "aan": true,
-  "titel": "Café Jeudi du Matin",
-  "aanTot": "2027-01-01",
-  "datum": "2027-01-01",
+  "aan": false,
+  "titel": "Café Jeudi",
+  "aanTot": null,
+  "datum": null,
   "volgende": "2027-01-07",
   "wekelijks": {
-    "weekdag": 5,
-    "begin": "10:00",
-    "eind": "11:00"
+    "weekdag": 4,
+    "begin": "18:00",
+    "eind": "19:30"
   },
   "overslaan": [],
   "vervallen": [

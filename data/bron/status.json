@@ -1,75 +1,72 @@
 {
   "cafe-jeudi": {
     "bestand": "cafe-jeudi.json",
-    "laatst_geslaagd": "2027-01-01",
-    "laatst_gewijzigd": "2026-12-31",
+    "laatst_geslaagd": "2027-01-02",
+    "laatst_gewijzigd": "2027-01-02",
     "aantal": 1,
     "melding": null
   },
   "feestdagen": {
     "bestand": "feestdagen.json",
-    "laatst_geslaagd": "2027-01-01",
+    "laatst_geslaagd": "2027-01-02",
     "laatst_gewijzigd": "2027-01-01",
     "aantal": 72,
     "melding": null
   },
   "fiscaal-nederland": {
     "bestand": "fiscaal-nederland.ics",
-    "laatst_geslaagd": "2026-12-31",
-    "laatst_gewijzigd": "2026-11-02",
+    "laatst_geslaagd": "2027-01-02",
+    "laatst_gewijzigd": "2027-01-02",
     "aantal": 46,
-    "melding": "ophalen mislukt: https://infofrankrijk.com/?if_fc_ical=nederland: UND_ERR_SOCKET",
-    "laatste_poging": "2027-01-01"
+    "melding": null
   },
   "fiscaal-particulier": {
     "bestand": "fiscaal-particulier.ics",
-    "laatst_geslaagd": "2026-12-31",
-    "laatst_gewijzigd": "2026-11-27",
-    "aantal": 142,
-    "melding": "ophalen mislukt: https://infofrankrijk.com/?if_fc_ical=particulier: UND_ERR_SOCKET",
-    "laatste_poging": "2027-01-01"
+    "laatst_geslaagd": "2027-01-02",
+    "laatst_gewijzigd": "2027-01-02",
+    "aantal": 97,
+    "melding": null
   },
   "fiscaal-professionnel": {
     "bestand": "fiscaal-professionnel.ics",
-    "laatst_geslaagd": "2026-12-31",
-    "laatst_gewijzigd": "2026-12-30",
-    "aantal": 603,
-    "melding": "ophalen mislukt: https://infofrankrijk.com/?if_fc_ical=professionnel: UND_ERR_SOCKET",
-    "laatste_poging": "2027-01-01"
+    "laatst_geslaagd": "2027-01-02",
+    "laatst_gewijzigd": "2027-01-02",
+    "aantal": 398,
+    "melding": null
   },
   "google-fr": {
     "bestand": "google-fr.ics",
-    "laatst_geslaagd": "2027-01-01",
+    "laatst_geslaagd": "2027-01-02",
     "laatst_gewijzigd": "2027-01-01",
     "aantal": 190,
     "melding": null
   },
   "google-nl": {
     "bestand": "google-nl.ics",
-    "laatst_geslaagd": "2027-01-01",
+    "laatst_geslaagd": "2027-01-02",
     "laatst_gewijzigd": "2027-01-01",
     "aantal": 182,
     "melding": null
   },
   "schoolvakanties": {
     "bestand": "schoolvakanties.json",
-    "laatst_geslaagd": "2027-01-01",
+    "laatst_geslaagd": "2027-01-02",
     "laatst_gewijzigd": "2027-01-01",
     "aantal": 36,
     "melding": null
   },
   "ver-locaties": {
     "bestand": "ver-locaties.json",
-    "laatst_geslaagd": "2027-01-01",
+    "laatst_geslaagd": "2027-01-02",
     "laatst_gewijzigd": "2026-12-03",
     "aantal": 22,
     "melding": null
   },
   "verenigingen": {
     "bestand": "verenigingen.json",
-    "laatst_geslaagd": "2027-01-01",
-    "laatst_gewijzigd": "2026-12-30",
-    "aantal": 64,
+    "laatst_geslaagd": "2027-01-02",
+    "laatst_gewijzigd": "2027-01-02",
+    "aantal": 67,
     "melding": null
   }
 }

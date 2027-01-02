@@ -8,196 +8,6 @@ X-WR-CALDESC:Nederlandse termijnen voor inwoners van Frankrijk\, gecontrole
  erd bij Belastingdienst\, SVB en CAK. De datum in uw eigen brief of aansla
  g gaat altijd voor.
 BEGIN:VEVENT
-UID:c451996a6843b580f2ee815f6419d625@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20250131
-DTEND;VALUE=DATE:20250201
-SUMMARY:Btw-aangifte en betaling vierde kwartaal 2024
-DESCRIPTION:Voor ondernemers met een Nederlandse btw-aangifte per kwartaal.
-  Aangifte en betaling moeten allebei uiterlijk op deze dag binnen zijn.\n\
- nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiter
- ste-aangifte-en-betaaldatums\nOverzicht: https://infofrankrijk.com/fiscale
- -kalender-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-
- aangifte-en-betaaldatums
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6b7235108a9894c37202a3673c7eafb2@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20250401
-DTEND;VALUE=DATE:20250402
-SUMMARY:Papieren M-formulier 2024 te bestellen
-DESCRIPTION:Alleen als u in 2024 naar Frankrijk verhuisde: het papieren for
- mulier is vanaf 1 april te bestellen en wordt vanaf 1 mei geleverd.\n\nBro
- n: https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/con
- tent/hoe-aangifte-inkomstenbelasting-doen\nOverzicht: https://infofrankrij
- k.com/fiscale-kalender-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/con
- tent/hoe-aangifte-inkomstenbelasting-doen
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b1865a837acfdb6f1e09e55c59017019@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20250430
-DTEND;VALUE=DATE:20250501
-SUMMARY:Laatste dag aangifte inkomstenbelasting 2024
-DESCRIPTION:Kreeg u een aangiftebrief\, dan doet u aangifte vóór 1 mei 20
- 25. Dit is dus de laatste dag.\n\nBron: https://www.belastingdienst.nl/wps
- /wcm/connect/nl/buitenland/content/buitenlands-belastingplichtig-hoe-doe-i
- k-aangifte-inkomstenbelasting\nOverzicht: https://infofrankrijk.com/fiscal
- e-kalender-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/bu
- itenlands-belastingplichtig-hoe-doe-ik-aangifte-inkomstenbelasting
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0a86c8ebc33bbcec524a220d8dfbb613@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20250430
-DTEND;VALUE=DATE:20250501
-SUMMARY:Laatste dag om uitstel van aangifte 2024 aan te vragen
-DESCRIPTION:Uitstel voor de aangifte over 2024 vraagt u aan vóór 1 mei 20
- 25. Dit is dus de laatste dag.\n\nBron: https://www.belastingdienst.nl/wps
- /wcm/connect/nl/belastingaangifte/content/ik-moet-aangifte-doen-maar-ik-wi
- l-graag-uitstel-kan-dat\nOverzicht: https://infofrankrijk.com/fiscale-kale
- nder-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/con
- tent/ik-moet-aangifte-doen-maar-ik-wil-graag-uitstel-kan-dat
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:5865153afec601afde68efe7ed57e8ea@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20250430
-DTEND;VALUE=DATE:20250501
-SUMMARY:Voorlopige aanslag 2024 aanvragen als u geen aangifte hoeft te doen
-DESCRIPTION:Een voorlopige aanslag is een vooruitbetaling op de belasting o
- ver 2024. Moet u geen aangifte doen\, dan vraagt u hem aan tot 1 mei 2025.
-  Moet u wel aangifte doen\, dan kan het tot het moment van uw aangifte.\n\
- nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/conten
- t/hoe-vraag-ik-een-voorlopige-aanslag-aan-buiten-nederland\nOverzicht: htt
- ps://infofrankrijk.com/fiscale-kalender-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/ho
- e-vraag-ik-een-voorlopige-aanslag-aan-buiten-nederland
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:75b899b84193efe4ceaccc713624207a@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20250430
-DTEND;VALUE=DATE:20250501
-SUMMARY:Btw-aangifte en betaling eerste kwartaal 2025
-DESCRIPTION:Voor ondernemers met een Nederlandse btw-aangifte per kwartaal.
-  Aangifte en betaling moeten allebei uiterlijk op deze dag binnen zijn.\n\
- nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiter
- ste-aangifte-en-betaaldatums\nOverzicht: https://infofrankrijk.com/fiscale
- -kalender-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-
- aangifte-en-betaaldatums
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:88539b40dce7c18edc7e01f4c642e8b4@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20250501
-DTEND;VALUE=DATE:20250502
-SUMMARY:M-aangifte 2024 online mogelijk
-DESCRIPTION:Alleen als u in 2024 naar Frankrijk verhuisde: vanaf 1 mei doet
-  u online aangifte over dat jaar (het M-formulier).\n\nBron: https://www.b
- elastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/content/hoe-aangift
- e-inkomstenbelasting-doen\nOverzicht: https://infofrankrijk.com/fiscale-ka
- lender-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/con
- tent/hoe-aangifte-inkomstenbelasting-doen
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c1417dc4e9b705ab64f41bfd1dae7094@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20250701
-DTEND;VALUE=DATE:20250702
-SUMMARY:Belastingrente over 2024 gaat lopen
-DESCRIPTION:Belastingrente over 2024 wordt berekend vanaf 1 juli 2025. Bij 
- de bron leest u wanneer u geen rente betaalt.\n\nBron: https://www.belasti
- ngdienst.nl/wps/wcm/connect/bldcontentnl/standaard_functies/prive/contact/
- rechten_en_plichten_bij_de_belastingdienst/belastingrente/belastingrente_b
- etalen_bij_inkomstenbelasting\nOverzicht: https://infofrankrijk.com/fiscal
- e-kalender-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/standaard_f
- uncties/prive/contact/rechten_en_plichten_bij_de_belastingdienst/belasting
- rente/belastingrente_betalen_bij_inkomstenbelasting
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ac5ac6d59a29fb23fe4c501c095d8207@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20250731
-DTEND;VALUE=DATE:20250801
-SUMMARY:Btw-aangifte en betaling tweede kwartaal 2025
-DESCRIPTION:Voor ondernemers met een Nederlandse btw-aangifte per kwartaal.
-  Aangifte en betaling moeten allebei uiterlijk op deze dag binnen zijn.\n\
- nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiter
- ste-aangifte-en-betaaldatums\nOverzicht: https://infofrankrijk.com/fiscale
- -kalender-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-
- aangifte-en-betaaldatums
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:5d047d87f3ca79d801e2350ba20cc017@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20250831
-DTEND;VALUE=DATE:20250901
-SUMMARY:Laatste dag aangifte 2024 bij uitstel
-DESCRIPTION:Met uitstel dient u de aangifte over 2024 in vóór 1 september
-  2025. Dit is dus de laatste dag.\n\nBron: https://www.belastingdienst.nl/
- wps/wcm/connect/nl/belastingaangifte/content/ik-moet-aangifte-doen-maar-ik
- -wil-graag-uitstel-kan-dat\nOverzicht: https://infofrankrijk.com/fiscale-k
- alender-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/con
- tent/ik-moet-aangifte-doen-maar-ik-wil-graag-uitstel-kan-dat
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:91798e183e8e128b9e5f9a309245b3be@infofrankrijk.com
-LAST-MODIFIED:20261011T000000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20251031
-DTEND;VALUE=DATE:20251101
-SUMMARY:Btw-aangifte en betaling derde kwartaal 2025
-DESCRIPTION:Voor ondernemers met een Nederlandse btw-aangifte per kwartaal.
-  Aangifte en betaling moeten allebei uiterlijk op deze dag binnen zijn.\n\
- nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiter
- ste-aangifte-en-betaaldatums\nOverzicht: https://infofrankrijk.com/fiscale
- -kalender-frankrijk/
-URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-
- aangifte-en-betaaldatums
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b5959a4ec98fbe8022b3d58d5861e1cf@infofrankrijk.com
 LAST-MODIFIED:20261011T000000Z
 SEQUENCE:0
@@ -749,6 +559,196 @@ SEQUENCE:0
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:Btw-aangifte en betaling derde kwartaal 2027
+DESCRIPTION:Voor ondernemers met een Nederlandse btw-aangifte per kwartaal.
+  Aangifte en betaling moeten allebei uiterlijk op deze dag binnen zijn.\n\
+ nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiter
+ ste-aangifte-en-betaaldatums\nOverzicht: https://infofrankrijk.com/fiscale
+ -kalender-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-
+ aangifte-en-betaaldatums
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c66af5140cf56daad9749c226bfe9251@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:Btw-aangifte en betaling vierde kwartaal 2027
+DESCRIPTION:Voor ondernemers met een Nederlandse btw-aangifte per kwartaal.
+  Aangifte en betaling moeten allebei uiterlijk op deze dag binnen zijn.\n\
+ nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiter
+ ste-aangifte-en-betaaldatums\nOverzicht: https://infofrankrijk.com/fiscale
+ -kalender-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-
+ aangifte-en-betaaldatums
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab58090ec912b470cdc5437a85b6dfb6@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:Papieren M-formulier 2027 te bestellen
+DESCRIPTION:Alleen als u in 2027 naar Frankrijk verhuisde: het papieren for
+ mulier is vanaf 1 april te bestellen en wordt vanaf 1 mei geleverd.\n\nBro
+ n: https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/con
+ tent/hoe-aangifte-inkomstenbelasting-doen\nOverzicht: https://infofrankrij
+ k.com/fiscale-kalender-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/con
+ tent/hoe-aangifte-inkomstenbelasting-doen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fed20baf9c5e925700178ba7899389b@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:Laatste dag aangifte inkomstenbelasting 2027
+DESCRIPTION:Kreeg u een aangiftebrief\, dan doet u aangifte vóór 1 mei 20
+ 28. Dit is dus de laatste dag.\n\nBron: https://www.belastingdienst.nl/wps
+ /wcm/connect/nl/buitenland/content/buitenlands-belastingplichtig-hoe-doe-i
+ k-aangifte-inkomstenbelasting\nOverzicht: https://infofrankrijk.com/fiscal
+ e-kalender-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/bu
+ itenlands-belastingplichtig-hoe-doe-ik-aangifte-inkomstenbelasting
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:241683e3a8be34431011225e644b6c62@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:Laatste dag om uitstel van aangifte 2027 aan te vragen
+DESCRIPTION:Uitstel voor de aangifte over 2027 vraagt u aan vóór 1 mei 20
+ 28. Dit is dus de laatste dag.\n\nBron: https://www.belastingdienst.nl/wps
+ /wcm/connect/nl/belastingaangifte/content/ik-moet-aangifte-doen-maar-ik-wi
+ l-graag-uitstel-kan-dat\nOverzicht: https://infofrankrijk.com/fiscale-kale
+ nder-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/con
+ tent/ik-moet-aangifte-doen-maar-ik-wil-graag-uitstel-kan-dat
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9861716fba05677fbc4e2cd9bdb160ff@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:Voorlopige aanslag 2027 aanvragen als u geen aangifte hoeft te doen
+DESCRIPTION:Een voorlopige aanslag is een vooruitbetaling op de belasting o
+ ver 2027. Moet u geen aangifte doen\, dan vraagt u hem aan tot 1 mei 2028.
+  Moet u wel aangifte doen\, dan kan het tot het moment van uw aangifte.\n\
+ nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/conten
+ t/hoe-vraag-ik-een-voorlopige-aanslag-aan-buiten-nederland\nOverzicht: htt
+ ps://infofrankrijk.com/fiscale-kalender-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/ho
+ e-vraag-ik-een-voorlopige-aanslag-aan-buiten-nederland
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bab54a248e8895082a7e89f5f54ad5ba@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:Btw-aangifte en betaling eerste kwartaal 2028
+DESCRIPTION:Voor ondernemers met een Nederlandse btw-aangifte per kwartaal.
+  Aangifte en betaling moeten allebei uiterlijk op deze dag binnen zijn.\n\
+ nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiter
+ ste-aangifte-en-betaaldatums\nOverzicht: https://infofrankrijk.com/fiscale
+ -kalender-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-
+ aangifte-en-betaaldatums
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:456bcac3701490346871c9b32a354b8f@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:M-aangifte 2027 online mogelijk
+DESCRIPTION:Alleen als u in 2027 naar Frankrijk verhuisde: vanaf 1 mei doet
+  u online aangifte over dat jaar (het M-formulier).\n\nBron: https://www.b
+ elastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/content/hoe-aangift
+ e-inkomstenbelasting-doen\nOverzicht: https://infofrankrijk.com/fiscale-ka
+ lender-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/con
+ tent/hoe-aangifte-inkomstenbelasting-doen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:679abc788b9a819d125b144864307c70@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+SUMMARY:Belastingrente over 2027 gaat lopen
+DESCRIPTION:Belastingrente over 2027 wordt berekend vanaf 1 juli 2028. Bij 
+ de bron leest u wanneer u geen rente betaalt.\n\nBron: https://www.belasti
+ ngdienst.nl/wps/wcm/connect/bldcontentnl/standaard_functies/prive/contact/
+ rechten_en_plichten_bij_de_belastingdienst/belastingrente/belastingrente_b
+ etalen_bij_inkomstenbelasting\nOverzicht: https://infofrankrijk.com/fiscal
+ e-kalender-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/standaard_f
+ uncties/prive/contact/rechten_en_plichten_bij_de_belastingdienst/belasting
+ rente/belastingrente_betalen_bij_inkomstenbelasting
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b683d1bd9178e93ad97e04b77cb30fcd@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280731
+DTEND;VALUE=DATE:20280801
+SUMMARY:Btw-aangifte en betaling tweede kwartaal 2028
+DESCRIPTION:Voor ondernemers met een Nederlandse btw-aangifte per kwartaal.
+  Aangifte en betaling moeten allebei uiterlijk op deze dag binnen zijn.\n\
+ nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiter
+ ste-aangifte-en-betaaldatums\nOverzicht: https://infofrankrijk.com/fiscale
+ -kalender-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiterste-
+ aangifte-en-betaaldatums
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32910def7beb49e16999a6350f8b67df@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280831
+DTEND;VALUE=DATE:20280901
+SUMMARY:Laatste dag aangifte 2027 bij uitstel
+DESCRIPTION:Met uitstel dient u de aangifte over 2027 in vóór 1 september
+  2028. Dit is dus de laatste dag.\n\nBron: https://www.belastingdienst.nl/
+ wps/wcm/connect/nl/belastingaangifte/content/ik-moet-aangifte-doen-maar-ik
+ -wil-graag-uitstel-kan-dat\nOverzicht: https://infofrankrijk.com/fiscale-k
+ alender-frankrijk/
+URL:https://www.belastingdienst.nl/wps/wcm/connect/nl/belastingaangifte/con
+ tent/ik-moet-aangifte-doen-maar-ik-wil-graag-uitstel-kan-dat
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58cc9da84b448f6f266a138da574d3a1@infofrankrijk.com
+LAST-MODIFIED:20261011T000000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281101
+SUMMARY:Btw-aangifte en betaling derde kwartaal 2028
 DESCRIPTION:Voor ondernemers met een Nederlandse btw-aangifte per kwartaal.
   Aangifte en betaling moeten allebei uiterlijk op deze dag binnen zijn.\n\
  nBron: https://www.belastingdienst.nl/wps/wcm/connect/nl/btw/content/uiter

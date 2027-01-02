@@ -1,0 +1,139 @@
+# April 2027, verhalen die alleen in 2027 kloppen | concept, aangeleverd 2-1-2027.
+# Elke bron is op 2-1-2027 met curl opgehaald en gelezen. Status concept: nog door een tweede controleur en de
+# eigenaar na te kijken.
+- id: verhaal-2027-04-03-kastelen-loire
+  datum: "2027-04-03"
+  categorie: uitstapje
+  primair: ja
+  banner: centre
+  items: ["school-vacances-de-printemps-2027-04-03-c"]
+  kop: "Twee weken vrij: tijd voor de kastelen aan de Loire"
+  opening: "Vandaag begint in zone C de voorjaarsvakantie, van Parijs en Versailles tot Montpellier en Toulouse. Een klassiek uitje zijn de kastelen aan de Loire."
+  tekst: |
+    De scholen in de academies Créteil, Montpellier, Parijs, Toulouse en Versailles gaan maandag 19 april weer open. Zone A volgt op 10 april, zone B op 17 april.
+
+    Aan de Loire en haar zijrivieren staan bij elkaar bijna drieduizend kastelen, vooral in Centre-Val de Loire en Pays de la Loire. De meeste zijn in de vijftiende en zestiende eeuw herbouwd of flink verbouwd, toen het Franse hof in deze streek woonde. De Valois-koningen haalden Italiaanse kunstenaars naar de Loire, onder wie Leonardo da Vinci.
+
+    Veel kastelen zijn gebouwd van tuffeau, een lichte kalksteen. Het dal tussen Sully-sur-Loire en Chalonnes-sur-Loire staat op de Werelderfgoedlijst van Unesco.
+
+    Kijk voor openingstijden en prijzen op de site van het kasteel zelf.
+
+    Welk kasteel aan de Loire zou jij een bezoeker als eerste aanraden?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Vacances scolaires 2026-2027"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F31952"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Châteaux de la Loire"
+      url: "https://fr.wikipedia.org/wiki/Ch%C3%A2teaux_de_la_Loire"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-04-11-stemlokaal
+  datum: "2027-04-11"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: verkiezingen
+  items: ["presidentielle-2027-1"]
+  kop: "Van acht tot zeven in het stemlokaal"
+  opening: "Vandaag is de eerste ronde van de presidentsverkiezing. Wie de Franse nationaliteit heeft en op de kiezerslijst staat, kan tot 19 uur stemmen."
+  tekst: |
+    Bij de presidentsverkiezing zijn de stembureaus open van 8 tot 19 uur. De prefect kan de tijden verschuiven, maar nooit later dan 20 uur.
+
+    In het stemlokaal pak je een envelop en minstens twee stembiljetten, zodat niemand ziet wat je kiest. In het stemhokje, het isoloir, doe je één biljet in de envelop. Bij de urne controleert het bureau je identiteit. Alleen jij mag de envelop in de urne laten glijden. Daarna zet je je handtekening op de lijst.
+
+    In een gemeente met 1000 inwoners of meer laat je een identiteitsbewijs zien. In kleinere gemeenten hoeft dat niet, maar bij twijfel kan de voorzitter erom vragen.
+
+    Na sluiting begint meteen het tellen, in het openbaar.
+
+    Heb je alleen de Nederlandse of Belgische nationaliteit, dan stem je bij deze verkiezing niet mee.
+
+    Heb jij weleens gezien hoe het tellen in een Frans stemlokaal gaat?
+  bronnen:
+    - houder: "Service-Public.fr"
+      titel: "Élections politiques : déroulement du scrutin"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service-Public.fr"
+      titel: "Élection présidentielle 2027 : nouvelles dates"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A15053"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-04-24-europese-zorgpas
+  datum: "2027-04-24"
+  categorie: nederlandse-sporen
+  primair: ja
+  items: ["nl-meivakantie-2027"]
+  kop: "Kleinkinderen op bezoek? Stop de zorgpas in de koffer"
+  opening: "In Nederland begint vandaag de meivakantie. Komen er kinderen of kleinkinderen logeren, dan is één pasje in hun portemonnee goud waard."
+  tekst: |
+    Dat pasje is de Europese zorgpas, de EHIC. Het is een gratis pas. Wie tijdelijk in een ander EU-land is, kan er medisch noodzakelijke zorg in de openbare gezondheidszorg mee krijgen. Dat gebeurt onder dezelfde voorwaarden en tegen dezelfde kosten als voor de mensen die in dat land verzekerd zijn.
+
+    Let wel op. Gratis is die zorg dan niet altijd: wat thuis niets kost, kan in Frankrijk wel geld kosten. De pas dekt geen particuliere zorg en geen terugreis naar huis bij ziekte. Hij vervangt dus geen reisverzekering.
+
+    Vraag je gasten gerust of ze de pas bij zich hebben, voordat ze in de auto stappen.
+
+    Welke tip geef jij bezoek uit Nederland of België altijd mee?
+  bronnen:
+    - houder: "Europese Commissie"
+      titel: "Europese zorgpas"
+      url: "https://ec.europa.eu/social/main.jsp?catId=559&langId=nl"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-04-25-uitslag-acht-uur
+  datum: "2027-04-25"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: verkiezingen
+  items: ["presidentielle-2027-2"]
+  kop: "Waarom Frankrijk tot acht uur op de uitslag wacht"
+  opening: "Vandaag is de tweede ronde van de presidentsverkiezing. Franse media mogen pas een uitslag melden als het laatste stembureau dicht is."
+  tekst: |
+    Dat staat in artikel L52-2 van de Franse kieswet. Geen enkele uitslag, gedeeltelijk of definitief, mag aan het publiek worden meegedeeld voordat het laatste stembureau is gesloten. In de grote steden kan dat tot 20 uur duren. Ook wie in een dorp woont waar het bureau eerder sluit, hoort de uitslag dus pas om acht uur.
+
+    Het doel is dat een eerste uitslag de kiezers die nog moeten stemmen niet beïnvloedt.
+
+    Opvallend: de regel geldt alleen voor Franse media. Zenders en kranten in België of Zwitserland kunnen daarom soms eerder voorlopige cijfers melden. Die zijn lang niet altijd betrouwbaar.
+
+    Kijk jij vanavond naar de uitslag, of lees je het morgen wel?
+  bronnen:
+    - houder: "Public Sénat"
+      titel: "Municipales 2026 : peut-on connaître les résultats avant 20 heures ? Ce que dit la loi"
+      url: "https://www.publicsenat.fr/actualites/politique/municipales-2026-peut-on-connaitre-les-resultats-avant-20-heures-ce-que-dit-la-loi"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service-Public.fr"
+      titel: "Élections politiques : déroulement du scrutin"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-2027-04-27-koningsdag
+  datum: "2027-04-27"
+  categorie: nederlandse-sporen
+  primair: ja
+  banner: koningsdag
+  gebied: Nederland
+  items: ["koningsdag"]
+  kop: "Koningsdag op een dinsdag, in Lelystad en in je eigen tuin"
+  opening: "Vandaag viert Nederland de verjaardag van koning Willem-Alexander. In Frankrijk is het een gewone dinsdag, maar oranje mag altijd."
+  tekst: |
+    Sinds 2014 is Koningsdag op 27 april. Valt die dag op een zondag, dan wordt het feest op zaterdag gevierd. Dit jaar is het gewoon dinsdag 27 april. De koninklijke familie bezoekt Lelystad; de NOS zendt het bezoek rechtstreeks uit.
+
+    Het feest is ouder dan je misschien denkt. Op 31 augustus 1885 werd voor het eerst Prinsessedag gevierd, op de vijfde verjaardag van prinses Wilhelmina. Vanaf 1891 heette het Koninginnedag. Koningin Juliana vierde het op haar verjaardag, 30 april, en koningin Beatrix hield die datum aan, uit respect voor haar moeder.
+
+    Zin om het samen te vieren? Kijk in de agenda van een Nederlandse vereniging bij jou in de buurt.
+
+    Hoe vier jij Koningsdag in Frankrijk: met oranjebitter, een tompouce of helemaal niet?
+  bronnen:
+    - houder: "Het Koninklijk Huis"
+      titel: "Koningsdag"
+      url: "https://www.koninklijkhuis.nl/onderwerpen/koningsdag"
+      geraadpleegd: "2027-01-02"
+    - houder: "Het Koninklijk Huis"
+      titel: "Geschiedenis Koningsdag"
+      url: "https://www.koninklijkhuis.nl/onderwerpen/koningsdag/geschiedenis-koningsdag"
+      geraadpleegd: "2027-01-02"
+  status: concept

@@ -1,0 +1,588 @@
+# April, verhalen die elk jaar op dezelfde dag kloppen | concept, aangeleverd 2-1-2027.
+# Elke bron is op 2-1-2027 met curl opgehaald en gelezen. Status concept: nog door een tweede controleur en de
+# eigenaar na te kijken.
+- id: verhaal-jaarlijks-04-01-poisson-d-avril
+  jaarlijks: "04-01"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: aprilvis
+  items: ["poisson-avril"]
+  kop: "Waarom er vandaag een vis op je rug kan hangen"
+  opening: "Voel straks even aan je rug. Op 1 april hangt daar in Frankrijk zomaar een papieren vis."
+  tekst: |
+    In Frankrijk heet de aprilgrap poisson d'avril. Kinderen, en soms ook volwassenen, proberen elkaar ongemerkt een papieren vis op de rug te plakken. Is de grap ontdekt, dan roept iedereen: poisson d'avril!
+
+    Waar het gebruik vandaan komt, weet niemand zeker. Een veelgehoorde uitleg wijst naar 1564. Toen bepaalde koning Karel IX met het edict van Roussillon dat het jaar voortaan op 1 januari begon, en niet meer eind maart. Wie daarna nog rond 1 april feest vierde, zou voor de gek zijn gehouden. Maar de uitdrukking staat al in teksten van vóór 1564, onder meer in een gedicht van Eduard de Dene uit 1539.
+
+    Een andere uitleg legt een verband met het einde van de vastentijd, waarin vis op tafel een grote rol speelde.
+
+    Welke aprilgrap is jou ooit het best gelukt?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Poisson d'avril"
+      url: "https://fr.wikipedia.org/wiki/Poisson_d%27avril"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-02-emile-zola
+  jaarlijks: "04-02"
+  categorie: geboortedag
+  primair: ja
+  jaartal: 1840
+  kop: "Zola, een Parijzenaar die opgroeide in Aix-en-Provence"
+  opening: "Émile Zola werd op 2 april 1840 in Parijs geboren. Zijn jeugd bracht hij door in de Provence, met een schoolvriend die later beroemd werd: Paul Cézanne."
+  tekst: |
+    Zijn vader, een ingenieur uit Venetië, kreeg in 1843 de opdracht om drinkwater van de montagne Sainte-Victoire naar Aix-en-Provence te brengen. Het gezin verhuisde mee. De vader stierf in 1847, kort nadat het werk was begonnen.
+
+    Op het collège in Aix sloot Émile vriendschap met Paul Cézanne, die hem liet kennismaken met de schilderkunst. Die vriendschap hield stand tot 1886.
+
+    In 1858 vertrok Zola naar Parijs. Daar schreef hij Les Rougon-Macquart: twintig romans over één familie in het Frankrijk van het Tweede Keizerrijk, met titels als L'Assommoir en Germinal. Van het succes kocht hij in 1878 een buitenhuis in Médan, bij Poissy. Op de schouw van zijn werkkamer stond zijn lijfspreuk: Nulla dies sine linea, geen dag zonder een regel.
+
+    Heb jij een roman van Zola gelezen, in het Frans of in vertaling?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Émile Zola"
+      url: "https://fr.wikipedia.org/wiki/%C3%89mile_Zola"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-04-marguerite-duras
+  jaarlijks: "04-04"
+  categorie: geboortedag
+  primair: ja
+  jaartal: 1914
+  gebied: ["47"]
+  kop: "Marguerite Duras leende haar naam van een dorp in de Lot-et-Garonne"
+  opening: "Marguerite Duras werd op 4 april 1914 geboren in Gia Định, bij Saigon. Haar schrijversnaam komt uit het zuidwesten van Frankrijk."
+  tekst: |
+    Haar echte naam was Marguerite Donnadieu. Haar ouders waren naar de kolonie Cochinchina vertrokken, waar haar vader de school van Gia Định leidde. Hij werd ziek en stierf in 1921 in Frankrijk. Hij ligt begraven in Lévignac-de-Guyenne, vlak bij het dorp Duras. Het gezin woonde daarna twee jaar in het familiehuis in Pardaillan, ook in de buurt van Duras.
+
+    Toen ze in 1943 haar eerste roman publiceerde, Les Impudents, tekende ze met de naam van dat dorp, waar het huis van haar vader stond.
+
+    Veel later werd ze wereldberoemd met L'Amant, dat in 1984 de prix Goncourt won. Het boek speelt in het Indochina van de jaren dertig, waar ze opgroeide. Ze stierf in 1996 in Parijs.
+
+    Ben jij weleens in het dorp Duras geweest?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Marguerite Duras"
+      url: "https://fr.wikipedia.org/wiki/Marguerite_Duras"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-05-lune-rousse
+  jaarlijks: "04-05"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: moestuin
+  kop: "De lune rousse krijgt de schuld, maar de heldere hemel doet het"
+  opening: "Oudere tuinders in Frankrijk waarschuwen in het voorjaar voor de lune rousse. Dan zouden jonge scheuten bruin kleuren van de kou."
+  tekst: |
+    Lune rousse betekent rossige maan. De naam slaat niet op de kleur van de maan, maar op jonge blaadjes die na nachtvorst rossig verkleuren. Volgens de oude regel begint de periode na de eerste volle maan na het begin van de lente, meestal eind maart of begin april. Ze duurt één maancyclus, ongeveer 29 dagen.
+
+    De maan zelf veroorzaakt geen vorst. Maar als je hem 's nachts goed ziet, is de lucht onbewolkt. Dan kan de warmte die de grond overdag heeft opgenomen vrij ontsnappen, en koelt het sterk af. Bij nieuwe maan zie je de maan niet, maar kan het net zo goed vriezen als de hemel helder is.
+
+    De oude regel blijft dus een bruikbare geheugensteun. Kijk op een heldere, koude avond even naar je jonge plantjes.
+
+    Wat doe jij om je moestuin tegen late vorst te beschermen?
+  bronnen:
+    - houder: "Futura Sciences"
+      titel: "Lune rousse : qu'est-ce que c'est ?"
+      url: "https://www.futura-sciences.com/sciences/definitions/univers-lune-rousse-980/"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-06-kleine-prins
+  jaarlijks: "04-06"
+  categorie: literatuur
+  primair: ja
+  banner: vallende-sterren
+  jaartal: 1943
+  items: ["verschijning-kleine-prins"]
+  kop: "De Kleine Prins verscheen eerst in het Engels"
+  opening: "Het bekendste Franse kinderboek kwam op 6 april 1943 uit in New York, in een Engelse vertaling. De Franse tekst volgde pas later."
+  tekst: |
+    Antoine de Saint-Exupéry zat na de Franse nederlaag van 1940 in ballingschap in New York. Hij vond dat erg zwaar. In 1942 schreef hij daar in een paar maanden het verhaal en maakte hij zelf de aquarellen erbij.
+
+    Uitgeverij Reynal & Hitchcock bracht het boek eerst uit in de Engelse vertaling van Katherine Woods. De oorspronkelijke Franse versie verscheen ongeveer twee weken later.
+
+    Hij droeg het boek op aan zijn vriend Léon Werth, de schrijver en kunstcriticus. Of eigenlijk aan de jongen die Werth ooit was geweest: alle grote mensen zijn eerst kinderen geweest, schreef hij, maar weinigen herinneren zich dat nog.
+
+    Inmiddels is het boek verschenen in zo'n zeshonderd talen en dialecten. Na de Bijbel is het het meest vertaalde boek ter wereld.
+
+    Lees jij het liever in het Frans, of in de vertaling die je als kind kende?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Le Petit Prince"
+      url: "https://fr.wikipedia.org/wiki/Le_Petit_Prince"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-07-metriek-stelsel
+  jaarlijks: "04-07"
+  categorie: revolutie
+  primair: ja
+  jaartal: 1795
+  kop: "De dag dat de meter in de wet kwam"
+  opening: "Op 7 april 1795 stelde de Nationale Conventie het metrieke stelsel in. Voor het eerst moest heel Frankrijk met dezelfde maten gaan werken."
+  tekst: |
+    De wet heet naar de revolutionaire kalender de loi du 18 germinal an III. Daarin werd de meter vastgelegd als het tienmiljoenste deel van een kwart meridiaan, de afstand van de noordpool tot de evenaar. De kilogram werd afgeleid van de massa van een kubieke decimeter gedistilleerd water.
+
+    Het ging niet in één keer. In 1812 liet keizer Napoleon oude maten als de toise en de el (aune) weer toe. Pas een wet van 4 juli 1837 maakte het metrieke stelsel vanaf januari 1840 verplicht, met straffen voor wie andere maten bleef gebruiken.
+
+    Nederland en België, toen samen één koninkrijk, namen het stelsel in 1816 over.
+
+    Op de Franse markt hoor je het nog weleens: een livre, een pond. Welke oude maat kom jij in je streek nog tegen?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Loi du 18 germinal an III"
+      url: "https://fr.wikipedia.org/wiki/Loi_du_18_germinal_an_III"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Système métrique"
+      url: "https://fr.wikipedia.org/wiki/Syst%C3%A8me_m%C3%A9trique"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-08-entente-cordiale
+  jaarlijks: "04-08"
+  categorie: geschiedenis
+  primair: ja
+  jaartal: 1904
+  kop: "Een hartelijk akkoord tussen oude rivalen"
+  opening: "Op 8 april 1904 tekenden Frankrijk en het Verenigd Koninkrijk een reeks akkoorden. Ze gingen de geschiedenis in als de Entente cordiale."
+  tekst: |
+    De twee landen waren lang rivalen geweest, ook in de koloniën. Met de akkoorden van 1904 losten ze een reeks oude geschillen op. Ze regelden de Franse visrechten bij Newfoundland. Frankrijk erkende de Britse overheersing in Egypte, het Verenigd Koninkrijk het Franse protectoraat in Marokko. Ook over Siam, Madagaskar en de Nieuwe Hebriden werden afspraken gemaakt.
+
+    Het was geen militair bondgenootschap. Toch werd het samen met de Frans-Russische alliantie en een Brits-Russisch akkoord van 1907 de basis van de Triple Entente, het tegenwicht van Duitsland, Oostenrijk-Hongarije en Italië.
+
+    Een jaar eerder, in mei 1903, was koning Edward VII op bezoek geweest in Parijs. Hij sprak vloeiend Frans en wist president Émile Loubet voor zich in te nemen.
+
+    Merk jij in je eigen streek iets van de band tussen Fransen en Britten?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Entente cordiale"
+      url: "https://fr.wikipedia.org/wiki/Entente_cordiale"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-09-chaine-des-puys
+  jaarlijks: "04-09"
+  categorie: uitstapje
+  primair: ja
+  banner: auvergne
+  gebied: ["63"]
+  kop: "Een rij vulkanen op de Werelderfgoedlijst"
+  opening: "Boven Clermont-Ferrand ligt een rij uitgedoofde vulkanen. Sinds 2018 staat het gebied op de Werelderfgoedlijst van Unesco."
+  tekst: |
+    De officiële naam is lang: Haut lieu tectonique Chaîne des Puys, faille de Limagne. Het gaat om de keten van vulkanen met de puy de Dôme als hoogste top, de breuklijn van de Limagne en de montagne de la Serre. Op een klein gebied zie je hoe de aardkorst scheurde en wegzakte, en hoe daarna de vulkanen ontstonden.
+
+    In Europees Frankrijk staan maar weinig plekken om hun natuur op de lijst. Dit is er een van, net als de golf van Porto op Corsica.
+
+    De vulkanen zijn overal om je heen. Clermont-Ferrand heeft een zwarte kathedraal van lavasteen. Regenwater zakt door de vulkanen en komt aan de voet van de breuk weer boven. Zo ontstaan het mineraalwater van Volvic en de kuuroorden van Royat en Châtel-Guyon.
+
+    Heb jij de puy de Dôme al eens beklommen?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Chaîne des Puys - faille de Limagne"
+      url: "https://fr.wikipedia.org/wiki/Cha%C3%AEne_des_Puys_-_faille_de_Limagne"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-10-ooievaar-elzas
+  jaarlijks: "04-10"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  gebied: ["67", "68"]
+  kop: "Hoe de ooievaar terugkwam op de daken van de Elzas"
+  opening: "In de Elzas zie je in het voorjaar weer volop ooievaars op hun nest. In de jaren tachtig was dat heel anders."
+  tekst: |
+    De witte ooievaar was eeuwenlang het symbool van de Rijnvallei. Door het droogleggen van natte weiden en veranderingen in de landbouw ging het sinds de negentiende eeuw bergafwaarts. In de jaren tachtig waren er in de hele Boven-Rijnvallei nog minder dan negen broedparen.
+
+    Daarna kwam het herstel, voor een groot deel dankzij de vereniging APRECIAL, die ooievaars in de Elzas en Lotharingen beschermt en weer uitzet. In 2008 waren er weer zo'n 270 paren. Ook in Nederland hielp het uitzetten van in gevangenschap grootgebrachte vogels. In België werd in 1895 de laatste wilde ooievaar gezien.
+
+    Je hoort ze vaak eerder dan je ze ziet. Een ooievaar heeft bijna geen stem, maar klappert met zijn snavel. Partners begroeten elkaar zo bij het nest, met de kop achterover op de rug.
+
+    Zie jij ooievaars in jouw buurt?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Cigogne blanche"
+      url: "https://fr.wikipedia.org/wiki/Cigogne_blanche"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-12-zout-van-guerande
+  jaarlijks: "04-12"
+  categorie: streektraditie
+  primair: ja
+  gebied: ["44"]
+  kop: "Voorjaarsschoonmaak in de zoutpannen van Guérande"
+  opening: "In de zoutmoerassen van Guérande wordt in het voorjaar flink gewerkt. De paludiers maken hun bassins klaar voor de zomer."
+  tekst: |
+    De marais salants liggen in de gemeenten Guérande, Batz-sur-Mer, Le Croisic en La Turballe, in de Loire-Atlantique. Een zoutboer heet hier paludier. Het zout oogst hij in de zomer; de rest van het jaar is hij bezig met onderhoud. In het voorjaar maakt hij de bassins leeg, want daar staat regenwater in, en haalt hij er slib en algen uit.
+
+    De werkwijze ligt al sinds de vijftiende eeuw vast. Met de las, een schuiver aan een heel lange steel, duwt de paludier het zout bij elkaar. Het meeste is grof grijs zout; de fijne fleur de sel is ongeveer vijf procent van de oogst.
+
+    Eind jaren zestig moesten de moerassen bijna wijken voor een jachthaven en appartementen. Protesten en rechtszaken hielden dat tegen. Sinds 2012 heeft het zout van Guérande een beschermde herkomstnaam (IGP).
+
+    Staat er bij jou zout uit Guérande in de keukenkast?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Marais salants de Guérande"
+      url: "https://fr.wikipedia.org/wiki/Marais_salants_de_Gu%C3%A9rande"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-13-edict-van-nantes
+  jaarlijks: "04-13"
+  categorie: geschiedenis
+  primair: ja
+  jaartal: 1598
+  kop: "Het edict van Nantes, getekend op een onbekende dag"
+  opening: "Op 13 april 1598 zou Henri IV in Nantes het edict hebben getekend dat de godsdienstoorlogen beëindigde. Maar klopt die datum wel?"
+  tekst: |
+    Het edict gaf de protestanten in Frankrijk godsdienstige, burgerlijke en politieke rechten, in bepaalde delen van het koninkrijk. Ze kregen ook toevluchtsplaatsen, waaronder La Rochelle, Saumur, Bergerac en Montpellier.
+
+    Het document zelf noemt alleen maand en jaar. Volgens een oude traditie tekende de koning het bij zijn aankomst in Nantes, op 13 april. Nieuwer onderzoek laat zien dat de onderhandelingen daarvoor te lang duurden: het edict kan niet vóór 30 april zijn uitgevaardigd.
+
+    De vrede hield geen stand. In oktober 1685 herriep Lodewijk XIV het edict met het edict van Fontainebleau. Het protestantisme werd verboden, behalve in de Elzas.
+
+    Veel hugenoten vluchtten. De grootste groep, naar schatting 50.000 tot 75.000 mensen, vond een plek in de Nederlandse Republiek. Amsterdam en andere steden hadden hun al belastingvrijdom en burgerrecht beloofd.
+
+    Kennen jullie in de familie hugenootse voorouders?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Édit de Nantes"
+      url: "https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes"
+      geraadpleegd: "2027-01-02"
+    - houder: "Musée protestant"
+      titel: "Le Refuge huguenot dans les Provinces-Unies (Pays-Bas)"
+      url: "https://museeprotestant.org/notice/le-refuge-huguenot-dans-les-provinces-unies/"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-14-christiaan-huygens
+  jaarlijks: "04-14"
+  categorie: nederlandse-sporen
+  primair: ja
+  jaartal: 1629
+  kop: "Een Hagenaar aan het hoofd van de Franse wetenschap"
+  opening: "Christiaan Huygens werd op 14 april 1629 in Den Haag geboren. Vijftien jaar lang werkte hij in Parijs, aan de academie van Lodewijk XIV."
+  tekst: |
+    Huygens was de zoon van de dichter en diplomaat Constantijn Huygens. Al jong maakte hij naam. Hij ontdekte Titan, een maan van Saturnus, en stelde vast dat om die planeet een ring draait. In 1656 bouwde hij de eerste slingerklok. Klokken liepen daarvoor tot een kwartier per dag uit de pas, die van hem hooguit vijftien seconden.
+
+    Toen minister Colbert in 1666 de Académie royale des sciences oprichtte, werd Huygens de eerste wetenschappelijk leider. Bij de bouw van het Observatoire de Paris tekenden de academieleden onder zijn leiding in 1667 de meridiaan van Parijs uit. Ook de jonge Leibniz kreeg in Parijs les van hem.
+
+    In 1681 ging hij ziek terug naar Den Haag. Zijn plan om in 1685 terug te keren, liep stuk op de herroeping van het edict van Nantes.
+
+    Welke Nederlanders in de Franse geschiedenis zou jij nog willen noemen?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Christian Huygens"
+      url: "https://fr.wikipedia.org/wiki/Christian_Huygens"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-15-brand-notre-dame
+  jaarlijks: "04-15"
+  categorie: geschiedenis
+  primair: ja
+  jaartal: 2019
+  plaats: {naam: "Paris", insee: "75056"}
+  kop: "De avond dat de spits van de Notre-Dame viel"
+  opening: "Op 15 april 2019 brak brand uit in de kap van de Notre-Dame in Parijs. De beelden gingen de hele wereld over."
+  tekst: |
+    Het vuur begon rond 18.20 uur in de houten kapconstructie, aan de voet van de spits. Die spits was in de negentiende eeuw ontworpen door architect Eugène Viollet-le-Duc. De kap boven het schip en het dwarsschip was de oudste van Parijs, gemaakt van zo'n 1300 eiken. Om tien voor acht 's avonds stortte de spits in.
+
+    De brand maakte in Frankrijk en daarbuiten veel los. Tot december 2024 gaven zo'n 340.000 mensen en organisaties uit 150 landen samen 846 miljoen euro.
+
+    Na lange discussie werd besloten de spits precies zo terug te bouwen als hij was. Op 7 december 2024 ging de kathedraal weer open.
+
+    Weet jij nog waar je was toen je het nieuws over de brand hoorde?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Incendie de Notre-Dame de Paris"
+      url: "https://fr.wikipedia.org/wiki/Incendie_de_Notre-Dame_de_Paris"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-16-chemin-des-dames
+  jaarlijks: "04-16"
+  categorie: herdenking
+  primair: ja
+  jaartal: 1917
+  gebied: ["02"]
+  kop: "Chemin des Dames, het offensief dat de doorbraak moest brengen"
+  opening: "Op 16 april 1917, om zes uur 's ochtends, begon in de Aisne het offensief van generaal Nivelle. Het werd een van de zwaarste bladzijden van de Eerste Wereldoorlog."
+  tekst: |
+    Het Chemin des Dames is een kalkplateau tussen de dalen van de Aisne en de Ailette, tussen Soissons en Reims. De Duitsers zaten er al sinds september 1914 en hadden de oude ondergrondse steengroeven, zoals de Caverne du Dragon, tot vestingen omgebouwd.
+
+    Nivelle wilde het front doorbreken met een zware beschieting en een snelle aanval. Het was bitter koud; op 16 april sneeuwde het zelfs. Onder de aanvallers waren veel koloniale troepen. Van de 15.000 Afrikaanse soldaten stierven er op die eerste dag 6.000.
+
+    De doorbraak kwam er niet. Half mei werd Nivelle vervangen door Pétain. Vanaf 20 mei weigerden in meer dan 150 eenheden soldaten om opnieuw aan te vallen.
+
+    Staat er bij jou in het dorp ook een monument voor de Eerste Wereldoorlog?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Bataille du Chemin des Dames"
+      url: "https://fr.wikipedia.org/wiki/Bataille_du_Chemin_des_Dames"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-17-zeehonden-baie-de-somme
+  jaarlijks: "04-17"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: picardie
+  gebied: ["80"]
+  kop: "Zeehonden kijken in de baai van de Somme"
+  opening: "In de baai van de Somme leeft de grootste kolonie gewone zeehonden van Frankrijk. Met een verrekijker zie je ze liggen op de zandbanken."
+  tekst: |
+    Eigenlijk is het geen baai maar een riviermonding. De Somme stroomt hier in Het Kanaal, tussen de pointe du Hourdel en de pointe de Saint-Quentin-en-Tourmont. Het gebied is zo'n 70 vierkante kilometer groot.
+
+    Er leven twee soorten. De gewone zeehond (phoque veau-marin) krijgt zijn jongen midden in de zomer. In 2023 werden er 833 geteld, tegen zo'n 100 in 2006. De grijze zeehond krijgt jongen midden in de winter; in de winter van 2023 waren het er ruim duizend.
+
+    De dieren waren hier verdwenen door jacht, bijvangst en verstoring. Ze kwamen terug dankzij bescherming en het werk van de vereniging Picardie Nature.
+
+    Blijf op minstens 300 meter afstand. Schrikt een moeder, dan laat ze haar jong soms achter, en dat drijft dan weg.
+
+    Heb jij ze al eens zien liggen?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Baie de Somme"
+      url: "https://fr.wikipedia.org/wiki/Baie_de_Somme"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-18-peche-a-pied
+  jaarlijks: "04-18"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  banner: bretagne
+  gebied: kust
+  kop: "Schelpdieren zoeken bij eb, maar niet zomaar"
+  opening: "Bij laag water trekken aan de Franse kust veel mensen met emmer en harkje het strand op. Dat heet pêche à pied, vissen te voet."
+  tekst: |
+    Het is een heel oud gebruik. Hopen schelpen uit de prehistorie laten zien dat mensen al duizenden jaren bij eb schelpdieren rapen. Nu doen vooral bewoners van de kust en vakantiegangers het, voor hun plezier.
+
+    Er gelden wel regels. Voor elke soort is er een minimummaat, landelijk vastgelegd in een besluit van 2012, met andere maten voor Het Kanaal en de Atlantische kust dan voor de Middellandse Zee. De prefecturen vullen dat per departement aan: hoeveel je mag meenemen, welk gereedschap mag en wanneer een plek gesloten is. Dezelfde soort kan dus in het ene departement andere regels hebben dan in het andere.
+
+    Bij springtij valt er meer droog en komen er veel meer mensen. Dat beschadigt de schelpdierbanken.
+
+    Kijk daarom voor je gaat op de site van de prefectuur, en houd de getijden goed in de gaten.
+
+    Wat raap jij het liefst bij eb?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Pêche à pied"
+      url: "https://fr.wikipedia.org/wiki/P%C3%AAche_%C3%A0_pied"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-19-pierre-curie
+  jaarlijks: "04-19"
+  categorie: sterfdag
+  primair: ja
+  jaartal: 1906
+  kop: "Pierre Curie verongelukte op een hoek bij de Seine"
+  opening: "Op 19 april 1906 kwam natuurkundige Pierre Curie om bij een ongeluk in de rue Dauphine in Parijs. Hij was 46 jaar."
+  tekst: |
+    Met zijn broer Jacques had hij in 1880 het piëzo-elektrische effect aangetoond, een eigenschap van bepaalde kristallen. Later onderzocht hij samen met zijn vrouw Marie de straling van uraniumerts. In 1898 maakten ze de ontdekking van twee nieuwe elementen bekend: polonium en radium. In 1903 kregen ze samen de helft van de Nobelprijs voor natuurkunde; de andere helft ging naar Henri Becquerel.
+
+    Op die aprilmiddag wilde hij naar zijn uitgever aan de quai des Grands-Augustins, maar die was dicht door een staking. Op de hoek van de rue Dauphine wilde hij in het drukke verkeer oversteken. Hij ontweek een rijtuig, gleed uit op de natte straat en viel voor een zware paardenwagen.
+
+    Hij werd begraven in Sceaux. Sinds 1995 liggen Pierre en Marie Curie in het Panthéon.
+
+    Ken jij plekken in Frankrijk die aan de Curies herinneren?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Pierre Curie"
+      url: "https://fr.wikipedia.org/wiki/Pierre_Curie"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-20-napoleon-iii
+  jaarlijks: "04-20"
+  categorie: nederlandse-sporen
+  primair: ja
+  jaartal: 1808
+  kop: "De laatste keizer van Frankrijk werd geboren als prins van Holland"
+  opening: "Op 20 april 1808 werd in Parijs Louis-Napoléon Bonaparte geboren, de latere Napoleon III. Zijn vader was op dat moment koning van Holland."
+  tekst: |
+    Hij was de derde zoon van Lodewijk Bonaparte, de broer van keizer Napoleon die van 1806 tot 1810 koning van Holland was, en van Hortense de Beauharnais. Bij zijn geboorte kreeg hij dan ook de titel prins van Holland. Die droeg hij tot juli 1810.
+
+    Na de val van het keizerrijk moest de familie Frankrijk uit. Hortense vestigde zich met haar zoons in Zwitserland, op het kasteel van Arenenberg.
+
+    In december 1848 werd Louis-Napoléon de eerste president van Frankrijk, gekozen door alle mannen. Vier jaar later liet hij zich uitroepen tot keizer. Onder zijn bewind veranderde prefect Haussmann het aanzien van Parijs. Hij stierf in 1873 in ballingschap in Engeland.
+
+    Wist jij dat de Franse keizer ooit Hollandse prins was?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Napoléon III"
+      url: "https://fr.wikipedia.org/wiki/Napol%C3%A9on_III"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-21-mirabelle-de-lorraine
+  jaarlijks: "04-21"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  banner: lorraine
+  gebied: ["54", "55", "57", "88"]
+  kop: "De mirabelle, het gele goud van Lotharingen"
+  opening: "In Lotharingen draait in de zomer alles om een klein geel pruimpje. De mirabelle is er al eeuwen de trots van de streek."
+  tekst: |
+    De Mirabelle de Lorraine was de eerste vrucht met een beschermde herkomstnaam (IGP). Ze mag alleen zo heten als ze in Lotharingen is geplukt en verpakt, in de departementen Meurthe-et-Moselle, Meuse, Moselle en Vosges. Er zijn ook eisen aan de hoeveelheid suiker en de maat.
+
+    Volgens de overlevering nam koning René de vrucht mee naar de Provence, en plantte zijn kleinzoon René II van Lotharingen haar in zijn hertogdom. Toen de druifluis eind negentiende eeuw de wijngaarden verwoestte, kwamen er op veel plekken mirabellebomen voor in de plaats.
+
+    Geplukt wordt van eind juni tot eind september, afhankelijk van de soort. Door de warmere zomers begint de oogst tegenwoordig soms twee weken eerder dan vroeger.
+
+    Eet jij mirabelles liever vers, in een taart of als confiture?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Mirabelle de Lorraine"
+      url: "https://fr.wikipedia.org/wiki/Mirabelle_de_Lorraine"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-22-gasaanval-ieper
+  jaarlijks: "04-22"
+  categorie: belgische-sporen
+  primair: ja
+  jaartal: 1915
+  kop: "Bij Ieper trok een gele wolk over de Franse linies"
+  opening: "Op 22 april 1915 zette het Duitse leger bij Ieper voor het eerst op grote schaal gifgas in. De Franse troepen in de frontlinie werden als eersten getroffen."
+  tekst: |
+    Rond vijf uur 's middags lieten Duitse soldaten 171 ton chloorgas vrij, over een front van zes en een halve kilometer tussen Langemark en Gravenstafel. Het gas trof de Franse troepen in de linie. Zij trokken terug, waardoor een gat van meer dan drie kilometer in het front ontstond.
+
+    Canadese en Britse troepen probeerden dat gat te dichten. Belgische soldaten hielden stand bij Steenstrate, aan het kanaal. Ze verloren 1469 man, vooral door het gas, maar heroverden de stellingen die ze kwijt waren.
+
+    Zo begon de Tweede Slag om Ieper, die tot eind mei 1915 duurde.
+
+    Ben jij weleens in de Westhoek geweest, langs de plekken van de Eerste Wereldoorlog?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Deuxième bataille d'Ypres"
+      url: "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_bataille_d%27Ypres"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-23-comte
+  jaarlijks: "04-23"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  gebied: ["25", "39", "01"]
+  kop: "Vierhonderdvijftig liter melk voor één wiel comté"
+  opening: "De comté is de kaas waarvan in Frankrijk het meest wordt gemaakt onder een beschermde herkomstnaam. Hij komt uit het Juragebergte."
+  tekst: |
+    Een wiel comté weegt 32 tot 45 kilo. Daarvoor is ongeveer 450 liter rauwe koemelk nodig. Omdat één boer dat vroeger niet alleen kon leveren, brachten boeren hun melk samen naar een gezamenlijke kaasmakerij, de fruitière.
+
+    De regels zijn streng. De melk komt van montbéliarde-koeien of Franse simmentals. Elke koe moet minstens een hectare weiland hebben, het hele jaar op stal staan mag niet en kuilvoer is verboden.
+
+    In de rijpingskelder tikt de affineur met een hamertje op de kaas: aan het geluid hoort hij hoe ver die is. Daarna krijgt elk wiel een cijfer op twintig. Vanaf vijftien punten komt er een groene band om, tussen twaalf en vijftien een bruine. Onder de twaalf mag het geen comté heten.
+
+    Vraag bij de kaasboer gerust om een jonge en een oude comté om te proeven. Welke vind jij lekkerder?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Comté (fromage)"
+      url: "https://fr.wikipedia.org/wiki/Comt%C3%A9_(fromage)"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-26-marseillaise
+  jaarlijks: "04-26"
+  categorie: muziek
+  primair: ja
+  jaartal: 1792
+  plaats: {naam: "Strasbourg", insee: "67482"}
+  kop: "De Marseillaise werd in één nacht in Straatsburg geschreven"
+  opening: "In de nacht van 25 op 26 april 1792 schreef kapitein Rouget de Lisle in Straatsburg een strijdlied. Het werd het Franse volkslied."
+  tekst: |
+    Vijf dagen eerder, op 20 april, had Frankrijk Oostenrijk de oorlog verklaard. Op 25 april ontving de burgemeester van Straatsburg, Philippe Frédéric de Dietrich, een groep officieren. Hij vroeg Rouget de Lisle om een strijdlied voor het leger. Diezelfde nacht schreef die het Chant de guerre pour l'armée du Rhin.
+
+    De volgende avond zong De Dietrich het lied zelf, bij hem thuis.
+
+    De naam Marseillaise kreeg het in Parijs. Vrijwilligers uit Marseille zongen het als marslied toen ze op 30 juli 1792 de hoofdstad binnentrokken, en de Parijzenaars noemden het meteen naar hen.
+
+    In 1795 werd het lied voor het eerst het nationale lied, en in 1879 definitief het volkslied. De grondwet van 1958 noemt het in artikel 2.
+
+    Ken jij het eerste couplet uit je hoofd?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "La Marseillaise"
+      url: "https://fr.wikipedia.org/wiki/La_Marseillaise"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-28-cidre-normandie
+  jaarlijks: "04-28"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  banner: basse-normandie
+  gebied: ["14", "50", "61"]
+  kop: "Brut of doux? Cider uit Normandië"
+  opening: "Wie in het voorjaar door de Pays d'Auge rijdt, ziet overal boomgaarden. De appels worden pas in het najaar geoogst, en dan begint het ciderseizoen."
+  tekst: |
+    De oogst loopt van half september tot december. De appels worden gewassen, gemalen met schil en pitten en geperst. Het sap gist daarna in tanks of eikenhouten vaten.
+
+    Cider heeft zo'n twee tot zes procent alcohol. Cidre doux is lichter en zoeter, cidre brut droger en voller. Cidre fermier wordt gemaakt van appels van de eigen boerderij.
+
+    In Normandië hebben de cider uit de Pays d'Auge en die uit de Cotentin een beschermde herkomstnaam (AOP). Tussen Cambremer, Beuvron-en-Auge en Bonnebosq loopt de route du cidre, zo'n 40 kilometer langs ongeveer twintig producenten.
+
+    In de Domfrontais, op de grens van Orne, Manche en Mayenne, maken ze hetzelfde van peren: de poiré.
+
+    Drink jij cider bij de crêpes, of liever een glas poiré?
+  bronnen:
+    - houder: "France.fr (Atout France)"
+      titel: "5 minutes pour tout savoir sur le cidre"
+      url: "https://www.france.fr/fr/article/cidre-normandie-bretagne/"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-29-vrouwen-stemmen
+  jaarlijks: "04-29"
+  categorie: geschiedenis
+  primair: ja
+  jaartal: 1945
+  kop: "De eerste keer dat Franse vrouwen gingen stemmen"
+  opening: "Op 29 april 1945 stemden Franse vrouwen voor het eerst, bij de gemeenteraadsverkiezingen. Ze hadden het kiesrecht een jaar eerder gekregen."
+  tekst: |
+    Franse mannen stemden al sinds 1848. Voor vrouwen duurde het veel langer. De Kamer stemde in de jaren twintig meerdere keren voor vrouwenkiesrecht, maar zonder resultaat.
+
+    Op 21 april 1944 kregen vrouwen in Europees Frankrijk het recht om te stemmen, bij een ordonnantie die Charles de Gaulle in Algiers tekende. Voor de overzeese gebieden volgden later aparte regelingen.
+
+    Bij de gemeenteraadsverkiezingen van 29 april 1945 konden ze het voor het eerst gebruiken. In Les Sables-d'Olonne werd daarna een vrouw van 28 burgemeester. In oktober 1945 gingen er 33 vrouwen naar de Assemblée, op 586 afgevaardigden.
+
+    Nederland was veel eerder: daar kregen vrouwen in 1919 stemrecht. In België mochten vrouwen pas vanaf 1948 stemmen voor het parlement.
+
+    Weet jij nog wie in jouw familie als eerste vrouw ging stemmen?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Droit de vote des femmes en France"
+      url: "https://fr.wikipedia.org/wiki/Droit_de_vote_des_femmes_en_France"
+      geraadpleegd: "2027-01-02"
+  status: concept
+
+- id: verhaal-jaarlijks-04-30-louisiana
+  jaarlijks: "04-30"
+  categorie: geschiedenis
+  primair: ja
+  jaartal: 1803
+  kop: "Toen Frankrijk heel Louisiana van de hand deed"
+  opening: "Op 30 april 1803 tekenden Franse en Amerikaanse onderhandelaars in Parijs de verkoop van Louisiana. Het grondgebied van de Verenigde Staten werd in één klap twee keer zo groot."
+  tekst: |
+    Het ging om ruim twee miljoen vierkante kilometer grond. De Amerikanen wilden eigenlijk alleen de havenstad New Orleans kopen. Maar op 11 april bood de Franse minister Barbé-Marbois het hele gebied aan. Bonaparte had zijn plannen voor een Frans rijk in Amerika opgegeven en had geld nodig voor de oorlog met Engeland.
+
+    De prijs was 80 miljoen frank, zo'n 15 miljoen dollar. Dat bedrag leenden de Amerikanen bij banken. Een daarvan was Hope & Co, een bank die in 1762 in Amsterdam was opgericht en samenwerkte met het Britse Barings.
+
+    Ben jij weleens in Louisiana geweest, en hoorde je er nog Frans?
+  bronnen:
+    - houder: "Wikipedia"
+      titel: "Vente de la Louisiane"
+      url: "https://fr.wikipedia.org/wiki/Vente_de_la_Louisiane"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Hope & Co"
+      url: "https://fr.wikipedia.org/wiki/Hope_%26_Co"
+      geraadpleegd: "2027-01-02"
+  status: concept

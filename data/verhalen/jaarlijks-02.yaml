@@ -1,0 +1,491 @@
+# Februari, verhalen die elk jaar op dezelfde datum kloppen | gecontroleerd, 2-1-2027
+# Alle verhalen staan op status concept. Feitencontrole 2-1-2027: elke bewering is naast de genoemde bronnen gelegd;
+# wat niet te bevestigen was, is uit de tekst gehaald. De bronnen zijn op 2-1-2027 echt gelezen.
+- id: verhaal-jaarlijks-02-01-crepe-of-galette
+  jaarlijks: "02-01"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  kop: "Crêpe of galette, het verschil zit in het meel"
+  opening: "Morgen is het Chandeleur. Sta je vandaag in de winkel, dan kies je tussen twee zakken meel."
+  tekst: |
+    In het oosten van Bretagne is het eenvoudig. Een hartige crêpe van boekweitmeel heet daar een galette. Helemaal in het westen zeggen ze ook crêpe tegen die van boekweit, naast de crêpe van tarwemeel, de froment. Zoet met boter en suiker blijft de klassieker om het beslag te proeven.
+
+    Boekweit heet in het Frans sarrasin of blé noir, zwarte tarwe. Toch is het geen graan, maar een bloeiende plant. In Bretagne wordt het al sinds de middeleeuwen verbouwd. Het houdt van de lichte Bretonse grond, en de regio is het grootste productiegebied van Frankrijk.
+
+    Sinds 2010 heeft het Bretonse boekweitmeel een IGP, een Europees keurmerk. Kijk dus op de zak.
+
+    Bak jij morgen zoet of hartig? Deel je favoriete vulling op het forum.
+  bronnen:
+    - houder: "Tourisme Bretagne"
+      titel: "Le sarrasin ou blé noir"
+      url: "https://www.tourismebretagne.com/selon-mes-envies/gastronomie/les-specialites-bretonnes/le-sarrasin/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Tourisme Bretagne"
+      titel: "La crêpe"
+      url: "https://www.tourismebretagne.com/selon-mes-envies/gastronomie/les-specialites-bretonnes/crepe/"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel je favoriete vulling op het forum"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-02-chandeleur
+  jaarlijks: "02-02"
+  categorie: taal-en-gebruiken
+  primair: ja
+  items: ["chandeleur"]
+  kop: "Met een munt in de hand de pan omhoog"
+  opening: "Vandaag bakt half Frankrijk crêpes. Maar waar komt die gewoonte eigenlijk vandaan?"
+  tekst: |
+    Chandeleur valt veertig dagen na Kerstmis. De kerk viert dan de opdracht van Jezus in de tempel, bij ons Maria-Lichtmis. De naam komt van de kaarsen, de chandelles. Vroeger droegen gelovigen op deze dag fakkels in processie, later gewijde kaarsen die ze mee naar huis namen.
+
+    Het feest draait om licht, maar ook om vruchtbaarheid en voorspoed. De crêpes horen er in Frankrijk en België al lang bij.
+
+    Er is ook een oud gebruik met geld. Je hield een gouden munt in je linkerhand terwijl je met de rechter de eerste crêpe opgooide. Daarna werd de munt in de crêpe gerold en tot het volgende jaar op de kast bewaard.
+
+    Hoe ging jouw eerste crêpe vandaag? Vertel het op het forum.
+  bronnen:
+    - houder: "Église catholique en France, Service national de la pastorale liturgique"
+      titel: "La Chandeleur dans l’histoire de la liturgie"
+      url: "https://liturgie.catholique.fr/accueil/annee-liturgique/de-lavent-au-temps-de-noel/la-presentation-de-jesus-au-temple/3535-chandeleur-histoire-liturgie/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Chandeleur"
+      url: "https://fr.wikipedia.org/wiki/Chandeleur"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel hoe jouw eerste crêpe ging"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-07-verdrag-van-maastricht
+  jaarlijks: "02-07"
+  categorie: nederlandse-sporen
+  primair: ja
+  jaartal: 1992
+  kop: "Een Limburgse stad in de Franse woordenschat"
+  opening: "Op 7 februari 1992 zetten vertegenwoordigers van twaalf landen in Maastricht hun handtekening onder een verdrag."
+  tekst: |
+    Het Verdrag betreffende de Europese Unie heet in Frankrijk kortweg ‘le traité de Maastricht’. Zo kwam een Limburgse stad in het Franse dagelijks taalgebruik terecht.
+
+    Het verdrag legde de basis voor de Europese Unie zoals je die nu kent, met de weg naar een gezamenlijke munt en het Europese burgerschap. Dat burgerschap merk je als Nederlander of Belg in Frankrijk zelf. Het geeft je het recht om te stemmen bij de Franse gemeenteraadsverkiezingen, als je op de aanvullende kieslijst van je gemeente staat.
+
+    In Frankrijk werd het verdrag op 20 september 1992 bij referendum goedgekeurd. Op 1 november 1993 trad het in werking.
+
+    Sta je op de Franse kieslijst van je gemeente? Vertel op het forum hoe je je inschreef.
+  bronnen:
+    - houder: "Toute l’Europe"
+      titel: "Le traité de Maastricht (1992)"
+      url: "https://www.touteleurope.eu/fonctionnement-de-l-ue/le-traite-de-maastricht-1992/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Europese Centrale Bank"
+      titel: "Le traité de Maastricht"
+      url: "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.fr.html"
+      geraadpleegd: "2027-01-02"
+    - houder: "Conseil constitutionnel"
+      titel: "Décision n° 92-313 DC du 23 septembre 1992"
+      url: "https://www.conseil-constitutionnel.fr/decision/1992/92313DC.htm"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service Public"
+      titel: "Élections : droit de vote d’un citoyen européen en France"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1937"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel hoe je je op de kieslijst zette"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-08-jules-verne
+  jaarlijks: "02-08"
+  categorie: geboortedag
+  primair: ja
+  jaartal: 1828
+  items: ["geboortedag-jules-verne"]
+  gebied: [44]
+  plaats:
+    naam: Nantes
+    insee: "44109"
+  kop: "Een jongen uit Nantes die naar de maan wilde"
+  opening: "Op 8 februari 1828 werd in Nantes Jules Verne geboren, de man achter ‘De reis om de wereld in tachtig dagen’."
+  tekst: |
+    Hij kwam ter wereld op het Île Feydeau, toen nog een eilandje in de Loire midden in de stad. De familie van zijn moeder bestond uit zeevaarders en reders.
+
+    Zijn vader wilde dat hij advocaat werd, en Jules ging rechten studeren in Parijs. Maar het schrijven trok harder. Samen met zijn uitgever Pierre-Jules Hetzel begon hij aan een lange reeks, de ‘Voyages extraordinaires’. Daarin reis je onder water, naar het middelpunt van de aarde en rond de maan.
+
+    Later woonde hij in Amiens. Hij zat er vijftien jaar in de gemeenteraad en overleed er in 1905. In Nantes staat het Musée Jules Verne, in een negentiende-eeuws herenhuis op de butte Sainte-Anne.
+
+    Welk boek van Jules Verne las jij als kind, in het Nederlands of in het Frans? Vertel het op het forum.
+  bronnen:
+    - houder: "Pays de la Loire Tourisme"
+      titel: "Musée Jules Verne"
+      url: "https://www.enpaysdelaloire.com/visites/musees-et-centres-d-interpretation/musee-jules-verne"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Jules Verne"
+      url: "https://en.wikipedia.org/wiki/Jules_Verne"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel welk boek van Verne je las"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-11-lourdes
+  jaarlijks: "02-11"
+  categorie: geschiedenis
+  primair: ja
+  jaartal: 1858
+  gebied: [65]
+  plaats:
+    naam: Lourdes
+    insee: "65286"
+  kop: "Een grot aan de Gave en een meisje van veertien"
+  opening: "Op 11 februari 1858 ging Bernadette Soubirous bij Lourdes hout sprokkelen. Wat ze daar zag, veranderde het stadje voorgoed."
+  tekst: |
+    Bij de grot van Massabielle, aan de oever van de Gave, zag ze volgens haar eigen verhaal een dame in het wit. Er volgden nog zeventien verschijningen, tot 16 juli.
+
+    Bernadette kwam uit een eenvoudig molenaarsgezin en was net veertien. Volgens de overlevering vond ze bij een van de verschijningen een bron in de grot. Die stroomt nog altijd. Lourdes groeide uit tot een bedevaartsoord waar elk jaar meer dan drie miljoen pelgrims komen.
+
+    De katholieke kerk viert 11 februari als feest van Onze-Lieve-Vrouw van Lourdes. Sinds 1993 is het ook de Werelddag van de zieken.
+
+    Ben je in Lourdes geweest, als pelgrim of gewoon als reiziger in de Pyreneeën? Wat is je bijgebleven?
+  bronnen:
+    - houder: "Vaticaanstad"
+      titel: "11 februari 1858, eerste verschijning in Lourdes"
+      url: "https://vaticanstate.va/en/component/content/article/february-11-1858-first-apparition-of-the-virgin-mary-at-lourdes.html"
+      geraadpleegd: "2027-01-02"
+    - houder: "Sanctuaire Notre-Dame de Lourdes"
+      titel: "Bernadette Soubirous"
+      url: "https://www.lourdes-france.com/bernadette-soubirous/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Heilige Stoel"
+      titel: "Boodschap voor de eerste Werelddag van de zieken (1993)"
+      url: "https://www.vatican.va/content/john-paul-ii/en/messages/sick/documents/hf_jp-ii_mes_21101992_world-day-of-the-sick-1993.html"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel je herinnering aan Lourdes"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-14-saint-valentin-indre
+  jaarlijks: "02-14"
+  categorie: streektraditie
+  primair: ja
+  items: ["valentijnsdag"]
+  gebied: [36]
+  plaats:
+    naam: Saint-Valentin
+    insee: "36209"
+  kop: "Het dorp dat Saint-Valentin heet"
+  opening: "In de Indre, een kleine twaalf kilometer van Issoudun, ligt een dorp dat net zo heet als deze dag."
+  tekst: |
+    Saint-Valentin telt maar zo’n 260 inwoners. Het is het enige dorp in Frankrijk dat de naam van de beschermheilige van geliefden draagt, en het maakt daar een feest van.
+
+    Rond 14 februari versieren de inwoners hun huizen en ramen met bloemen en hartjes. Er zijn lunches en diners in het teken van de liefde, en op zondag is er een mis voor verliefden. Stellen komen er ook de rest van het jaar voor een romantische wandeling.
+
+    In de rest van Frankrijk is la Saint-Valentin vooral een avond voor twee: een tafeltje in een restaurant, een bos bloemen of een kaartje.
+
+    Woon je in de Indre of elders in de Centre-Val de Loire? Ken je Saint-Valentin, of een ander dorp waarvan de naam een verhaal vertelt? Deel het op het forum.
+  bronnen:
+    - houder: "Atout France"
+      titel: "Il villaggio di Saint-Valentin nella Valle della Loira"
+      url: "https://www.france.fr/it/articolo/villaggio-di-saint-valentin-nella-valle-della-loira/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Insee"
+      titel: "Dossier complet, commune de Saint-Valentin (36209)"
+      url: "https://www.insee.fr/fr/statistiques/2011101?geo=COM-36209"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel over een dorp met een bijzondere naam"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Afstand tot Issoudun hemelsbreed berekend uit de gemeentemiddelpunten van geo.api.gouv.fr (36209 en 36088), ongeveer 12 km."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-16-route-du-mimosa
+  jaarlijks: "02-16"
+  categorie: natuur-en-seizoenen
+  primair: ja
+  gebied: [83, 6]
+  kop: "Geel licht langs de kust van de Var"
+  opening: "Is het grijs waar je woont? In het zuiden bloeit nu de mimosa, van Bormes-les-Mimosas tot Grasse."
+  tekst: |
+    De Route du Mimosa loopt 130 kilometer door de Var en de Alpes-Maritimes, in acht etappes. Onderweg kom je onder meer langs Bormes-les-Mimosas, Sainte-Maxime, Saint-Raphaël, Mandelieu-la-Napoule, Tanneron, Pégomas en Grasse.
+
+    Bormes nam zijn naam met mimosas pas in 1968 aan, als eerbetoon aan de bloem op zijn heuvels. Het Tanneronmassief is het grootste gebied met mimosa in Frankrijk, wild en gekweekt. In Pégomas wordt de plant ook voor de parfumerie geteeld, en in Grasse, de parfumstad, eindigt de route.
+
+    De bloei loopt ruwweg van januari tot maart, afhankelijk van het weer.
+
+    Heb je de Route du Mimosa gereden of gefietst? Welke etappe raad je een ander aan?
+  bronnen:
+    - houder: "Côte d’Azur France"
+      titel: "La route du Mimosa, itinéraire sensoriel en 8 étapes"
+      url: "https://cotedazurfrance.fr/a-faire/fleurs-et-parfums/la-route-du-mimosa/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Atout France"
+      titel: "Romantische roadtrip: de mimosaroute aan de Côte d’Azur"
+      url: "https://www.france.fr/nl/route/mimosa-route-cote-d-azur/"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Raad een etappe van de mimosaroute aan"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-17-moliere
+  jaarlijks: "02-17"
+  categorie: sterfdag
+  primair: ja
+  jaartal: 1673
+  plaats:
+    naam: Parijs
+    insee: "75056"
+  kop: "Molière werd onwel op het toneel van zijn ingebeelde zieke"
+  opening: "Op 17 februari 1673 stond Molière in Parijs op het toneel, in een stuk over een man die denkt dat hij ziek is. Hijzelf was het echt."
+  tekst: |
+    Het stuk heette ‘Le Malade imaginaire’, de ingebeelde zieke. Molière spotte er met artsen en met een man die verzot is op geneeskunde. Het was pas de vierde voorstelling. Zijn eigen gezondheid ging al sinds 1666 hard achteruit.
+
+    Tijdens de voorstelling werd hij onwel. Hij werd naar huis gebracht, in de rue de Richelieu, en overleed dezelfde avond. Hij was 51 jaar.
+
+    Toneelspelers hadden in die tijd geen recht op een kerkelijke begrafenis. Na tussenkomst van Lodewijk XIV werd hij toch begraven, ’s nachts en zonder plechtige dienst, op het kerkhof Saint-Joseph.
+
+    Welk stuk van Molière heb je gezien of gelezen, in het Frans of in vertaling? Vertel het op het forum.
+  bronnen:
+    - houder: "Larousse"
+      titel: "Jean-Baptiste Poquelin, dit Molière"
+      url: "https://www.larousse.fr/encyclopedie/personnage/Jean-Baptiste_Poquelin_dit_Moli%C3%A8re/133609"
+      geraadpleegd: "2027-01-02"
+    - houder: "Comédie-Française"
+      titel: "Molière"
+      url: "https://www.comedie-francaise.fr/moliere"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel welk stuk van Molière je zag"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-18-truffelmarkten
+  jaarlijks: "02-18"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  gebied: [46, 84]
+  kop: "Op dinsdag ruikt Lalbenque naar truffel"
+  opening: "Het is nog het seizoen van de zwarte truffel. In het Lot en de Vaucluse draaien hele markten om deze knol."
+  tekst: |
+    De zwarte truffel, Tuber melanosporum, groeit onder de grond bij de wortels van bomen, meestal eiken, soms hazelaars. Een getrainde hond, of een varken, ruikt waar hij zit.
+
+    In Lalbenque, ten zuidoosten van Cahors, is elke dinsdag van december tot maart een bekende truffelmarkt. Er gelden vaste gebruiken waar iedereen zich aan houdt, en verkoper en koper onderhandelen in een half uur.
+
+    In de Provence noemt Richerenches, in de Vaucluse, zich de hoofdstad van de truffel. Daar is de markt op zaterdagochtend, van december tot half maart.
+
+    Prijzen verschillen per week en per kwaliteit. Vraag ze dus ter plekke.
+
+    Ga je zelf weleens naar een truffelmarkt? Vertel welke je aanraadt en waar je op let.
+  bronnen:
+    - houder: "Ministère de la Culture, inventaire du patrimoine culturel immatériel"
+      titel: "La culture de la truffe noire du Quercy à Lalbenque"
+      url: "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/la-culture-de-la-truffe-noire-du-quercy-a-lalbenque.pdf"
+      geraadpleegd: "2027-01-02"
+    - houder: "Commune de Richerenches"
+      titel: "Les événements autour de la truffe"
+      url: "https://www.richerenches.fr/evenements-autour-truffe-richerenches.html"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Raad een truffelmarkt aan"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-21-verdun
+  jaarlijks: "02-21"
+  categorie: herdenking
+  primair: ja
+  jaartal: 1916
+  gebied: [55]
+  plaats:
+    naam: Verdun
+    insee: "55545"
+  kop: "Driehonderd dagen bij Verdun"
+  opening: "Op 21 februari 1916 begon het Duitse leger bij Verdun aan een enorme beschieting. Het was het begin van een van de langste veldslagen van de Eerste Wereldoorlog."
+  tekst: |
+    De strijd op de heuvels ten noorden van de vestingstad aan de Maas duurde tot 18 december 1916, ongeveer driehonderd dagen. Forten als Douaumont en Vaux vielen in Duitse handen en werden in het najaar heroverd.
+
+    Er vielen ongeveer 306.000 doden en vermisten, aan beide kanten bijna evenveel. Generaal Pétain liet de divisies elkaar steeds aflossen, over de weg uit Bar-le-Duc die de Voie sacrée ging heten.
+
+    Negen dorpen werden volledig verwoest en nooit herbouwd. Ze kregen de eretitel ‘mort pour la France’.
+
+    Het Mémorial de Verdun en het ossuarium van Douaumont, met de resten van zo’n 130.000 soldaten, vertellen het verhaal.
+
+    Heb je de slagvelden bezocht? Wat is je het meest bijgebleven?
+  bronnen:
+    - houder: "Mémorial de Verdun"
+      titel: "The Battle of Verdun"
+      url: "https://memorial-verdun.fr/en/ressources/la-bataille-de-verdun"
+      geraadpleegd: "2027-01-02"
+    - houder: "Ossuaire de Douaumont"
+      titel: "L’Ossuaire"
+      url: "https://www.verdun-douaumont.com/"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel je indruk van de slagvelden"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-23-tartiflette
+  jaarlijks: "02-23"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  gebied: [73, 74]
+  kop: "De tartiflette is jonger dan je denkt"
+  opening: "Na een dag in de sneeuw staat er in de Savoie vaak een dampende schaal op tafel. Dat gerecht is minder oud dan het lijkt."
+  tekst: |
+    Aardappelen, spek, ui en reblochon, gegratineerd in de oven. De tartiflette lijkt een eeuwenoud boerengerecht. Toch dook hij in deze vorm pas in de jaren tachtig op in de restaurants van de skioorden. De makers van reblochon hielpen flink mee met reclame, om meer kaas te verkopen.
+
+    Het recept is geïnspireerd op een ouder streekgerecht, de péla. Die werd in de open haard gebakken, in een grote pan met een lange steel. De naam tartiflette komt van het Savoyaardse woord voor aardappel, tartifla.
+
+    De reblochon zelf is wel oud. De kaas heeft een beschermde oorsprongsbenaming, nu AOP. Die bescherming kregen de makers al in 1958.
+
+    Fondue, raclette of tartiflette: wat staat er bij jou op tafel na een koude dag? En waar koop je de kaas?
+  bronnen:
+    - houder: "Syndicat interprofessionnel du Reblochon"
+      titel: "La Tartiflette"
+      url: "https://www.reblochon.fr/le-deguster/la-tartiflette/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Syndicat interprofessionnel du Reblochon"
+      titel: "Histoire du Reblochon"
+      url: "https://www.reblochon.fr/aop-reblochon/histoire-du-reblochon/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Tartiflette"
+      url: "https://en.wikipedia.org/wiki/Tartiflette"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel wat er bij jou op tafel komt"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-24-revolutie-1848
+  jaarlijks: "02-24"
+  categorie: revolutie
+  primair: ja
+  jaartal: 1848
+  plaats:
+    naam: Parijs
+    insee: "75056"
+  kop: "De dag dat koning Louis-Philippe afstand deed"
+  opening: "Na drie dagen onrust in Parijs deed koning Louis-Philippe op 24 februari 1848 afstand van de troon."
+  tekst: |
+    Het begon met een verboden banket. Al maanden hielden hervormingsgezinden zulke maaltijden om te pleiten voor een ruimer kiesrecht. Toen er in Parijs een voor 22 februari werd verboden, gingen mensen de straat op. Na een schietpartij op de boulevard des Capucines kwam de hele stad in opstand.
+
+    Op 24 februari deed Louis-Philippe afstand. Een poging om zijn kleinzoon van negen tot koning te laten uitroepen mislukte. Er kwam een voorlopige regering, die op 25 februari de Republiek uitriep, de Tweede Republiek.
+
+    In de maanden daarna volgden twee besluiten die nog altijd worden genoemd: het algemeen kiesrecht voor mannen en de afschaffing van de slavernij in de Franse koloniën.
+
+    Louis-Philippe overleed in 1850 in Claremont, in Engeland.
+
+    Welke plek in Frankrijk laat jou de geschiedenis van de negentiende eeuw het best voelen?
+  bronnen:
+    - houder: "Larousse"
+      titel: "Révolution française de 1848"
+      url: "https://www.larousse.fr/encyclopedie/divers/r%C3%A9volution_fran%C3%A7aise_de_1848/140734"
+      geraadpleegd: "2027-01-02"
+    - houder: "Larousse"
+      titel: "Louis-Philippe Ier"
+      url: "https://www.larousse.fr/encyclopedie/personnage/Louis-Philippe_I_er/130473"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel een plek vol geschiedenis"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-25-renoir
+  jaarlijks: "02-25"
+  categorie: geboortedag
+  primair: ja
+  jaartal: 1841
+  items: ["geboortedag-renoir"]
+  gebied: [87]
+  plaats:
+    naam: Limoges
+    insee: "87085"
+  kop: "Renoir begon als porseleinschilder"
+  opening: "Pierre-Auguste Renoir werd op 25 februari 1841 geboren in Limoges, de stad van het porselein."
+  tekst: |
+    Het gezin verhuisde naar Parijs toen hij nog een kleine jongen was. Op zijn dertiende ging hij daar in de leer in een atelier dat porselein beschilderde. Tegelijk volgde hij tekenlessen in de avond.
+
+    Later werd hij een van de bekendste impressionisten. Denk aan het ‘Bal du moulin de la Galette’, met dansende Parijzenaars in het zonlicht onder de bomen.
+
+    Vanaf 1903 woonde hij in Cagnes-sur-Mer aan de Côte d’Azur. Hij kocht er het domein Les Collettes, waar hij in 1919 overleed; nu is het een museum. Ook in Essoyes, in de Aube, het dorp van zijn vrouw, vind je zijn sporen. Daar bracht het gezin de zomers door.
+
+    Heb je een plek bezocht die je aan een schilderij van Renoir deed denken? Welke?
+  bronnen:
+    - houder: "Larousse"
+      titel: "Auguste Renoir"
+      url: "https://www.larousse.fr/encyclopedie/personnage/Auguste_Renoir/140690"
+      geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia"
+      titel: "Auguste Renoir"
+      url: "https://fr.wikipedia.org/wiki/Auguste_Renoir"
+      geraadpleegd: "2027-01-02"
+    - houder: "Du Côté des Renoir, Essoyes"
+      titel: "Bienvenue au village des Renoir"
+      url: "https://renoir-essoyes.fr/"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel een plek die aan Renoir doet denken"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-jaarlijks-02-26-victor-hugo
+  jaarlijks: "02-26"
+  categorie: geboortedag
+  primair: ja
+  jaartal: 1802
+  items: ["geboortedag-victor-hugo"]
+  gebied: [25]
+  plaats:
+    naam: Besançon
+    insee: "25056"
+  kop: "Victor Hugo kwam ter wereld in Besançon"
+  opening: "Op 26 februari 1802 werd in Besançon een jongen geboren die later ‘Les Misérables’ zou schrijven."
+  tekst: |
+    Zijn vader Léopold was militair, eerst in het leger van de Revolutie en later in dat van het Keizerrijk. Hij was in Besançon gelegerd toen Victor werd geboren.
+
+    Hugo werd dichter, romanschrijver en toneelschrijver. ‘Notre-Dame de Paris’, in het Nederlands vaak ‘De klokkenluider van de Notre-Dame’, verscheen in 1831.
+
+    Na de staatsgreep van Lodewijk Napoleon in 1851 leefde hij negentien jaar in ballingschap, eerst in Brussel en op Jersey, daarna op het Kanaaleiland Guernsey. Daar werkte hij aan ‘Les Misérables’, dat in 1862 verscheen. Bij zijn dood in 1885 kreeg hij een nationale begrafenis en werd hij bijgezet in het Panthéon.
+
+    Ken je een zin van Victor Hugo uit je hoofd? Of heb je zijn huis aan de place des Vosges in Parijs bezocht?
+  bronnen:
+    - houder: "Paris Musées, Maisons de Victor Hugo"
+      titel: "Questions about Victor Hugo's life?"
+      url: "https://maisonsvictorhugo.paris.fr/en/paris/museum/find-out-more-about-victor-hugo/des-questions-sur-la-vie-de-victor-hugo"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel je favoriete zin van Hugo"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar

@@ -1,0 +1,493 @@
+# Februari 2027, verhalen die alleen dit jaar kloppen | gecontroleerd, 2-1-2027
+# Alle verhalen staan op status concept. Feitencontrole 2-1-2027: elke bewering is naast de genoemde bronnen gelegd;
+# wat niet te bevestigen was, is uit de tekst gehaald. De bronnen zijn op 2-1-2027 echt gelezen.
+- id: verhaal-2027-02-03-registratie-kiezers-buitenland
+  datum: "2027-02-03"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: verkiezingen
+  items: ["nl-registratie-kiezers-buitenland-2027"]
+  gebied: "Nederland"
+  kop: "Vandaag is de laatste dag om je als kiezer te melden"
+  opening: "Wil je vanuit Frankrijk meestemmen voor het kiescollege niet-ingezetenen? Dan moet je je uiterlijk vandaag registreren."
+  tekst: |
+    Nederlanders die in het buitenland wonen, kiezen een eigen kiescollege. Dat college kiest, samen met onder meer de Provinciale Staten, de leden van de Eerste Kamer. De kiescollegeverkiezing is op 17 maart 2027.
+
+    Meestemmen kan alleen als je je bij de gemeente Den Haag hebt geregistreerd als kiezer buiten Nederland voor het kiescollege. Dat doe je eenmalig met het registratieformulier op de website van de gemeente, waarop je het kiescollege aanvinkt. Een registratie voor alleen de Tweede Kamer of het Europees Parlement telt hiervoor niet.
+
+    Daarna krijg je je briefstembewijs per post en je stembiljet per e-mail of per post. Je stemt alleen per brief. Je briefstem mag je ook opsturen naar een Nederlandse ambassade of daar afgeven.
+
+    Heb je je geregistreerd? Vertel op het forum hoe het ging, zonder persoonsgegevens.
+  bronnen:
+    - houder: "Nederland Wereldwijd"
+      titel: "Stemmen voor het kiescollege niet-ingezetenen voor de Eerste Kamer vanuit het buitenland"
+      url: "https://www.nederlandwereldwijd.nl/stemmen-buitenland/stemmen-kiescollege-niet-ingezetenen-voor-de-eerste-kamer"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel hoe het registreren ging"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "De pagina van de gemeente Den Haag over registreren gaf bij de controle een 403 voor automatische verzoeken en is daarom niet als bron opgenomen; Nederland Wereldwijd verwijst er zelf naar."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-04-woord-soldes
+  datum: "2027-02-04"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: soldes
+  items: ["soldes-hiver-2027"]
+  kop: "Na dinsdag mag het woord soldes van de etalage"
+  opening: "De soldes lopen nog tot en met dinsdag 9 februari. Zie je daarna nog een bord met ‘soldes’, dan klopt er iets niet."
+  tekst: |
+    Het woord soldes is in Frankrijk beschermd. Een winkel mag het alleen gebruiken tijdens de wettelijke perioden in de winter en de zomer. Dit jaar duurt de winterperiode bij uitzondering vijf weken in plaats van vier. Tijdens de soldes mag een winkelier met verlies verkopen. Bij een gewone actie is dat op een paar uitzonderingen na verboden.
+
+    Buiten die weken zie je andere woorden, zoals ‘ventes privées’ of ‘black friday’. Dat mag, maar het zijn geen soldes in de zin van de wet. Wie het woord toch gebruikt, riskeert een flinke boete.
+
+    Tijdens de uitverkoop blijven je gewone rechten bestaan. Is een afgeprijsd artikel kapot of heeft het een verborgen gebrek, dan moet de winkel het herstellen, vervangen of terugbetalen. Een bordje ‘ni repris ni échangé’ verandert daar niets aan.
+
+    Wat was jouw beste koop van deze winter? Of juist je grootste miskoop?
+  bronnen:
+    - houder: "Service Public"
+      titel: "Soldes : règles à respecter"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F24037"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service Public"
+      titel: "Quelles sont les dates des soldes d’hiver 2027 ?"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A17952"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel je beste koop van de soldes"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-05-zone-c
+  datum: "2027-02-05"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: weg
+  items: ["school-vacances-d-hiver-2027-02-06-c"]
+  kop: "Wie er precies in zone C zit"
+  opening: "Morgen begint de wintervakantie voor zone C. Dat zijn vooral de Parijse regio en Occitanie."
+  tekst: |
+    Frankrijk verdeelt de wintervakantie over drie zones, A, B en C. Zone C bestaat uit de academies Créteil, Montpellier, Paris, Toulouse en Versailles. Een académie is een onderwijsgebied.
+
+    Voor zone C duurt de vakantie van zaterdag 6 februari tot maandag 22 februari, de dag waarop de lessen weer beginnen. Zone A volgt op 13 februari, zone B op 20 februari.
+
+    Woon je in het Languedoc of rond Toulouse, dan merk je de vakantiedrukte dus al dit weekend. Reken op meer verkeer richting de bergen.
+
+    In welke zone woon jij, en merk je de vakantie in je dorp of stad? Vertel het op het forum.
+  bronnen:
+    - houder: "Onisep"
+      titel: "Vacances scolaires : calendrier 2026-2027"
+      url: "https://www.onisep.fr/vacances-scolaires-2026-2027"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel hoe je de vakantie merkt"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-06-skisterren
+  datum: "2027-02-06"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: skivakantie
+  items: ["school-vacances-d-hiver-2027-02-06-c"]
+  kop: "Een ster of een medaille na een week skiles"
+  opening: "Vandaag heeft zone C vakantie, en in veel skidorpen beginnen de lessen. Aan het einde van de week wacht een medaille."
+  tekst: |
+    Bij de École du ski français, de ESF, leren kinderen skiën in niveaus. De kleinsten beginnen met Piou Piou, daarna volgen Ourson en Flocon. Dan komen de eerste, tweede en derde ster, de étoiles.
+
+    Voor elk niveau moet een kind precieze technieken beheersen, overal in Frankrijk dezelfde. Wie slaagt, krijgt een medaille mee naar huis. Na de derde ster volgen nog de bronzen, zilveren en gouden ster, voor wie echt goed wordt.
+
+    De eerste ESF ontstond in 1927, in de Vogezen en in Megève. De niveaus hierboven zijn die van de ESF.
+
+    Skiën jouw kleinkinderen deze winter? Welke ster hebben ze gehaald, of welke haalde jij vroeger?
+  bronnen:
+    - houder: "Skiinfo"
+      titel: "Le passage des étoiles du ski et du snowboard français"
+      url: "https://www.skiinfo.fr/news/le-passage-des-etoiles-du-ski-francais/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Le Grand-Bornand, centrale de réservation"
+      titel: "Niveaux enfants esf"
+      url: "https://reservation.legrandbornand.com/medias/documents/Niveaux_Enfants_esf.pdf"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel welke ster er gehaald is"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-09-bugnes-en-merveilles
+  datum: "2027-02-09"
+  categorie: gastronomie-en-wijn
+  primair: ja
+  banner: carnaval
+  items: ["mardi-gras", "soldes-hiver-2027"]
+  kop: "Bugnes of merveilles, het blijft gefrituurd deeg"
+  opening: "Vandaag is het mardi gras. In heel Frankrijk ligt er gefrituurd deeg op tafel, maar elke streek noemt het anders."
+  tekst: |
+    Mardi gras, vette dinsdag, was van oudsher het laatste uitbundige feest voor de sobere vastentijd. Bij carnaval en mardi gras horen in Frankrijk beignets, zoete stukjes deeg uit de olie.
+
+    Elke streek heeft haar eigen versie en haar eigen naam. In Lyon en omgeving heten ze bugnes: ruitjes deeg, gebakken in olie van 180 graden en bestrooid met poedersuiker. Het toerismebureau van Brive spreekt van beignets, bugnes en merveilles. Het recept verschilt, maar ze hebben één ding gemeen: ze gaan de olie in.
+
+    En vergeet het niet: vandaag is ook de laatste dag van de wintersoldes.
+
+    Hoe heten ze bij jou in de streek? Laat het weten op het forum, met de naam van je dorp of stad.
+  bronnen:
+    - houder: "Office de tourisme Brive"
+      titel: "Recipe for doughnuts, bugnes and marvels"
+      url: "https://www.brive-tourisme.com/en/gastronomy/recipes/desserts/doughnuts/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Atout France"
+      titel: "Bugnes di Lione"
+      url: "https://www.france.fr/it/articolo/bugnes-di-lione-deliziosi-dolcetti-per-festeggiare-il-carnevale/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Fête du Citron, Menton"
+      titel: "Fête du Citron history"
+      url: "https://www.fete-du-citron.com/Fete-du-Citron-R-history.html"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service Public"
+      titel: "Quelles sont les dates des soldes d’hiver 2027 ?"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A17952"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel hoe ze bij jou heten"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Bij de controle weggelaten: de naam oreillettes en de verdeling van de streeknamen over het land; geen leesbare bron gevonden."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-10-bloemenstrijd-nice
+  datum: "2027-02-10"
+  categorie: streektraditie
+  primair: ja
+  banner: carnaval
+  items: ["carnaval-nice-2027"]
+  gebied: [6]
+  plaats:
+    naam: Nice
+    insee: "06088"
+  kop: "In Nice gooien ze met bloemen"
+  opening: "Het carnaval van Nice is begonnen. Naast de grote wagens is er een onderdeel dat je eens gezien moet hebben: de bloemenstrijd."
+  tekst: |
+    Bij de bataille de fleurs rijden met bloemen versierde wagens langs de Promenade des Anglais. Verklede actrices gooien vanaf de wagens bloemen naar het publiek. Dit jaar is de eerste op woensdag 17 februari, om half drie.
+
+    De eerste bloemenstrijd was in 1876, op initiatief van de dichter Alphonse Karr. Het carnaval in zijn moderne vorm begon een paar jaar eerder, in 1873, toen een comité des fêtes de optochten ging organiseren.
+
+    In 2027 loopt het carnaval van 9 tot en met 28 februari, met als thema ‘Vive l’Amour’. De staanplaatsen langs de route zijn dit jaar gratis, maar je moet ze wel reserveren. Voor de tribunes betaal je.
+
+    Ben je naar het carnaval in Nice geweest? Wat raad je iemand aan die voor het eerst gaat?
+  bronnen:
+    - houder: "Ville de Nice"
+      titel: "Aux origines du Carnaval de Nice"
+      url: "https://www.nice.fr/aux-origines-du-carnaval-de-nice/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Office de tourisme Nice Côte d’Azur"
+      titel: "Carnaval de Nice, batailles de fleurs"
+      url: "https://www.explorenicecotedazur.com/evenement/carnaval-de-nice-batailles-de-fleurs/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Carnaval de Nice"
+      titel: "Carnaval de Nice 2027 : découvrez le programme et les grandes nouveautés"
+      url: "https://www.nicecarnaval.com/actualite/carnaval-de-nice-2027-decouvrez-le-programme-et-les-grandes-nouveautes-de-ledition-vive-lamour/"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Geef een tip voor het carnaval"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-12-winterplicht-bergen
+  datum: "2027-02-12"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: sneeuwketting
+  gebied: bergdepartementen
+  kop: "Kettingen in de kofferbak, ook als de zon schijnt"
+  opening: "Rijd je deze vakantie naar de bergen? Dan geldt in veel berggemeenten nog tot en met 31 maart de winterplicht."
+  tekst: |
+    Sinds 2021 moet je in aangewezen berggemeenten van 1 november tot en met 31 maart winterbanden hebben, of sneeuwkettingen of sneeuwsokken in de auto. Het gaat om gemeenten in 34 departementen in de Alpen, op Corsica, in het Centraal Massief, de Jura, de Pyreneeën en de Vogezen. De prefect bepaalt per departement welke gemeenten meedoen.
+
+    Borden aan het begin en het einde van zo’n gebied laten zien waar de plicht geldt.
+
+    Met banden met het merkteken 3PMSF, drie bergtoppen met een sneeuwvlok, ben je in orde. Met andere banden moet je kettingen of sokken bij je hebben.
+
+    Welke weg naar de sneeuw rijd jij liever niet in de winter? Deel je tip op het forum.
+  bronnen:
+    - houder: "Service Public"
+      titel: "Pneus hiver, chaînes : quelles sont vos obligations jusqu’au 31 mars 2027 ?"
+      url: "https://www.service-public.gouv.fr/particuliers/actualites/A14389"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel je tip voor de weg naar de sneeuw"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-13-fete-du-citron
+  datum: "2027-02-13"
+  categorie: streektraditie
+  primair: ja
+  banner: paca
+  items: ["fete-du-citron-2027"]
+  gebied: [6]
+  plaats:
+    naam: Menton
+    insee: "06083"
+  kop: "In Menton is alles vandaag citroengeel"
+  opening: "Vandaag begint in Menton de 93e Fête du Citron. Tot en met 28 februari staan er beelden van citroenen en sinaasappels in de tuinen."
+  tekst: |
+    De grote beelden van citrusvruchten staan in de Jardins Biovès, gratis te bekijken. Op de zondagen 14, 21 en 28 februari trekken de corsos des fruits d’or langs de zee, optochten met wagens vol citroenen en sinaasappels. Op donderdag 18 en 25 februari zijn er optochten in de avond, met vuurwerk na afloop.
+
+    Het thema van 2027 is ‘Douce France’.
+
+    Het feest begon in 1934. Menton was toen nog de grootste citroenstreek van Europa en zocht een manier om in de winter bezoekers te trekken. De citroenen voor de beelden komen overigens niet uit Menton: daarvoor is de eigen oogst veel te klein.
+
+    Reken in de weekenden op veel drukte in het stadje.
+
+    Ben je er geweest? Welk beeld is je bijgebleven?
+  bronnen:
+    - houder: "Côte d’Azur France"
+      titel: "93e Fête du Citron, Douce France"
+      url: "https://cotedazurfrance.fr/offres/93eme-fete-du-citron-douce-france-menton-fr-2915984/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Fête du Citron, Menton"
+      titel: "Golden fruit parades"
+      url: "https://www.fete-du-citron.com/Golden-fruit-parades.html"
+      geraadpleegd: "2027-01-02"
+    - houder: "Fête du Citron, Menton"
+      titel: "Night-time parades"
+      url: "https://www.fete-du-citron.com/Night-time-parades.html"
+      geraadpleegd: "2027-01-02"
+    - houder: "Fête du Citron, Menton"
+      titel: "Fête du Citron history"
+      url: "https://www.fete-du-citron.com/Fete-du-Citron-R-history.html"
+      geraadpleegd: "2027-01-02"
+    - houder: "Fête du Citron, Menton"
+      titel: "Did you know?"
+      url: "https://www.fete-du-citron.com/Did-you-know.html"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel welk beeld je bijbleef"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-15-taxe-fonciere-betalen
+  datum: "2027-02-15"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: belasting
+  kop: "Hoe betaal jij je taxe foncière?"
+  opening: "Midden in de winter denkt bijna niemand aan de taxe foncière. Toch is het handig om te weten hoe je hem kunt betalen."
+  tekst: |
+    Ben je op 1 januari eigenaar van een huis in Frankrijk, ook van een tweede woning, dan betaal je voor dat jaar de taxe foncière. In het laatste kwartaal krijg je de aanslag. Je vindt hem ook in je espace particulier op impots.gouv.fr.
+
+    Je kiest zelf hoe je betaalt. Is het bedrag hoger dan 300 euro, dan moet je online betalen of met een automatische afschrijving. Dat kan in één keer, tien dagen na de uiterste betaaldatum, of per maand.
+
+    Verkoop je je huis in de loop van het jaar, dan krijg je de aanslag voor dat jaar toch op jouw naam, en betaal je hem helemaal. Te laat betalen kost een toeslag van 10 procent.
+
+    Hoe regel jij de Franse belastingen vanuit Nederland of België? Deel je aanpak.
+  bronnen:
+    - houder: "Service Public"
+      titel: "Taxe foncière sur les propriétés bâties (TFPB)"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F59"
+      geraadpleegd: "2027-01-02"
+    - houder: "Service Public"
+      titel: "Comment payer ses impôts locaux ?"
+      url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F31686"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel hoe je je Franse belasting regelt"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Herschreven bij de feitencontrole: het tweede maandvoorschot op de 15e, tien voorschotten van januari tot oktober en een tiende van vorig jaar konden niet worden bevestigd (impots.gouv.fr gesloten tot 4 januari 2027). Nog te koppelen aan PEIL; id gewijzigd omdat kop en inhoud veranderden."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-19-bison-fute-kleuren
+  datum: "2027-02-19"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: weg
+  kop: "Groen, oranje, rood of zwart op de Franse weg"
+  opening: "Morgen krijgen zone B en een deel van Nederland vakantie. Op de Franse verkeerskaart verschijnen dan weer kleuren."
+  tekst: |
+    Bison Futé, de verkeersinformatie van de Franse overheid, geeft drukke dagen een kleur: groen, oranje, rood of zwart. Hoe verder in dat rijtje, hoe moeilijker het verkeer naar verwachting wordt. De kleur geldt voor heel Frankrijk of voor een deel ervan.
+
+    Let op: een groene dag voor het hele land kan plaatselijk toch files geven. De kleur is een algemeen beeld.
+
+    Bison Futé bestaat sinds 1976. Het idee ontstond na een file van 600 kilometer in augustus 1975. Vanaf het begin gaf de dienst omleidingen en adviezen voor de vakantiereis.
+
+    Staat er voor zaterdag rood, probeer dan vroeg te vertrekken of een dag te schuiven. Kijk vlak voor vertrek nog naar de actuele kaart.
+
+    Hoe plan jij een rit op een rode of zwarte dag? Deel je beste tip op het forum.
+  bronnen:
+    - houder: "Bison Futé"
+      titel: "À quoi correspondent les couleurs de Bison Futé ?"
+      url: "https://www.bison-fute.gouv.fr/imprimer,article10965.html"
+      geraadpleegd: "2027-01-02"
+    - houder: "Bison Futé"
+      titel: "1976-2026, Bison Futé fête ses 50 ans"
+      url: "https://www.bison-fute.gouv.fr/1976-2026-bison-fute-fete-ses-50.html"
+      geraadpleegd: "2027-01-02"
+    - houder: "Rijksoverheid"
+      titel: "Voorjaarsvakantie 2027"
+      url: "https://www.rijksoverheid.nl/themas/onderwijs/schoolvakanties/voorjaarsvakantie/voorjaarsvakantie-2027"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel je tip voor een drukke reisdag"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-20-zone-b-en-nederland
+  datum: "2027-02-20"
+  categorie: wetenswaardigheid
+  primair: ja
+  banner: skivakantie
+  items: ["school-vacances-d-hiver-2027-02-20-b", "nl-voorjaarsvakantie-2027-noord-midden"]
+  kop: "Van Lille tot Marseille vrij, en in Nederland ook"
+  opening: "Vandaag begint de wintervakantie in zone B. Ook in Nederland krijgen de regio’s noord en midden vrij."
+  tekst: |
+    Zone B telt de meeste academies: Aix-Marseille, Amiens, Lille, Nancy-Metz, Nantes, Nice, Normandie, Orléans-Tours, Reims, Rennes en Strasbourg. De lessen beginnen weer op maandag 8 maart.
+
+    Zone A is al sinds 13 februari vrij, tot 1 maart. Vanaf vandaag hebben zones A en B dus tegelijk vakantie, en dit weekend rijden de gezinnen uit zone C ook nog naar huis.
+
+    In Nederland loopt de voorjaarsvakantie voor regio noord en midden van 20 tot en met 28 februari. Regio zuid was vrij van 13 tot en met 21 februari. Scholen mogen wel afwijken.
+
+    Komt er familie uit Nederland logeren? Hoe plan je de reis met al die vakanties door elkaar?
+  bronnen:
+    - houder: "Onisep"
+      titel: "Vacances scolaires : calendrier 2026-2027"
+      url: "https://www.onisep.fr/vacances-scolaires-2026-2027"
+      geraadpleegd: "2027-01-02"
+    - houder: "Rijksoverheid"
+      titel: "Voorjaarsvakantie 2027"
+      url: "https://www.rijksoverheid.nl/themas/onderwijs/schoolvakanties/voorjaarsvakantie/voorjaarsvakantie-2027"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Deel hoe je familiebezoek plant"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-22-vrije-woensdag
+  datum: "2027-02-22"
+  categorie: taal-en-gebruiken
+  primair: ja
+  banner: school
+  kop: "Waarom de Franse basisschool op woensdag vaak dicht is"
+  opening: "Zone C zit vandaag weer in de klas. Logeren de kleinkinderen in Frankrijk, dan valt je misschien iets op aan hun schoolweek."
+  tekst: |
+    De gewone Franse schoolweek telt negen halve dagen, met les op woensdagochtend. Sinds de rentrée van 2017 mogen scholen daarvan afwijken en de les over vier dagen verdelen: maandag, dinsdag, donderdag en vrijdag. De woensdag is dan vrij.
+
+    Veel scholen kozen daarvoor. Volgens cijfers van het ministerie uit juli 2018 gold de week van vier dagen toen voor ongeveer 84 procent van de roosters van openbare basisscholen.
+
+    Het besluit dat dit mogelijk maakte, is van 27 juni 2017.
+
+    Hoe ziet de schoolweek van de kinderen in jouw dorp eruit? En wat doen ze op woensdag? Vertel het op het forum.
+  bronnen:
+    - houder: "Sénat"
+      titel: "Organisation de la semaine scolaire sur quatre jours (question écrite n° 05787, réponse du ministère)"
+      url: "https://www.senat.fr/questions/base/2018/qSEQ180605787.html"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel hoe de schoolweek bij jou eruitziet"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Na te lopen: een recenter cijfer over het aandeel scholen met vier dagen (de pagina van education.gouv.fr gaf bij de controle een 403)."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-27-salon-agriculture
+  datum: "2027-02-27"
+  categorie: uitstapje
+  primair: ja
+  banner: auvergne
+  items: ["salon-agriculture-2027"]
+  plaats:
+    naam: Parijs
+    insee: "75056"
+  kop: "Negen dagen staat de boerderij in Parijs"
+  opening: "Vandaag opent in Parijs het Salon international de l’Agriculture. Tot en met 7 maart zie je er dieren, streekproducten en proeverijen uit heel Frankrijk."
+  tekst: |
+    De landbouwbeurs vindt plaats bij Paris Expo, Porte de Versailles. Elk jaar is er een koe het gezicht van de beurs, de égérie. In 2027 is dat Séraffine, een koe van het ras Ferrandaise uit de Auvergne.
+
+    Vorig jaar ontbraken de runderen, voor het eerst. Dit jaar zijn ze terug. Serbië is het gastland.
+
+    Naast de dieren zijn er proeverijen en producten van streek tot streek. Een handige manier om de producten van je eigen regio in Frankrijk te leren kennen. Tijdens de beurs wordt ook het Concours général agricole gehouden.
+
+    Ga je dit jaar naar de beurs? Welke hal of welk product mag je volgens jou niet missen?
+  bronnen:
+    - houder: "Salon international de l’Agriculture"
+      titel: "Salon international de l’Agriculture 2027"
+      url: "https://www.salon-agriculture.com/fr-FR"
+      geraadpleegd: "2027-01-02"
+    - houder: "Salon international de l’Agriculture"
+      titel: "Registrations are now open for the Paris International Agricultural Show 2027"
+      url: "https://www.salon-agriculture.com/en/news/opening-registration-2027"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Tip een hal of product op de beurs"
+    url: "https://www.nederlanders.fr/nieuw"
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar
+
+- id: verhaal-2027-02-28-koning-carnaval
+  datum: "2027-02-28"
+  categorie: streektraditie
+  primair: ja
+  banner: carnaval
+  items: ["carnaval-nice-2027", "fete-du-citron-2027"]
+  gebied: [6]
+  kop: "In Nice ging de carnavalskoning gisteravond in vlammen op"
+  opening: "Vandaag is de slotdag van het carnaval in Nice en van het citroenfeest in Menton. In Nice hoorde het afscheid er gisteravond al bij."
+  tekst: |
+    Elk carnaval in Nice heeft een koning, dit jaar ook een koningin. Grote figuren van papier-maché die op hun eigen wagens de optochten aanvoeren. De figuur van de koning is een uitvinding van de kunstenaar Alexis Mossa, uit de tijd van het eerste comité des fêtes in 1873.
+
+    Op zaterdagavond 27 februari, na de verlichte slotoptocht, werd de koning aan de Promenade des Anglais verbrand, met vuurwerk erbij. Die verbranding heet de incinération du roi.
+
+    Ook in Menton eindigde het carnaval vroeger met een vreugdevuur voor de koning. Vandaag rijdt daar om half drie de laatste corso des fruits d’or langs de zee.
+
+    Heb je zo’n slotavond meegemaakt, in Nice of bij een carnaval elders in Frankrijk? Vertel wat je zag.
+  bronnen:
+    - houder: "Ville de Nice"
+      titel: "Aux origines du Carnaval de Nice"
+      url: "https://www.nice.fr/aux-origines-du-carnaval-de-nice/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Carnaval de Nice"
+      titel: "Programme officiel, édition 2027"
+      url: "https://www.nicecarnaval.com/edition-2027/programme-officiel/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Carnaval de Nice"
+      titel: "Carnaval de Nice 2027 : découvrez le programme et les grandes nouveautés"
+      url: "https://www.nicecarnaval.com/actualite/carnaval-de-nice-2027-decouvrez-le-programme-et-les-grandes-nouveautes-de-ledition-vive-lamour/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Fête du Citron, Menton"
+      titel: "Fête du Citron history"
+      url: "https://www.fete-du-citron.com/Fete-du-Citron-R-history.html"
+      geraadpleegd: "2027-01-02"
+    - houder: "Fête du Citron, Menton"
+      titel: "Golden fruit parades"
+      url: "https://www.fete-du-citron.com/Golden-fruit-parades.html"
+      geraadpleegd: "2027-01-02"
+  vervolg:
+    tekst: "Vertel over een slotavond van carnaval"
+    url: "https://www.nederlanders.fr/nieuw"
+  opmerking: "Bij de controle gecorrigeerd: de verbranding is volgens het officiële programma op zaterdag 27 februari (22.45 uur, Promenade des Anglais), niet op de slotdag. Het programma staat onder voorbehoud van wijzigingen."
+  status: gecontroleerd
+  gecontroleerd_op: "2027-01-02"
+  gecontroleerd_door: eigenaar

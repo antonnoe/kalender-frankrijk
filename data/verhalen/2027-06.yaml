@@ -2,6 +2,7 @@
 # Elke bron is met curl opgehaald en gelezen op 2-1-2027. impots.gouv.fr en education.gouv.fr waren die dag niet
 # bereikbaar (onderhoud en botbescherming); daarom geen verhaal over de maandbetaling van de belasting op 30 juni en
 # komen de bac-data van het Cned (publieke onderwijsinstelling). Status concept tot de eigenaar akkoord geeft.
+# Feitencontrole 2-1-2027 door een tweede lezer: alle bronlinks opnieuw gelezen; education.gouv.fr gaf nog steeds 403.
 - id: verhaal-2027-06-01-parcoursup-antwoorden
   datum: "2027-06-01"
   categorie: wetenswaardigheid
@@ -11,11 +12,11 @@
   kop: "Vandaag gaan de eerste deuren open op Parcoursup"
   opening: "Heb je een kind of kleinkind in de terminale? Vanaf vandaag komen de antwoorden van de opleidingen binnen."
   tekst: |
-    Op Parcoursup gaven leerlingen deze winter hun wensen op voor een vervolgopleiding na het lycée. Vanaf dinsdag 1 juni 2027 reageren de opleidingen. Bij een universitaire licence kan het antwoord "oui" zijn, "oui si" (toegelaten met een aangepast traject) of "en attente": wachten tot er een plek vrijkomt.
+    Op Parcoursup gaven leerlingen deze winter hun wensen op voor een vervolgopleiding na het lycée. Vanaf dinsdag 1 juni 2027 reageren de opleidingen. Bij een universitaire licence kan het antwoord "oui" zijn, "oui avec aménagement" (toegelaten met een aangepast traject) of "en attente": wachten tot er een plek vrijkomt. Selectieve opleidingen kunnen ook "non" zeggen.
 
     Wie een aanbod krijgt, neemt het aan of laat het schieten. Wensen die nog op de wachtlijst staan, mag je aanhouden, ook als je al iets hebt aangenomen. Tussen 4 en 7 juni zetten leerlingen die wachtende wensen op volgorde van voorkeur.
 
-    Geen enkel aanbod? Vanaf 10 juni begint de aanvullende fase, met tot tien nieuwe wensen bij opleidingen die nog plaats hebben.
+    Geen enkel aanbod? Van 10 juni tot 7 september loopt de aanvullende fase, met tot tien nieuwe wensen bij opleidingen die nog plaats hebben.
 
     Hoe houden jullie thuis het hoofd koel in deze weken van wachten?
   bronnen:
@@ -36,9 +37,9 @@
   tekst: |
     De Rendez-vous aux jardins zijn een landelijk evenement van het Franse ministerie van Cultuur. Drie dagen lang, van vrijdag 4 tot en met zondag 6 juni 2027, zetten tuinen hun hek open voor bezoekers. Er doen ook andere Europese landen mee.
 
-    Elk jaar is er een thema. In 2027 is dat "Gazons, pelouses et prairies": het gazon, het grasveld en de bloemrijke wei. Reken dus op rondleidingen over maaien en niet maaien, over wilde bloemen tussen het gras en over wat een strak kasteelgazon aan werk kost.
+    Elk jaar is er een thema. In 2027 is dat "Gazons, pelouses et prairies": gras in al zijn vormen, van strak gazon tot bloemrijke wei.
 
-    Op de website zoek je per streek welke tuinen meedoen. Vaak zijn er ook privétuinen bij die de rest van het jaar dicht zijn.
+    Op de website vind je het programma en de tuinen die meedoen.
 
     Maai jij je gras kort, of laat je een stuk lekker verwilderen?
   vervolg:
@@ -59,13 +60,13 @@
   items: [24-heures-du-mans-2027]
   plaats: {naam: "Le Mans", insee: "72181"}
   kop: "Le Mans maakt zich op voor de 95e keer 24 uur racen"
-  opening: "Vandaag rijden de eerste auto's over het circuit. Zaterdag om vier uur begint de race die pas zondag eindigt."
+  opening: "Vandaag beginnen de oefenritten op het circuit. Zaterdag om vier uur begint de race die pas zondag eindigt."
   tekst: |
     De 24 Heures du Mans is de beroemde autorace van de Automobile Club de l'Ouest. In 2027 is het de 95e editie. De raceweek loopt van woensdag 9 tot en met zondag 13 juni.
 
-    Woensdag en donderdag zijn de oefenritten. De race zelf begint op zaterdag 12 juni om 16.00 uur. Vierentwintig uur later, op zondag rond vier uur 's middags, gaat de finishvlag omhoog. Teams wisselen van coureur, de auto's rijden door de nacht.
+    Woensdag en donderdag zijn de oefenritten. De race zelf begint op zaterdag 12 juni om 16.00 uur. Vierentwintig uur later, op zondag rond vier uur 's middags, valt de finishvlag. Teams wisselen van coureur, de auto's rijden door de nacht.
 
-    Rond het circuit is er meer dan racen: op de racedag staat 's avonds ook een concert op het programma.
+    Rond het circuit is er meer dan racen: op zaterdagavond staat ook een concert op het programma.
 
     Ga jij kijken, of wordt het een lange avond voor de televisie?
   vervolg:
@@ -108,7 +109,7 @@
   items: [armada-rouen-2027]
   plaats: {naam: "Rouen", insee: "76540"}
   kop: "Tall ships midden in Rouen: de Armada is terug"
-  opening: "Vandaag meren de grote zeilschepen af aan de kades van de Seine. Elf dagen lang liggen ze in het hart van de stad."
+  opening: "Vandaag begint de Armada: grote zeilschepen liggen aan de kades van de Seine, tot en met 27 juni midden in de stad."
   tekst: |
     De Armada de Rouen brengt zeilschepen uit de hele wereld naar de Normandische stad. De editie van 2027 loopt van donderdag 17 tot en met zondag 27 juni.
 
@@ -160,7 +161,7 @@
   kop: "Waarom de soldes dit jaar al op 23 juni beginnen"
   opening: "Vanochtend om acht uur gingen de zomersoldes van start. Een week eerder dan je misschien verwacht."
   tekst: |
-    De data van de soldes liggen vast in een regeling van 27 mei 2019. De zomersoldes beginnen op de laatste woensdag van juni, om 8.00 uur 's ochtends. Valt die laatste woensdag na de 28e, dan gaan ze een week eerder open. In 2027 is de laatste woensdag 30 juni, dus begint het op woensdag 23 juni, tot en met dinsdag 20 juli. In enkele departementen en overzeese gebieden gelden andere data.
+    De data van de soldes liggen vast in een regeling van 27 mei 2019. De zomersoldes beginnen op de laatste woensdag van juni, om 8.00 uur 's ochtends. Valt die laatste woensdag na de 28e, dan gaan ze een week eerder open. In 2027 is de laatste woensdag 30 juni, dus begint het op woensdag 23 juni. Een soldesperiode duurt vier weken, dus tot en met dinsdag 20 juli. In enkele departementen en overzeese gebieden gelden andere data.
 
     Een afgeprijsd artikel moet al minstens een maand te koop zijn geweest. De winkel moet duidelijk maken wat wel en niet in de soldes zit, en de korting tonen ten opzichte van een echte eerdere prijs. De prijs vlak voor de soldes opdrijven is verboden.
 
@@ -172,7 +173,6 @@
       gewijzigd: "2026-07-06"
       geraadpleegd: "2027-01-02"
   status: concept
-  opmerking: "De einddatum 20 juli komt uit het kalenderitem soldes-ete-2027; de gelezen pagina geeft de regel en de data van 2026 (vier weken)."
 
 - id: verhaal-2027-06-25-jazz-a-vienne
   datum: "2027-06-25"
@@ -181,10 +181,10 @@
   banner: muziekfeest
   items: [jazz-a-vienne-2027]
   plaats: {naam: "Vienne", insee: "38544"}
-  kop: "Jazz onder de sterren in een Romeins theater"
-  opening: "Vanavond begint in Vienne, ten zuiden van Lyon, een van de grootste jazzfestivals van Frankrijk."
+  kop: "Jazz onder de sterren in een antiek theater"
+  opening: "Vanavond begint in Vienne, ten zuiden van Lyon, het jazzfestival Jazz à Vienne."
   tekst: |
-    Jazz à Vienne beleeft in 2027 zijn 46e editie, van vrijdag 25 juni tot en met zaterdag 10 juli. De grote avondconcerten vinden plaats in het Théâtre Antique, een theater uit de Romeinse tijd met een dak van open lucht. De avonden beginnen meestal om half negen.
+    Jazz à Vienne beleeft in 2027 zijn 46e editie, van vrijdag 25 juni tot en met zaterdag 10 juli. De grote avondconcerten vinden plaats in het Théâtre Antique, een theater uit de oudheid onder de open hemel. De avonden beginnen meestal om half negen.
 
     Naast het Théâtre Antique zijn er andere podia in de stad, zoals de Jardin de Cybèle. Er is ook een programma voor kinderen, Jazz for Kids, en jazz in de straten van de stad.
 
@@ -193,11 +193,11 @@
     Ben jij al eens naar een concert in zo'n oud theater geweest? Wat maakte het bijzonder?
   vervolg:
     tekst: "Programma en kaarten op de site van Jazz à Vienne"
-    url: "https://www.jazzavienne.com"
+    url: "https://www.jazzavienne.com/fr"
   bronnen:
     - houder: "Jazz à Vienne"
       titel: "Jazz à Vienne, programmation 2027"
-      url: "https://www.jazzavienne.com"
+      url: "https://www.jazzavienne.com/fr"
       geraadpleegd: "2027-01-02"
   status: concept
 
@@ -206,7 +206,7 @@
   categorie: wetenswaardigheid
   primair: ja
   items: [school-vacances-d-ete-2027-07-03-abc, bison-fute-zomer-2027]
-  kop: "Nog drie dagen, dan is heel Frankrijk met vakantie"
+  kop: "Nog drie dagen, dan is het vakantie op het hele vasteland"
   opening: "Zaterdag 3 juli begint de zomervakantie voor alle Franse scholen op het vasteland. Dat merk je op de weg en op het strand."
   tekst: |
     In Frankrijk verschillen de schoolvakanties per zone, behalve in de zomer. Op de officiële schoolkalender begint de zomervakantie voor alle academies op het vasteland op zaterdag 3 juli 2027. Leerlingen gaan weer naar school op donderdag 2 september.

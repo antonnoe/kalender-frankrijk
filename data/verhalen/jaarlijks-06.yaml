@@ -1,6 +1,7 @@
 # Juni, verhalen die elk jaar op dezelfde dag kloppen | concept, aangeleverd 2-1-2027.
 # Elke bron is met curl opgehaald en gelezen op 2-1-2027; feiten die de gelezen bronnen niet dragen zijn weggelaten.
 # fr.wikipedia was die dag niet bereikbaar (te veel verzoeken); waar nodig is en.wikipedia of een officiële bron gebruikt.
+# Feitencontrole 2-1-2027 door een tweede lezer: alle bronlinks opnieuw gelezen, fr.wikipedia via de MediaWiki-API.
 # Status concept tot de eigenaar akkoord geeft.
 - id: verhaal-jaarlijks-06-02-giverny-waterlelies
   jaarlijks: "06-02"
@@ -9,13 +10,13 @@
   banner: haute-normandie
   plaats: {naam: "Giverny", insee: "27285"}
   kop: "Monet kocht zijn waterlelies uit een catalogus"
-  opening: "De beroemdste vijver van Frankrijk ligt in Giverny, in Normandië. Claude Monet groef hem zelf, en koos de bloemen op de gok."
+  opening: "De beroemdste vijver van Frankrijk ligt in Giverny, in Normandië. Claude Monet legde hem zelf aan, en koos de bloemen op de gok."
   tekst: |
     Monet woonde van 1883 tot zijn dood in 1926 in Giverny. In 1893 kocht hij een stuk grond aan de overkant van de spoorlijn en leidde hij een zijarm van de Epte om. Zo ontstond de vijver die hij zijn jardin d'eau noemde.
 
     Er kwam een Japanse brug over, die hij groen schilderde in plaats van het gebruikelijke rood. In het water zette hij waterlelies. Later vertelde hij dat hij ze uit een catalogus had gekozen, "au petit bonheur", zomaar. Een tuinman was er voltijds mee bezig en haalde elk dood blad weg.
 
-    Vanaf 1897 schilderde hij de Nymphéas. De grote doeken hangen nu in het Musée de l'Orangerie in Parijs. Ook de Hollandse grachten waren trouwens een geliefd onderwerp: Monet hield van spiegelingen in water.
+    Vanaf 1897 schilderde hij de Nymphéas. Ze hangen nu in het Musée de l'Orangerie in Parijs en in musea over de hele wereld. Spiegelingen in water boeiden hem al lang: eerder schilderde hij ook de grachten in Holland.
 
     Ben jij al eens in Giverny geweest? Welk seizoen vond je het mooist?
   vervolg:
@@ -38,13 +39,13 @@
   primair: ja
   items: [debroussaillement, bosbrandseizoen]
   kop: "Vijftig meter rond je huis: kort houden tegen bosbrand"
-  opening: "Woon je dicht bij bos of garrigue? Dan moet je in veel gemeenten de begroeiing rond je huis kort houden. Nu is het moment voor het onderhoud."
+  opening: "Woon je dicht bij bos of garrigue? Dan moet je misschien de begroeiing rond je huis kort houden. Doe het onderhoud voor de grote droogte begint."
   tekst: |
     In het Frans heet het débroussaillement: de begroeiing rond je huis verminderen, zodat een bosbrand minder fel wordt en minder snel overslaat. Denk aan gras en struiken kort houden, takken snoeien en snoeiafval opruimen.
 
-    Of je dat moet, hangt af van waar je terrein ligt. De precieze regels staan in een arrêté van de prefect van je departement. Geldt de plicht voor jou, dan ben je als eigenaar verantwoordelijk voor een strook van minstens 50 meter rond je woning. Die kan doorlopen op het terrein van de buren. Daarvoor vraag je hun per aangetekende brief toegang.
+    Of je dat moet, hangt af van waar je terrein ligt. De precieze regels staan in een arrêté van de prefect van je departement. Geldt de plicht voor jou, dan ben je als eigenaar verantwoordelijk voor een strook van minstens 50 meter rond je woning. Die kan doorlopen op het terrein van de buren. Vraag hun dan toegang, het liefst per aangetekende brief.
 
-    Het grote kapwerk hoort in herfst en winter. Het bijhouden van een strook die al is vrijgemaakt, kan in het voorjaar en de zomer.
+    Het grote kapwerk hoort in herfst en winter. Het bijhouden van een strook die al is vrijgemaakt, kan in het voorjaar. Let op: tijdens droogte geeft het werk zelf brandgevaar, en spaar nesten in het broedseizoen.
 
     Weet jij of jouw huis in zo'n zone ligt?
   vervolg:
@@ -70,12 +71,12 @@
 
     Volgens het Franse waarneemnetwerk RNSA is de hoeveelheid pollen in de lucht tussen 2000 en 2021 met bijna een derde gestegen. Bijna een op de drie Fransen heeft last van een allergie aan de luchtwegen.
 
-    Een eenvoudige tip van de overheid: spoel of borstel je haar voor het slapengaan, want pollen blijven erin hangen. Het RNSA publiceert elke week een kaart met het risico per departement.
+    Een eenvoudige tip van de overheid: spoel of borstel je haar voor het slapengaan, want pollen blijven erin hangen. Atmo France maakt elke dag een pollenindex per gemeente, met een verwachting voor drie dagen.
 
     Begint bij jou het niezen ook zodra het gras bloeit?
   vervolg:
-    tekst: "Het risico op pollen per departement, bij het RNSA"
-    url: "https://www.pollens.fr/"
+    tekst: "De pollenindex voor jouw gemeente, bij Atmo France"
+    url: "https://www.atmo-france.org/article/indice-pollen"
   bronnen:
     - houder: "Santé.fr"
       titel: "À quelle période de l'année y a-t-il le plus de pollen dans l'air ?"
@@ -85,8 +86,11 @@
       titel: "Allergies aux pollens : les gestes à adopter"
       url: "https://www.sante.fr/allergies-aux-pollens-les-gestes-adopter-0"
       geraadpleegd: "2027-01-02"
+    - houder: "Atmo France"
+      titel: "Indice pollen"
+      url: "https://www.atmo-france.org/article/indice-pollen"
+      geraadpleegd: "2027-01-02"
   status: concept
-  opmerking: "pollens.fr stuurde op 2-1-2027 door naar de site van Atmo France; vervolglink nakijken."
 
 - id: verhaal-jaarlijks-06-06-d-day
   jaarlijks: "06-06"
@@ -153,7 +157,7 @@
   tekst: |
     In de Provence groeien twee soorten. De echte lavendel, lavande fine, groeit van nature in de garrigue tussen 600 en 1.400 meter hoogte. Hij vormt kleinere polletjes met één bloemaar. Voor de beschermde olie, de AOP huile essentielle de lavande de Haute-Provence, moet hij boven de 800 meter staan, in de Vaucluse, de Drôme, de Alpes-de-Haute-Provence of de Hautes-Alpes. Voor één liter olie is tot 200 kilo verse bloemen nodig.
 
-    De lavandin is een kruising van echte lavendel en aspic, een wilde soort. Hij is forser, groeit ook lager, tussen 200 en 1.000 meter, en vormt de ronde rijen die je van de ansichtkaarten kent.
+    De lavandin is een kruising van echte lavendel en aspic, een wilde soort. Hij is forser, groeit ook lager, tussen 200 en 1.000 meter, en vormt ronde pollen in regelmatige rijen die golvend door het landschap lopen.
 
     De velden staan het mooist in bloei van eind juni tot eind augustus. De oogst begint meestal in de tweede helft van juli.
 
@@ -161,7 +165,7 @@
   bronnen:
     - houder: "Atout France (France.fr)"
       titel: "5 minutes pour tout savoir sur la lavande"
-      url: "https://www.france.fr/fr/provence/liste/5-minutes-pour-tout-savoir-sur-la-lavande"
+      url: "https://www.france.fr/fr/article/5-minutes-pour-tout-savoir-sur-la-lavande/"
       gewijzigd: "2024-03-15"
       geraadpleegd: "2027-01-02"
   status: concept
@@ -175,16 +179,16 @@
   kop: "Oradour-sur-Glane, een dorp dat als ruïne bewaard bleef"
   opening: "Op 10 juni 1944 werd een dorp bij Limoges in één middag verwoest. De ruïnes staan er nog, als stille getuige."
   tekst: |
-    Oradour-sur-Glane ligt zo'n twintig kilometer ten westen van Limoges. Op zaterdag 10 juni 1944 was het een levendig dorp, met winkels en vier scholen. Er woonden ook veel mensen die voor de oorlog waren gevlucht.
+    Oradour-sur-Glane ligt zo'n twintig kilometer ten westen van Limoges. Op zaterdag 10 juni 1944 was het een levendig dorp, met winkels en vier scholen. Door de oorlog was het een toevluchtsoord geworden voor veel Spanjaarden, Elzassers en Joden.
 
     Die middag omsingelde een eenheid van de Waffen-SS-divisie Das Reich het dorp. De bewoners werden bijeengedreven. De mannen werden op afgesloten plekken vermoord, vrouwen en kinderen in de kerk, die in brand werd gestoken. Er kwamen 643 mannen, vrouwen en kinderen om het leven.
 
-    De ruïnes werden niet opgeruimd. Ze zijn sinds 1946 beschermd monument en worden elk jaar door zo'n 300.000 mensen bezocht. Sinds 1999 bezoek je ze via het Centre de la mémoire.
+    De ruïnes werden niet opgeruimd. Ze zijn sinds 1946 beschermd monument en worden elk jaar door zo'n 300.000 mensen bezocht. Sinds 1999 vertelt het Centre de la mémoire ernaast de geschiedenis van het dorp.
 
     Ben jij er geweest? Hoe heb je dat bezoek ervaren?
   vervolg:
     tekst: "Bezoek voorbereiden bij het Centre de la mémoire d'Oradour"
-    url: "https://www.oradour.org/"
+    url: "https://www.visitlimousin.com/centre-de-la-memoire-doradour-sur-glane/"
   bronnen:
     - houder: "Centre de la mémoire d'Oradour, Département de la Haute-Vienne"
       titel: "L'histoire du village martyr d'Oradour-sur-Glane"
@@ -218,8 +222,11 @@
       titel: "Captain Jacques-Yves Cousteau: A Visionary for the Ocean"
       url: "https://www.cousteau.org/know/legacy/"
       geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia (fr)"
+      titel: "Le Monde du silence (film)"
+      url: "https://fr.wikipedia.org/wiki/Le_Monde_du_silence_(film)"
+      geraadpleegd: "2027-01-02"
   status: concept
-  opmerking: "De bron noemt de Engelse titel The Silent World (1956); Le Monde du silence is de Franse titel van dezelfde film."
 
 - id: verhaal-jaarlijks-06-12-clafoutis
   jaarlijks: "06-12"
@@ -231,7 +238,7 @@
   tekst: |
     De clafoutis is een specialiteit uit de Limousin: kersen in een beslag dat na het bakken op een flan lijkt. Volgens de traditie gebruik je hele kersen, met pit. De pit beschermt de schil, zodat de kers heel blijft, zacht gaart en zijn sap houdt. Sommigen vinden dat de pitten er ook extra smaak aan geven.
 
-    In de Haute-Vienne is het debat nooit helemaal beslecht: met of zonder pit? Over één ding zijn de liefhebbers het wel eens. Een echte clafoutis maak je alleen met kersen. Gebruik je ander fruit, dan heet het een flognarde.
+    In de Haute-Vienne is het debat nooit helemaal beslecht: met of zonder pit? Volgens de kenners maak je een echte clafoutis alleen met kersen. Gebruik je ander fruit, dan heet het een flognarde; in de Limousin is dat vaak appel of peer.
 
     Het beslag is eenvoudig: eieren, suiker, bloem, melk en een snuf zout. Strooi na het bakken wat suiker over de nog warme clafoutis.
 
@@ -244,7 +251,7 @@
       geraadpleegd: "2027-01-02"
     - houder: "Haute-Vienne Tourisme"
       titel: "Top gourmet recipes from the Limousin region"
-      url: "https://en.visitlimousin.com/discover-en/tasty-limousin-specialities/top-gourmet-recipes-from-the-limousin-region/"
+      url: "https://en.visitlimousin.com/discover-en/limousin-specialities-a-taste-of-the-region/top-gourmet-recipes-from-the-limousin-region/"
       geraadpleegd: "2027-01-02"
   status: concept
 
@@ -262,7 +269,7 @@
 
     De vijf landen van het eerste uur waren België, Frankrijk, Duitsland, Luxemburg en Nederland. Het akkoord was het begin van vrij verkeer van personen en het stap voor stap verdwijnen van de binnengrenzen in Europa.
 
-    Het schip werd in 1992 verkocht en voer daarna jarenlang op de Donau. In 2021 kocht de gemeente Schengen het terug. Na restauratie ligt het sinds 14 juni 2025 weer in Schengen, nu als deel van het vernieuwde Schengenmuseum. Aan boord zie je de zaal waar werd getekend.
+    Het schip werd in 1992 verkocht en voer daarna jarenlang op de Donau. In 2021 kocht de gemeente Schengen het terug. Na restauratie kwam het in 2025 terug in Schengen en werd het op 14 juni 2025 ingehuldigd, nu als deel van het vernieuwde Schengenmuseum. Aan boord zie je de zaal waar werd getekend.
 
     Weet jij nog hoe het was om bij elke grens je paspoort te laten zien?
   bronnen:
@@ -326,8 +333,8 @@
   banner: bevrijding
   items: [oproep-18-juni]
   jaartal: 1940
-  kop: "De beroemdste radiotoespraak die niemand heeft opgenomen"
-  opening: "Op 18 juni 1940 sprak Charles de Gaulle vanuit Londen de Fransen toe. Van de uitzending zelf bestaat geen opname."
+  kop: "De beroemdste radiotoespraak waarvan geen opname bestaat"
+  opening: "Op 18 juni 1940 sprak Charles de Gaulle vanuit Londen de Fransen toe. Van de uitzending zelf is geen opname bewaard."
   tekst: |
     Half juni 1940 stond Frankrijk op verlies. Op 14 juni trokken Duitse troepen Parijs binnen, de regering week uit naar Bordeaux. Maarschalk Pétain vroeg om een wapenstilstand.
 
@@ -354,11 +361,11 @@
   kop: "Pascal bedacht een rekenmachine en de eerste stadsbus"
   opening: "Blaise Pascal werd op 19 juni 1623 geboren in Clermont-Ferrand. Elke weerkaart draagt zijn naam nog mee."
   tekst: |
-    Pascal was een wonderkind. Zijn vader Étienne, belastingontvanger in Rouen, gaf hem zelf les. Op zijn zestiende schreef hij al een verhandeling over kegelsneden.
+    Pascal was een wonderkind. Zijn vader Étienne gaf hem zelf les. Op zijn zestiende schreef hij al een verhandeling over kegelsneden.
 
-    In 1642 begon hij aan een mechanische rekenmachine, later de pascaline genoemd. Daarmee was hij een van de eerste twee uitvinders van zo'n apparaat. Hij onderzocht ook luchtdruk en het vacuüm. Daarom heet de eenheid van druk de pascal: de hectopascal van het weerbericht.
+    Zijn vader moest in Rouen eindeloos belastingen narekenen. Om hem te helpen bouwde Blaise rond 1642, nog geen negentien jaar oud, een mechanische rekenmachine: de pascaline, een van de eerste in zijn soort. Hij onderzocht ook luchtdruk en het vacuüm. Daarom heet de eenheid van druk de pascal: de hectopascal van het weerbericht.
 
-    Minder bekend: kort voor zijn dood in 1662 zette hij de carrosses à cinq sols op. Die koetsdienst geldt als het eerste moderne openbaar vervoer.
+    Minder bekend: in 1662, kort voor zijn dood, startte hij in Parijs de carrosses à cinq sols. Die koetsen met vaste routes gelden als het eerste moderne openbaar vervoer.
 
     Hij stierf op zijn 39e in Parijs. Zijn Pensées worden nog altijd gelezen.
 
@@ -368,8 +375,12 @@
       titel: "Blaise Pascal"
       url: "https://en.wikipedia.org/wiki/Blaise_Pascal"
       geraadpleegd: "2027-01-02"
+    - houder: "Wikipedia (fr)"
+      titel: "Blaise Pascal"
+      url: "https://fr.wikipedia.org/wiki/Blaise_Pascal"
+      geraadpleegd: "2027-01-02"
   status: concept
-  opmerking: "Alleen en.wikipedia gelezen (fr.wikipedia en musea niet bereikbaar op 2-1-2027); een tweede, instellingsbron toevoegen."
+  opmerking: "Twee Wikipedia-versies gelezen (en en fr, die noemen 1642 en 1641 voor de rekenmachine); een instellingsbron (museum, BnF) was op 2-1-2027 niet bereikbaar."
 
 - id: verhaal-jaarlijks-06-21-fete-de-la-musique
   jaarlijks: "06-21"
@@ -382,7 +393,7 @@
   tekst: |
     Begin jaren tachtig bleek uit een groot onderzoek van het ministerie van Cultuur dat vijf miljoen Fransen een instrument bespeelden, onder wie de helft van de jongeren. Toch waren muziekevenementen toen vooral voor een kleine groep. De directeur muziek van het ministerie had een motto: "La musique sera partout et le concert nulle part".
 
-    Zo kwam er op 21 juni 1982, de dag van de zonnewende, een eerste Fête de la musique. Gratis, voor alle muziek en voor iedereen. De voorbereiding ging in allerijl, met een paar affiches. Toch speelden overal in het land musici in straten, parken, kiosken en stations, tot diep in de nacht.
+    Zo kwam er op 21 juni 1982, de symbolische dag van de zonnewende, een eerste Fête de la musique. Gratis, voor alle muziek en voor iedereen. De voorbereiding ging in allerijl, met een paar affiches. Toch speelden overal in het land musici in straten, parken, kiosken en stations, tot diep in de nacht.
 
     Vanaf 1985 ging het feest ook over de grens. Nu vieren landen op vijf continenten het mee.
 
@@ -398,7 +409,6 @@
       url: "https://fetedelamusique.culture.gouv.fr/"
       geraadpleegd: "2027-01-02"
   status: concept
-  opmerking: "21 juni is niet elk jaar exact de zonnewende (in 2027 valt die op 21 juni); de bron noemt 21 juni de symbolische dag van de zonnewende."
 
 - id: verhaal-jaarlijks-06-22-registre-canicule
   jaarlijks: "06-22"
@@ -421,12 +431,8 @@
       url: "https://www.service-public.gouv.fr/particuliers/actualites/A14978?lang=fr"
       gewijzigd: "2026-05-26"
       geraadpleegd: "2027-01-02"
-    - houder: "CNIL"
-      titel: "Les registres communaux d'alerte et de protection des populations en cas de crise exceptionnelle"
-      url: "https://www.cnil.fr/fr/node/84090"
-      gewijzigd: "2020-04-14"
-      geraadpleegd: "2027-01-02"
   status: concept
+  opmerking: "CNIL-fiche (eerder tweede bron) meldt op 2-1-2027 dat ze verouderd is door décret n° 2026-590 van 3 juli 2026, dat het register 'profondément' wijzigt; Service-Public (26-5-2026) is van voor dat decreet. Inschrijfregels nakijken voor publicatie; Légifrance was niet bereikbaar."
 
 - id: verhaal-jaarlijks-06-24-saint-jean
   jaarlijks: "06-24"
@@ -466,7 +472,7 @@
   bronnen:
     - houder: "Atout France (France.fr)"
       titel: "Cicadas"
-      url: "https://www.france.fr/en/provence/article/cicadas"
+      url: "https://www.france.fr/en/article/cicadas/"
       geraadpleegd: "2027-01-02"
     - houder: "Provence Tourisme (MyProvence)"
       titel: "La cigale"
@@ -480,22 +486,25 @@
   categorie: uitstapje
   primair: ja
   kop: "Het Canal du Midi verbindt twee zeeën"
-  opening: "Een kanaal uit de tijd van Lodewijk XIV waar je nog altijd overheen vaart. Van Toulouse tot aan het Étang de Thau."
+  opening: "Een kanaal uit de tijd van Lodewijk XIV waarop je nog altijd vaart. Van Toulouse tot aan het Étang de Thau."
   tekst: |
-    Het Canal du Midi is 240 kilometer lang en loopt door de Haute-Garonne, de Aude en de Hérault, van Toulouse tot het Étang de Thau aan de Middellandse Zee. Samen met het Canal de Garonne vormt het het Canal des Deux Mers, van de Atlantische Oceaan naar de Middellandse Zee.
+    Het Canal du Midi is 240 kilometer lang en loopt door de Haute-Garonne, de Aude en de Hérault, van Toulouse tot het Étang de Thau bij Marseillan, en zo via Sète naar de Middellandse Zee. Samen met het Canal latéral à la Garonne vormt het het Canal des Deux Mers, van de Atlantische Oceaan naar de Middellandse Zee.
 
-    Het werk begon in 1666, op een koninklijk besluit van minister Colbert, onder leiding van Pierre-Paul Riquet. In 1681 was het klaar. De grootste puzzel was het water: dat moest van de Montagne Noire naar het hoogste punt van het kanaal, de drempel van Naurouze.
+    Pierre-Paul Riquet bedacht het plan; via minister Colbert kwam het bij Lodewijk XIV. Op 14 oktober 1666 wees de koning Riquet aan om het te bouwen. In mei 1681 voer het eerste konvooi over het hele kanaal. De grootste puzzel was het water: dat moest uit de Montagne Noire naar het hoogste punt van het kanaal komen.
 
-    Het kanaal heette eerst Canal Royal en kreeg tijdens de Revolutie, in 1789, zijn huidige naam. Sinds 1996 staat het op de werelderfgoedlijst van UNESCO.
+    Het kanaal heette eerst Canal Royal du Languedoc en kreeg na de Revolutie zijn huidige naam. Sinds 1996 staat het op de werelderfgoedlijst van UNESCO.
 
     Heb jij er al eens gevaren, gefietst of gewandeld?
   bronnen:
-    - houder: "Wikipedia"
-      titel: "Canal du Midi"
-      url: "https://en.wikipedia.org/wiki/Canal_du_Midi"
+    - houder: "Canal du Midi, site officiel du bien UNESCO"
+      titel: "Le canal du Midi en bref : carte, dates et chiffres clés"
+      url: "https://www.canal-du-midi.com/decouvrir/canal-en-bref/"
+      geraadpleegd: "2027-01-02"
+    - houder: "Canal du Midi, site officiel du bien UNESCO"
+      titel: "La construction du canal du Midi de 1666 à 1694"
+      url: "https://www.canal-du-midi.com/histoire-et-patrimoine/350-ans-histoire/construction-de-1666-a-1694/"
       geraadpleegd: "2027-01-02"
   status: concept
-  opmerking: "Alleen en.wikipedia gelezen; de UNESCO-pagina (whc.unesco.org/fr/list/770) was op 2-1-2027 niet bereikbaar. Tweede bron toevoegen."
 
 - id: verhaal-jaarlijks-06-28-abrikozen
   jaarlijks: "06-28"
@@ -510,7 +519,7 @@
 
     Daarna komt de Rouge du Roussillon uit de Pyrénées-Orientales: lichtoranje met kleine rode vlekjes, op zijn best in de eerste twintig dagen van juli en heerlijk in jam. Later in juli volgen de Orangé de Provence uit de Baronnies en de Ventoux en de Bergeron uit het Rhônedal.
 
-    Het Franse abrikozenareaal beslaat zo'n 14.000 hectare. Een abrikoos is kwetsbaar: koop hem een paar dagen voor je hem wilt eten.
+    Het Franse abrikozenareaal beslaat zo'n 14.000 hectare. Een abrikoos is kwetsbaar en blijft maar een paar dagen goed: koop hem kort voor je hem wilt eten.
 
     Wordt het bij jou een taart, jam of gewoon uit de hand?
   bronnen:
@@ -531,7 +540,7 @@
   kop: "De piloot die de Kleine Prins bedacht"
   opening: "Antoine de Saint-Exupéry werd op 29 juni 1900 geboren in Lyon. Zijn eerste vlucht maakte hij als jongen van twaalf."
   tekst: |
-    In 1912 kreeg Saint-Exupéry zijn luchtdoop op het vliegveld van Ambérieu. Hij werd piloot bij Latécoère, het latere Aéropostale, en opende in Zuid-Amerika postlijnen naar Patagonië. In 1936 maakte hij een noodlanding in de woestijn. Bedoeïenen vonden hem toen hij bijna van dorst omkwam.
+    In 1912 kreeg Saint-Exupéry zijn luchtdoop op het vliegveld van Ambérieu. Hij werd piloot bij Latécoère, het latere Aéropostale, en opende in Zuid-Amerika postlijnen naar Patagonië. Bij een recordpoging van Parijs naar Saigon stortte hij neer in de Libische woestijn. Bedoeïenen vonden hem toen hij bijna van dorst omkwam.
 
     Hij schreef over het vliegen. Vol de nuit won in 1931 de Prix Femina, Terre des hommes in 1939 de grote romanprijs van de Académie française. Le Petit Prince verscheen in 1943 eerst in New York, in 1946 pas in Frankrijk. Het is een van de meest vertaalde boeken ter wereld.
 
@@ -539,13 +548,12 @@
 
     Welk zinnetje uit De Kleine Prins ken jij uit je hoofd?
   bronnen:
-    - houder: "Succession Antoine de Saint Exupéry"
+    - houder: "Succession Antoine de Saint-Exupéry, d'Agay"
       titel: "Biographie d'Antoine de Saint Exupéry"
       url: "https://www.antoinedesaintexupery.org/la-biographie/"
       geraadpleegd: "2027-01-02"
-    - houder: "Succession Antoine de Saint Exupéry"
+    - houder: "Succession Antoine de Saint-Exupéry, d'Agay"
       titel: "Chronologie, Antoine de Saint Exupéry en 15 dates"
       url: "https://www.antoinedesaintexupery.org/la-vie/"
       geraadpleegd: "2027-01-02"
   status: concept
-  opmerking: "Houder 'Succession' afgeleid uit de site; nakijken wie de site uitgeeft."
